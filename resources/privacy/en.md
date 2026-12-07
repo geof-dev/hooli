@@ -1,10 +1,10 @@
 ---
 title: Privacy policy
 description: "What the Hooli app and gethooli.app know about you, where it goes, and how to have it deleted. Your health profile and your scans stay on your phone."
-updated: '2026-10-31'
+updated: '2026-12-07'
 ---
 
-Hooli is a mobile app and this website, gethooli.app. This page says what each of them knows about you, where it goes, and how to have it deleted. In short: your health profile and your scans stay on your phone, the app has no accounts, and this site sets no cookies.
+Hooli is a mobile app and this website, gethooli.app. This page says what each of them knows about you, where it goes, and how to have it deleted. In short: your health profile and your scans stay on your phone, the app has no accounts and counts your answers only anonymously, and this site sets no cookies.
 
 ## Who is responsible
 
@@ -17,6 +17,8 @@ The app has no accounts. What you tell it and what you scan is kept in the app's
 - the situations and medicines you choose, your language and your settings;
 - the products you scan, the ones you add to your home, and the photos you take of them;
 - the scores, which the app works out on the phone.
+
+The one exception: when you answer the introduction's questions about why you came, your situation and your medicines, the app also counts your answers anonymously, as described in **How we improve the app**.
 
 To delete all of it, open your profile in the app and choose **Delete everything on this phone**, or delete the app.
 
@@ -40,9 +42,19 @@ The app downloads the list of changes to EU rules from our server, and checks yo
 
 If you subscribe to Hooli Plus, Apple handles the payment, and we never see your card. The app uses RevenueCat to know whether you have Plus: RevenueCat receives a random identifier the app creates and the purchase records from Apple, never your health profile or your scans.
 
-## No analytics, no ads
+## How we improve the app
 
-The app has no analytics, no advertising and no tracking. This site sets no cookies and loads no trackers.
+To see where people stop in the app's first screens and what helps them decide, the app sends Mixpanel, an analytics service, a record of how it is used. Mixpanel keeps Hooli's data in the European Union. The app sends:
+
+- which screens of the introduction you see, when you go back and when you finish it, and whether you gave a first name (never the name itself);
+- what happens on the Hooli Plus page: when it opens and closes, the plan you tap, how a purchase or a restore ended, and whether you saw, took or declined the one-time offer;
+- when the app opens, its version, your phone's system (iOS or Android) and the app's language.
+
+These records carry a random identifier the app creates, which says nothing about who you are; **Delete everything on this phone** replaces it. Mixpanel works out the city and country from the connection and doesn't keep the IP address. The records never include your name, your situations, your medicines, your scans or your photos. We do this in our legitimate interest in making the app better, and keep the records only as long as they help with that. You can object at any time by writing to us.
+
+Your answers to three of the introduction's questions (why you came, your situation, the medicines you take) are counted apart, anonymously. Each answer is sent on its own, a few minutes later, with a new random identifier every time, the day but not the time, the app's language and no location, so it isn't linked to you or to the records above. They tell us which situations Hooli is used for, not who chose them.
+
+The app shows no advertising and doesn't track you across other companies' apps or sites. This site sets no cookies and loads no trackers.
 
 ## The waitlist on this site
 
@@ -59,9 +71,10 @@ Like any website, our server notes the requests it receives, with their IP addre
 - Anthropic: the photos the app sends to be read.
 - Open Food Facts: the barcodes and the country the app sends from your phone.
 - Apple and RevenueCat, if you subscribe to Hooli Plus.
+- Mixpanel: the app's usage records and the anonymous counts of answers described above.
 - The company that hosts our server.
 
-No one else. Anthropic and RevenueCat are in the United States: what they receive is covered by the safeguards the GDPR requires, such as the European Commission's standard contractual clauses.
+No one else. Anthropic, RevenueCat and Mixpanel are in the United States (Mixpanel keeps Hooli's data in the European Union): what they receive is covered by the safeguards the GDPR requires, such as the European Commission's standard contractual clauses.
 
 ## Your rights
 

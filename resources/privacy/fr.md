@@ -1,10 +1,10 @@
 ---
 title: Politique de confidentialité
 description: "Ce que l’app Hooli et gethooli.app savent de vous, où cela va, et comment le faire supprimer. Votre profil de santé et vos scans restent sur votre téléphone."
-updated: '2026-10-31'
+updated: '2026-12-07'
 ---
 
-Hooli, c’est une app mobile et ce site, gethooli.app. Cette page dit ce que chacun sait de vous, où cela va, et comment le faire supprimer. En bref : votre profil de santé et vos scans restent sur votre téléphone, l’app n’a pas de compte, et ce site ne dépose aucun cookie.
+Hooli, c’est une app mobile et ce site, gethooli.app. Cette page dit ce que chacun sait de vous, où cela va, et comment le faire supprimer. En bref : votre profil de santé et vos scans restent sur votre téléphone, l’app n’a pas de compte et ne compte vos réponses qu’anonymement, et ce site ne dépose aucun cookie.
 
 ## Qui est responsable
 
@@ -17,6 +17,8 @@ L’app n’a pas de compte. Ce que vous lui dites et ce que vous scannez est ga
 - les situations et les médicaments que vous choisissez, votre langue et vos réglages ;
 - les produits que vous scannez, ceux que vous ajoutez à votre maison, et les photos que vous en prenez ;
 - les scores, que l’app calcule sur le téléphone.
+
+Seule exception : quand vous répondez aux questions de la présentation sur ce qui vous amène, votre situation et vos médicaments, l’app compte aussi vos réponses, anonymement, comme expliqué dans **Comment nous améliorons l’app**.
 
 Pour tout supprimer, ouvrez votre profil dans l’app et choisissez **Delete everything on this phone** (tout supprimer sur ce téléphone), ou supprimez l’app.
 
@@ -40,9 +42,19 @@ L’app télécharge depuis notre serveur la liste des changements de règles eu
 
 Si vous vous abonnez à Hooli Plus, Apple gère le paiement, et nous ne voyons jamais votre carte. L’app utilise RevenueCat pour savoir si vous avez Plus : RevenueCat reçoit un identifiant aléatoire créé par l’app et les reçus d’achat d’Apple, jamais votre profil de santé ni vos scans.
 
-## Ni statistiques, ni publicité
+## Comment nous améliorons l’app
 
-L’app n’a ni statistiques, ni publicité, ni pistage. Ce site ne dépose aucun cookie et ne charge aucun traceur.
+Pour voir où l’on s’arrête dans les premiers écrans de l’app et ce qui aide à se décider, l’app envoie à Mixpanel, un service de statistiques, un relevé de son utilisation. Mixpanel garde les données de Hooli dans l’Union européenne. L’app envoie :
+
+- les écrans de la présentation que vous voyez, quand vous revenez en arrière et quand vous la terminez, et si vous avez donné un prénom (jamais le prénom lui-même) ;
+- ce qui se passe sur la page Hooli Plus : quand elle s’ouvre et se ferme, la formule que vous touchez, comment un achat ou une restauration s’est terminé, et si vous avez vu, pris ou refusé l’offre unique ;
+- quand l’app s’ouvre, sa version, le système de votre téléphone (iOS ou Android) et la langue de l’app.
+
+Ces relevés portent un identifiant aléatoire créé par l’app, qui ne dit rien de qui vous êtes ; **Delete everything on this phone** le remplace. Mixpanel en déduit la ville et le pays à partir de la connexion, et ne garde pas l’adresse IP. Les relevés ne contiennent jamais votre prénom, vos situations, vos médicaments, vos scans ni vos photos. Nous le faisons dans notre intérêt légitime à améliorer l’app, et ne gardons ces relevés que tant qu’ils y servent. Vous pouvez vous y opposer à tout moment en nous écrivant.
+
+Vos réponses à trois questions de la présentation (ce qui vous amène, votre situation, les médicaments que vous prenez) sont comptées à part, anonymement. Chaque réponse est envoyée seule, quelques minutes plus tard, avec un nouvel identifiant aléatoire à chaque fois, le jour mais pas l’heure, la langue de l’app et aucune localisation : elle n’est liée ni à vous ni aux relevés ci-dessus. Elles nous disent pour quelles situations Hooli sert, pas qui les a choisies.
+
+L’app n’affiche aucune publicité et ne vous suit pas dans les apps ou les sites d’autres entreprises. Ce site ne dépose aucun cookie et ne charge aucun traceur.
 
 ## La liste d’attente de ce site
 
@@ -59,9 +71,10 @@ Comme tout site, notre serveur note les requêtes qu’il reçoit, avec leur adr
 - Anthropic : les photos que l’app envoie pour les lire.
 - Open Food Facts : les codes-barres et le pays que l’app envoie depuis votre téléphone.
 - Apple et RevenueCat, si vous vous abonnez à Hooli Plus.
+- Mixpanel : les relevés d’utilisation de l’app et le compte anonyme des réponses, décrits plus haut.
 - L’entreprise qui héberge notre serveur.
 
-Personne d’autre. Anthropic et RevenueCat sont aux États-Unis : ce qu’ils reçoivent est couvert par les garanties exigées par le RGPD, comme les clauses contractuelles types de la Commission européenne.
+Personne d’autre. Anthropic, RevenueCat et Mixpanel sont aux États-Unis (Mixpanel garde les données de Hooli dans l’Union européenne) : ce qu’ils reçoivent est couvert par les garanties exigées par le RGPD, comme les clauses contractuelles types de la Commission européenne.
 
 ## Vos droits
 

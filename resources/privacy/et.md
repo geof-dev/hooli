@@ -1,10 +1,10 @@
 ---
 title: Privaatsuspoliitika
 description: "Mida Hooli rakendus ja gethooli.app sinu kohta teavad, kuhu see läheb ja kuidas lasta see kustutada. Sinu terviseprofiil ja skaneeringud jäävad sinu telefoni."
-updated: '2026-10-31'
+updated: '2026-12-07'
 ---
 
-Hooli on mobiilirakendus ja see veebileht, gethooli.app. Sellel lehel on kirjas, mida kumbki sinu kohta teab, kuhu see läheb ja kuidas lasta see kustutada. Lühidalt: sinu terviseprofiil ja skaneeringud jäävad sinu telefoni, rakendusel pole kontosid ja see leht ei kasuta küpsiseid.
+Hooli on mobiilirakendus ja see veebileht, gethooli.app. Sellel lehel on kirjas, mida kumbki sinu kohta teab, kuhu see läheb ja kuidas lasta see kustutada. Lühidalt: sinu terviseprofiil ja skaneeringud jäävad sinu telefoni, rakendusel pole kontosid ja sinu vastuseid loetakse ainult anonüümselt ning see leht ei kasuta küpsiseid.
 
 ## Kes vastutab
 
@@ -17,6 +17,8 @@ Rakendusel pole kontosid. See, mida sa rakendusele ütled ja mida skaneerid, hoi
 - sinu valitud olukorrad ja ravimid, sinu keel ja seaded;
 - sinu skaneeritud tooted, need, mille lisad oma koju, ja fotod, mida neist teed;
 - hinded, mille rakendus arvutab telefonis.
+
+Ainus erand: kui vastad tutvustuse küsimustele selle kohta, miks tulid, ning oma olukorra ja ravimite kohta, loeb rakendus sinu vastuseid ka anonüümselt, nagu on kirjeldatud osas **Kuidas me rakendust paremaks teeme**.
 
 Kõige kustutamiseks ava rakenduses oma profiil ja vali **Kustuta kõik selles telefonis** või kustuta rakendus.
 
@@ -40,9 +42,19 @@ Rakendus laadib meie serverist alla ELi reeglite muudatuste nimekirja ja võrdle
 
 Kui tellid Hooli Plusi, haldab makset Apple ja me ei näe kunagi sinu kaarti. Rakendus kasutab RevenueCati, et teada, kas sul on Plus: RevenueCat saab rakenduse loodud juhusliku tunnuse ja Apple'i ostukirjed, mitte kunagi sinu terviseprofiili ega skaneeringuid.
 
-## Ei analüütikat ega reklaami
+## Kuidas me rakendust paremaks teeme
 
-Rakenduses pole analüütikat, reklaami ega jälgimist. See leht ei kasuta küpsiseid ega laadi jälgijaid.
+Et näha, kus inimesed rakenduse esimestel ekraanidel pooleli jätavad ja mis aitab neil otsustada, saadab rakendus analüütikateenusele Mixpanel kirjeid selle kasutamise kohta. Mixpanel hoiab Hooli andmeid Euroopa Liidus. Rakendus saadab:
+
+- milliseid tutvustuse ekraane sa näed, millal lähed tagasi ja millal selle lõpetad, ning kas andsid eesnime (mitte kunagi nime ennast);
+- mis toimub Hooli Plusi lehel: millal see avaneb ja sulgub, millist paketti puudutad, kuidas ost või taastamine lõppes ning kas nägid, võtsid vastu või lükkasid tagasi ühekordse pakkumise;
+- millal rakendus avaneb, selle versiooni, sinu telefoni süsteemi (iOS või Android) ja rakenduse keele.
+
+Neil kirjetel on rakenduse loodud juhuslik tunnus, mis ei ütle midagi sellest, kes sa oled; **Kustuta kõik selles telefonis** asendab selle uuega. Mixpanel tuletab ühendusest linna ja riigi ega hoia IP-aadressi alles. Kirjed ei sisalda kunagi sinu nime, olukordi, ravimeid, skaneeringuid ega fotosid. Teeme seda oma õigustatud huvist muuta rakendus paremaks ja hoiame kirjeid ainult nii kaua, kui neist selleks abi on. Võid sellele igal ajal vastu vaielda, kirjutades meile.
+
+Sinu vastuseid kolmele tutvustuse küsimusele (miks tulid, sinu olukord, ravimid, mida võtad) loetakse eraldi ja anonüümselt. Iga vastus saadetakse eraldi, mõni minut hiljem, iga kord uue juhusliku tunnusega, ainult päeva (mitte kellaaja) ja rakenduse keelega ning ilma asukohata, nii et seda ei seota sinu ega ülaltoodud kirjetega. Need näitavad meile, milliste olukordade jaoks Hoolit kasutatakse, mitte seda, kes need valis.
+
+Rakendus ei näita reklaame ega jälgi sind teiste ettevõtete rakendustes ega veebilehtedel. See leht ei kasuta küpsiseid ega laadi jälgijaid.
 
 ## Selle lehe ootenimekiri
 
@@ -59,9 +71,10 @@ Nagu iga veebileht, märgib meie server üles saadud päringud koos nende IP-aad
 - Anthropic: fotod, mille rakendus lugemiseks saadab.
 - Open Food Facts: vöötkoodid ja riik, mille rakendus sinu telefonist saadab.
 - Apple ja RevenueCat, kui tellid Hooli Plusi.
+- Mixpanel: rakenduse kasutuskirjed ja vastuste anonüümsed loendused, mida on kirjeldatud eespool.
 - Ettevõte, kes majutab meie serverit.
 
-Mitte keegi teine. Anthropic ja RevenueCat asuvad Ameerika Ühendriikides: see, mida nad saavad, on kaitstud isikuandmete kaitse üldmääruse nõutud tagatistega, näiteks Euroopa Komisjoni tüüptingimustega.
+Mitte keegi teine. Anthropic, RevenueCat ja Mixpanel asuvad Ameerika Ühendriikides (Mixpanel hoiab Hooli andmeid Euroopa Liidus): see, mida nad saavad, on kaitstud isikuandmete kaitse üldmääruse nõutud tagatistega, näiteks Euroopa Komisjoni tüüptingimustega.
 
 ## Sinu õigused
 
