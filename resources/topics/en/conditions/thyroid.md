@@ -30,7 +30,7 @@ faq:
   - q: "Is soy bad for the thyroid?"
     a: "Soy foods are fine for most people. If you take levothyroxine, soy can lower how much of the tablet you absorb, so keep soy foods and drinks a few hours away from it."
   - q: "Should I take an iodine supplement for my thyroid?"
-    a: "Not without asking your doctor. The thyroid needs iodine in small amounts, but large amounts, as in kelp and seaweed supplements, can upset a thyroid condition."
+    a: "Not without asking your doctor. The thyroid needs iodine in small amounts, but large amounts, as in kelp and seaweed supplements, can upset a thyroid condition. Before and during pregnancy, and while breastfeeding, the American Thyroid Association advises a 150-microgram iodine supplement a day, including for women who take levothyroxine: ask your doctor or midwife which one suits you."
 ---
 
 ## Living with a thyroid condition
@@ -55,7 +55,7 @@ Soy foods are fine for most people. It's the timing that matters: keep soy foods
 
 ## Iodine, kelp and supplements
 
-The thyroid needs iodine to make its hormones. The European Food Safety Authority sets an adequate intake of 150 micrograms a day for adults, and 200 during pregnancy and breastfeeding.
+The thyroid needs iodine to make its hormones. The European Food Safety Authority sets an adequate intake of 150 micrograms a day for adults, and 200 during pregnancy and breastfeeding. For pregnancy, the American Thyroid Association aims higher: see below.
 
 More isn't better. The NHS warns that high doses of iodine taken for a long time can change the way your thyroid works. The British Thyroid Foundation advises people with a thyroid condition to check with their doctor before taking extra iodine, and warns that kelp and seaweed supplements can hold unreliable and excessive amounts of iodine.
 
@@ -74,7 +74,18 @@ None of this calls for emptying your bathroom. Start with what you use every day
 
 ## Thyroid and pregnancy
 
-If you take levothyroxine and become pregnant, tell your doctor as soon as you know: the dose often needs to go up in the first weeks. The American Thyroid Association's guidelines advise raising it as soon as pregnancy is confirmed. Our [page on pregnancy](/conditions/pregnancy) covers what else matters in that time.
+If you take levothyroxine, tell your doctor when you start trying for a baby, and again as soon as your pregnancy test is positive. The American Thyroid Association's 2026 guidelines say:
+
+- **Before pregnancy**, a TSH between 0.5 and 2.5 can be aimed for, with blood tests every 3 to 6 months while you try.
+- **As soon as the test is positive**, the dose is usually raised by about a quarter: most women need about 25% more by week 12 and 50% more by week 20. If your levothyroxine is for a mild (subclinical) underactive thyroid, the increase may be smaller.
+- **During pregnancy**, blood tests every 4 weeks until mid-pregnancy, and once near 30 weeks.
+- **After the birth**, the dose can usually go back to what it was before, with a blood test six weeks later.
+
+If you take liothyronine (T3) or desiccated thyroid, the guidelines advise levothyroxine alone in pregnancy: ask your doctor about switching before you try. Your doctor sets the dose: don't change it on your own.
+
+Iodine matters more in pregnancy. The same guidelines ask pregnant and breastfeeding women to aim for 250 micrograms a day, from food and a supplement as needed. They advise a 150-microgram supplement a day for all women, ideally from three months before conception until breastfeeding ends, unless their diet is already high in iodine, and suggest the same for women taking levothyroxine. They advise against supplements above 500 micrograms a day. Advice on iodine varies by region, so ask your doctor or midwife which prenatal supplement suits you.
+
+Our [page on pregnancy](/conditions/pregnancy) covers what else matters in that time.
 
 ## What Hooli changes when you choose thyroid
 
@@ -93,7 +104,8 @@ If you also say you take levothyroxine, Hooli tells you what to keep four hours 
 - Assurance Maladie (ameli.fr), *Comprendre l'hypothyroïdie* (2026).
 - Levothyroxine package leaflet.
 - American Thyroid Association, guidelines for the treatment of hypothyroidism (2014).
-- American Thyroid Association, guidelines for thyroid disease in pregnancy (2017).
+- American Thyroid Association, guidelines for thyroid disease in preconception, pregnancy and postpartum (2026), Thyroid 36(5).
+- American Thyroid Association, guidelines for thyroid disease in pregnancy (2017), replaced by the 2026 guidelines.
 - EFSA, dietary reference values for iodine (2014).
 - NHS, *Iodine*.
 - British Thyroid Foundation, advice about taking iodine supplements.

@@ -71,19 +71,19 @@ Pendant la grossesse ou le projet de bébé, une crème solaire minérale, à l�
 
 Cinq parabènes sont interdits dans les cosmétiques européens depuis 2014. Deux restent autorisés, le propylparabène et le butylparabène, jusqu’à 0,14 %, et interdits dans les produits sans rinçage pour le siège des enfants de moins de trois ans. Ils ont été étudiés pour de faibles effets semblables à ceux des œstrogènes. Autorisés, donc, mais faciles à éviter pendant la grossesse si vous le préférez. Voir notre [page sur les parabènes](/fr/ingredients/parabenes).
 
-## Alimentation : café, foie et acide folique
+## Alimentation : café, foie, acide folique et iode
 
 - **La caféine.** L’Autorité européenne de sécurité des aliments (EFSA) juge sans risque pour le fœtus jusqu’à 200 mg par jour : c’est le repère que retient Hooli, le plus prudent. L’Assurance Maladie cite aussi Santé Canada, qui conseille de ne pas dépasser 300 mg. Un expresso arabica contient 60 à 90 mg de caféine, un café filtre de 200 ml 80 à 120 mg, et les boissons énergisantes sont à éviter pendant la grossesse.
 - **Le foie.** Il est très riche en vitamine A : le service de santé britannique (NHS) conseille d’éviter le foie et les produits à base de foie.
-- **Le soja et la réglisse.** Par précaution, l’Assurance Maladie recommande de ne pas consommer d’aliments au soja pendant la grossesse et l’allaitement, la sauce soja restant possible de temps en temps, et rappelle que la réglisse, sous toutes ses formes, y est contre-indiquée. Hooli signale la réglisse pendant la grossesse, mais pas le soja : pour le soja, fiez-vous à ce repère.
-- **L’acide folique (vitamine B9).** La HAS recommande 400 microgrammes par jour, dès 4 semaines avant la conception et jusqu’à 12 semaines de grossesse. Parlez-en à votre médecin dès votre projet de bébé, plutôt que de prendre des compléments de votre propre initiative.
-- **Le sucré.** Selon la note de Hooli, une glycémie stable compte avant et pendant la grossesse : gardez le sucré pour de temps en temps.
+- **Le soja et la réglisse.** Par précaution, l’Assurance Maladie recommande de ne pas consommer d’aliments au soja pendant la grossesse et l’allaitement, la sauce soja restant possible de temps en temps, et rappelle que la réglisse, sous toutes ses formes, y est contre-indiquée. Hooli signale la réglisse, pas le soja : fiez-vous à ce repère.
+- **L’acide folique (vitamine B9).** La HAS recommande 400 microgrammes par jour, dès 4 semaines avant la conception et jusqu’à 12 semaines de grossesse. Parlez-en à votre médecin dès votre projet de bébé.
+- **L’iode.** Les recommandations 2026 de l’Association américaine de la thyroïde (ATA) conseillent un complément de 150 microgrammes par jour, idéalement dès 3 mois avant la conception et jusqu’à la fin de l’allaitement, sauf alimentation déjà riche en iode, et pas plus de 500 microgrammes par jour en complément. Les conseils varient selon les pays : demandez à votre médecin ou à votre sage-femme quel complément vous convient.
 
 ## Médicaments et grossesse : ibuprofène, lévothyroxine, contraception
 
 **Ibuprofène et autres anti-inflammatoires (AINS).** L’ANSM le rappelle : tous les AINS, comme l’ibuprofène, le kétoprofène, le diclofénac ou l’aspirine à forte dose, sont contre-indiqués à partir du début du 6e mois de grossesse, même en une seule prise, sur ordonnance ou non. Avant, ils ne doivent être utilisés que s’ils sont indispensables. Leur notice indique aussi qu’ils peuvent rendre plus difficile le début d’une grossesse. Demandez à votre médecin ou à votre pharmacien quel antidouleur vous convient.
 
-**Lévothyroxine.** Si vous en prenez pour votre thyroïde, prévenez votre médecin dès que vous êtes enceinte : la dose doit souvent augmenter dès les premières semaines. Notre [page sur la thyroïde](/fr/sante/thyroide) explique pourquoi.
+**Lévothyroxine.** Si vous en prenez pour votre thyroïde, prévenez votre médecin dès votre projet de bébé, puis dès que le test est positif : selon les recommandations 2026 de l’ATA, la dose est en général augmentée d’environ un quart dès le test positif, avec une prise de sang toutes les 4 semaines jusqu’à la mi-grossesse. Notre [page sur la thyroïde](/fr/sante/thyroide) en dit plus.
 
 **Pilule et contraception.** Quand vous préparez une grossesse, demandez à votre médecin quand arrêter, et parlez-lui de l’acide folique.
 
@@ -118,4 +118,5 @@ L’application est en anglais, en estonien et en russe. Ce que vous lui dites d
 - ANSM, *Anti-inflammatoires non stéroïdiens (AINS) chez les femmes enceintes*.
 - US FDA safety communication on NSAIDs from 20 weeks of pregnancy (2020).
 - Ibuprofen package leaflet: fertility and pregnancy, notice de l’ibuprofène.
-- American Thyroid Association, guidelines for thyroid disease in pregnancy (2017).
+- American Thyroid Association, guidelines for thyroid disease in preconception, pregnancy and postpartum (2026), Thyroid 36(5), recommandations de l’ATA.
+- American Thyroid Association, guidelines for thyroid disease in pregnancy (2017), remplacées par celles de 2026.

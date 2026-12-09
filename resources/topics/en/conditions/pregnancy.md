@@ -55,18 +55,19 @@ While you're pregnant or planning to be, a mineral sunscreen, with zinc oxide or
 
 Five parabens have been banned in EU cosmetics since 2014. Two, propylparaben and butylparaben, are still allowed, up to 0.14%, and banned in leave-on products for the nappy area of children under three. They've been studied for weak oestrogen-like effects. They're allowed, but easy to avoid while you're pregnant or planning to be, if you'd rather. See our [page on parabens](/ingredients/parabens).
 
-## Food in pregnancy: caffeine, liver and folic acid
+## Food in pregnancy: caffeine, liver, folic acid and iodine
 
 - **Caffeine.** The European Food Safety Authority found that up to 200 mg a day raises no safety concern for the unborn baby. The NHS gives the same limit: a mug of instant coffee holds about 100 mg, a mug of tea about 75 mg, and filter coffee more.
 - **Liver.** Liver and liver products are high in vitamin A: the NHS advises avoiding them.
 - **Folic acid.** The NHS advises 400 micrograms a day from when you start trying, ideally three months before, until 12 weeks of pregnancy.
+- **Iodine.** The American Thyroid Association's 2026 guidelines advise a 150-microgram supplement a day, ideally from three months before conception until you stop breastfeeding, unless your diet is already high in iodine, and no supplements above 500 micrograms a day. Advice varies by region: ask your doctor or midwife which prenatal supplement suits you.
 - **Sweet foods.** In Hooli's words, steadier blood sugar matters before and during pregnancy: keep sweet foods for now and then.
 
 ## Medicines in pregnancy: ibuprofen, levothyroxine and your pill
 
 **Ibuprofen and other NSAIDs.** The US Food and Drug Administration advises avoiding them from 20 weeks of pregnancy, because they can lead to low levels of the fluid around the baby. Ibuprofen's leaflet also says it may make it harder to get pregnant while you take it. Ask your doctor or pharmacist which painkiller suits you instead.
 
-**Levothyroxine.** If you take it for your thyroid, tell your doctor as soon as you're pregnant: the dose often needs to go up in the first weeks. Our [thyroid page](/conditions/thyroid) explains why.
+**Levothyroxine.** If you take it for your thyroid, tell your doctor when you plan a pregnancy, and again as soon as your test is positive. The American Thyroid Association's 2026 guidelines say most women need about 25% more by week 12 and 50% more by week 20, so the dose is usually raised by about a quarter as soon as the test is positive, with blood tests every 4 weeks until mid-pregnancy. Our [thyroid page](/conditions/thyroid) explains more.
 
 **Your pill or other contraception.** Ask your doctor when to stop, and about folic acid, when you plan a pregnancy.
 
@@ -97,4 +98,5 @@ What you tell Hooli about your health stays on your phone.
 - EFSA opinion on the safety of caffeine (2015).
 - US FDA safety communication on NSAIDs from 20 weeks of pregnancy (2020).
 - Ibuprofen package leaflet: fertility and pregnancy.
-- American Thyroid Association, guidelines for thyroid disease in pregnancy (2017).
+- American Thyroid Association, guidelines for thyroid disease in preconception, pregnancy and postpartum (2026), Thyroid 36(5).
+- American Thyroid Association, guidelines for thyroid disease in pregnancy (2017), replaced by the 2026 guidelines.
