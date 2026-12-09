@@ -13,11 +13,7 @@
                     </div>
                     <div class="mt-3 flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5 px-1 text-[15px] sm:mt-3.5 sm:px-0 sm:text-[16px]">
                         <span class="font-display text-[34px] leading-none sm:text-[40px]">{{ $score }}</span>
-                        @if ($level === 'calm')
-                            <span class="tag tag-fine">{{ __('Calm') }}</span>
-                        @else
-                            @include('topics.level')
-                        @endif
+                        @include('topics.level')
                     </div>
                     <h3 class="mt-2 px-1 font-sans text-[15px] leading-snug font-semibold tracking-normal sm:px-0 sm:text-[16px]">{{ $product }}</h3>
                     <p class="px-1 pb-1 text-[14px] leading-snug text-ink-2 sm:px-0 sm:pb-0">{{ $note }}</p>

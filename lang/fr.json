@@ -1,6 +1,4 @@
 {
-    "Hooli: care for your hormones, one scan at a time": "Hooli : prenez soin de vos hormones, un scan à la fois",
-    "Hooli is a mobile app that scans everyday products and medicines for what may affect your hormones, and answers your daily questions with calm, evidence-based advice.": "Hooli est une application mobile qui scanne vos produits du quotidien et vos médicaments pour repérer ce qui peut agir sur vos hormones, et répond à vos questions de tous les jours avec des conseils calmes et fondés sur des preuves.",
     "Scan": "Scanner",
     "Worth knowing": "Bon à savoir",
     "No concern": "Rien à signaler",
@@ -99,7 +97,6 @@
     "Hooli’s result for ibuprofen 400 mg: 100, no concern, with questions for your next appointment.": "Le résultat de Hooli pour l’ibuprofène 400 mg : 100, rien à signaler, avec des questions pour votre prochain rendez-vous.",
     "Your whole home": "Toute votre maison",
     "Every product, one score": "Tous vos produits, un seul score",
-    "Calm": "Calme",
     "Look anything up, in plain words": "Cherchez tout, en mots simples",
     "What Hooli knows about ingredients, medicines and conditions, with the EU rules and the science behind it.": "Ce que Hooli sait des ingrédients, des médicaments et des situations de santé, avec les règles européennes et la science qui les fonde.",
     "All :count": "Voir les :count",
@@ -114,5 +111,7 @@
     "The app shows no advertising, and this site sets no cookies.": "L’application n’affiche aucune publicité, et ce site ne dépose aucun cookie.",
     "Where can I use Hooli, and in which languages?": "Où utiliser Hooli, et dans quelles langues ?",
     "Hooli starts in Europe. The app speaks English, Estonian and Russian, and this site English and French. Safer swaps show products sold in your country.": "Hooli démarre en Europe. L’application parle anglais, estonien et russe, et ce site anglais et français. Les alternatives proposées sont des produits vendus dans votre pays.",
-    "Hooli. Your home, scored for your hormones.": "Hooli. Votre maison, notée pour vos hormones."
+    "Hooli. Your home, scored for your hormones.": "Hooli. Votre maison, notée pour vos hormones.",
+    "Hooli: the hormone scanner for products and medicines": "Hooli : le scanner hormonal pour vos produits et médicaments",
+    "Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows the source of every answer.": "Hooli scanne vos cosmétiques, aliments, produits ménagers et médicaments, note votre maison pour vos hormones et montre la source de chaque réponse."
 }

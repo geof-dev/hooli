@@ -1,5 +1,7 @@
 <?php
 
+use Illuminate\Support\Str;
+
 it('shows the new home page, section by section', function () {
     $this->get('/')->assertOk()
         ->assertSee('The hormone scanner')
@@ -91,6 +93,22 @@ it('answers today\'s questions, without a price or a language still to come', fu
         ->assertDontSee('1 sec');
 });
 
+it('keeps the home\'s title short enough for search results, in every language', function () {
+    foreach (array_keys(config('hooli.locales')) as $locale) {
+        preg_match('/<title>(.*)<\/title>/', $this->get(localized_route('home', locale: $locale))->getContent(), $title);
+        expect(mb_strlen(html_entity_decode($title[1])))->toBeLessThanOrEqual(60);
+    }
+});
+
+it('tags each scan with one of the app\'s three levels', function () {
+    $scans = Str::between($this->get('/')->getContent(), 'aria-labelledby="scans-title"', '</section>');
+    preg_match_all('/<span class="tag tag-(\w+)">([^<]+)<\/span>/', $scans, $tags, PREG_SET_ORDER);
+
+    expect(array_map(fn (array $tag) => [$tag[1], $tag[2]], $tags))->toBe([
+        ['swap', 'Better to swap'], ['know', 'Worth knowing'], ['fine', 'No concern'], ['fine', 'No concern'],
+    ]);
+});
+
 it('carries the required disclaimer, word for word', function () {
     $this->get('/')->assertSeeText('Hooli provides information, not medical advice. It does not replace diagnosis or treatment by a health professional. Always talk to your doctor before changing a medication.');
 });
@@ -102,7 +120,9 @@ it('sets no cookies', function () {
 it('describes itself to search engines and link previews', function () {
     $html = $this->get('/')->getContent();
 
-    expect($html)->toContain('<link rel="canonical" href="'.url('/').'">')
+    expect($html)->toContain('<title>Hooli: the hormone scanner for products and medicines</title>')
+        ->toContain('<meta name="description" content="Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows the source of every answer.">')
+        ->toContain('<link rel="canonical" href="'.url('/').'">')
         ->toContain('<meta property="og:image" content="'.asset('images/og.jpg').'">')
         ->toContain('"@type":"FAQPage"')
         ->toContain('"name":"Is Hooli medical advice?"');

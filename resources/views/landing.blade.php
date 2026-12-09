@@ -1,18 +1,19 @@
 @php
     $locale = app()->getLocale();
-    $title = __('Hooli: care for your hormones, one scan at a time');
-    $description = __('Hooli is a mobile app that scans everyday products and medicines for what may affect your hormones, and answers your daily questions with calm, evidence-based advice.');
+    $title = __('Hooli: the hormone scanner for products and medicines');
+    $description = __('Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows the source of every answer.');
     $contact = config('hooli.contact');
     $stores = config('hooli.stores');
     // The header lies on the hero's pine.
     $onPine = true;
 
-    // [the screen, the product, its score, its level (or the home's "calm"), what the result shows, the screen described]
+    // [the screen, the product, its score, its level, what the result shows, the screen described]. The home's 85 is in
+    // the app's top band (80 and up), so its level is the same as a product's: fine.
     $scans = [
         ['sun', __('Sun cream SPF 50'), 40, 'swap', __('3 ingredients worth a look'), __('Hooli’s result for a sun cream: 40, better to swap. Homosalate and octocrylene, two UV filters, are worth knowing.')],
         ['chocolate', __('Milk chocolate'), 68, 'know', __('Advice that adapts to PCOS'), __('Hooli’s result for a milk chocolate: 68, worth knowing, with advice on sugar for someone with PCOS.')],
         ['ibuprofen', __('Ibuprofen 400 mg'), 100, 'fine', __('Plus questions for your doctor'), __('Hooli’s result for ibuprofen 400 mg: 100, no concern, with questions for your next appointment.')],
-        ['home', __('Your whole home'), 85, 'calm', __('Every product, one score'), __('The home screen of the Hooli app: 85 out of 100, your home is calm for your hormones.')],
+        ['home', __('Your whole home'), 85, 'fine', __('Every product, one score'), __('The home screen of the Hooli app: 85 out of 100, your home is calm for your hormones.')],
     ];
 
     // The hub: the open hubs, then the two pages that lead the way once each is out: the meningioma pill list and the
