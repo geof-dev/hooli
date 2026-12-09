@@ -65,7 +65,7 @@ Whether HRT suits you depends on your health and your history, so it's a decisio
 
 A meningioma is a usually benign tumour of the membranes around the brain. A few progestogens, mostly at high doses or over years, have been linked to it. Those most used in HRT in France, micronised progesterone and dydrogesterone, showed no extra risk in a large French study published in *The BMJ* in 2024, and neither did the levonorgestrel coil.
 
-In France, two progestogens long prescribed around menopause, nomegestrol (Lutenyl) and chlormadinone (Luteran), are no longer to be used for menopause, because of their link to meningioma. Our [list of the progestins linked to meningioma](/guides/progestins-meningioma) shows which are concerned. If you've had a meningioma, tell the doctor who prescribes your HRT, and read our [meningioma page](/conditions/meningioma). Don't stop or change your treatment on your own: talk to your doctor first.
+In France, two progestogens long prescribed around menopause, nomegestrol (Lutényl) and chlormadinone (Lutéran), are no longer to be used for menopause, because of their link to meningioma. Our [list of the progestins linked to meningioma](/guides/progestins-meningioma) shows which are concerned. If you've had a meningioma, tell the doctor who prescribes your HRT, and read our [meningioma page](/conditions/meningioma). Don't stop or change your treatment on your own: talk to your doctor first.
 
 ## Menopause diet: bones, hot flushes and herbal remedies
 

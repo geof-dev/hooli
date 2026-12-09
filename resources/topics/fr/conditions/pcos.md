@@ -34,7 +34,7 @@ facts:
       - "Une dose plus faible, un traitement plus court ou une autre option pourraient-ils convenir aussi bien ?"
       - "Dois-je passer une IRM cérébrale, maintenant ou plus tard ?"
       - "Quels symptômes doivent me faire vous appeler avant le prochain rendez-vous ?"
-related: [conditions/pregnancy, conditions/meningioma, conditions/thyroid]
+related: [medicines/combined-pill, medicines/androcur, conditions/pregnancy, conditions/meningioma, conditions/thyroid]
 faq:
   - q: "Le SOPK s’appelle-t-il maintenant SMOP ?"
     a: "Oui. Le 12 mai 2026, un consensus international publié dans The Lancet a renommé le syndrome des ovaires polykystiques. En France, l’Assurance Maladie parle de syndrome métabolique, ovarien et polyendocrinien (SMOP). Les deux noms coexisteront jusqu’à la mise à jour des recommandations internationales, prévue en 2028."

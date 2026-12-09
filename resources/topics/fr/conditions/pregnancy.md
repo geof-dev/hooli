@@ -35,7 +35,7 @@ facts:
     questions:
       - "Un autre antidouleur me conviendrait-il mieux en ce moment ?"
       - "Combien de jours de suite puis-je le prendre ?"
-related: [conditions/thyroid, conditions/pcos, conditions/endometriosis]
+related: [conditions/thyroid, medicines/levothyroxine, conditions/pcos, conditions/endometriosis]
 faq:
   - q: "Peut-on utiliser du rétinol enceinte ?"
     a: "Par précaution, les médecins conseillent souvent de mettre les rétinoïdes en pause pendant le projet de bébé et la grossesse. Les rétinoïdes contre l’acné, en crème comme en comprimé, sont contre-indiqués pendant la grossesse. Si vous avez utilisé une crème au rétinol avant de savoir, pas de panique : parlez-en à votre sage-femme ou à votre médecin."

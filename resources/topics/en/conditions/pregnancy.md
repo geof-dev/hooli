@@ -19,7 +19,7 @@ labels:
   benzophenone-3: "Benzophenone-3 (oxybenzone)"
   caffeine: "Caffeine"
   nsaid: "Ibuprofen and other NSAIDs"
-related: [conditions/thyroid, conditions/pcos, conditions/endometriosis]
+related: [conditions/thyroid, medicines/levothyroxine, conditions/pcos, conditions/endometriosis]
 faq:
   - q: "Can I use retinol while pregnant?"
     a: "Doctors often suggest pausing retinoids while you try for a baby and during pregnancy, as a precaution. Retinoid medicines for acne need your doctor's advice. If you used a retinol cream before you knew, don't panic: mention it to your midwife or doctor."

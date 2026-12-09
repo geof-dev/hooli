@@ -14,7 +14,7 @@ points:
   - "A few progestins, mostly at high doses and over years, raise the risk. After a meningioma, they are not to be used: tell every doctor who prescribes you hormones."
   - "With meningioma in your profile, Hooli's medicine notes warn you about cyproterone, nomegestrol, chlormadinone and high-dose medroxyprogesterone. They don't cover desogestrel or etonogestrel yet."
 kb: []
-related: [conditions/menopause, conditions/endometriosis, conditions/pcos]
+related: [medicines/meningioma-pill-list, medicines/desogestrel, conditions/menopause, conditions/endometriosis, conditions/pcos]
 faq:
   - q: "Is a meningioma a brain cancer?"
     a: "Usually not. A meningioma grows from the meninges, the membranes around the brain, and most are low grade, growing slowly. Some need treatment because of where they press, not because they spread."
@@ -60,16 +60,9 @@ Living with one, or after one, mostly means three habits:
 
 ## Meningioma and the pill: which progestins are concerned?
 
-Progestins, also called progestogens, act like the hormone progesterone. Most carry no known risk of meningioma. A few do, mostly at high doses taken over years. European regulators have acted on six of them:
+Progestins, also called progestogens, act like the hormone progesterone. Most carry no known risk of meningioma. A few do, mostly at high doses taken over years: cyproterone (Androcur), nomegestrol (Lutényl), chlormadinone (Lutéran), high-dose medroxyprogesterone (the Depo-Provera injection), medrogestone and promegestone. Since 2026, European rules add desogestrel (progestin-only pills such as Cerazette) and etonogestrel (the Nexplanon implant, and vaginal rings such as NuvaRing), whose extra risk is very small: about one more meningioma for every 67,300 women who use them. No extra risk was found with progesterone, dydrogesterone, or hormonal IUDs that release levonorgestrel.
 
-- **cyproterone acetate** (Androcur), in 2020
-- **nomegestrol acetate** (Lutényl) and **chlormadinone acetate** (Lutéran), in 2022, at high doses
-- **medroxyprogesterone acetate** at high doses, including the Depo-Provera injection, in 2024
-- **desogestrel** (progestin-only pills such as Cerazette) and **etonogestrel** (the Nexplanon implant, and vaginal rings such as NuvaRing), in 2026. Their extra risk is very small: about one more meningioma for every 67,300 women who use them for more than a year.
-
-A large French study published in *The BMJ* in 2024 also found a higher risk after a year or more of medrogestone or promegestone. It found no extra risk with progesterone, dydrogesterone, or hormonal IUDs that release levonorgestrel.
-
-The risk grows with the dose and the length of treatment, and meningiomas are uncommon to begin with: most people who take these medicines will never have one. Our [list of the pills and progestins linked to meningioma](/guides/progestins-meningioma) gives each medicine, its brand names, what regulators decided and what to ask. If you take one, don't stop on your own: talk to your doctor first.
+The risk grows with the dose and the length of treatment, and meningiomas are uncommon to begin with: most people who take these medicines will never have one. Our [list of the pills and progestins linked to meningioma](/medicines/pills-linked-to-meningioma) gives each medicine, its brand names, what regulators decided and what to ask. If you take one, don't stop on your own: talk to your doctor first.
 
 ## After a meningioma: medicines to avoid, and what to ask
 
@@ -92,7 +85,7 @@ No ingredient in Hooli's notes changes its level for a meningioma: the evidence 
 
 With meningioma in your profile, Hooli's medicine notes cover four progestins not to be used after a meningioma. Scan the box of cyproterone, nomegestrol or chlormadinone, and the note for you says, in the app's words: "It is not to be used by anyone who has or has had a meningioma. Talk to your doctor soon, and don't stop on your own." For medroxyprogesterone, it says the same of high doses, except to treat cancer. Each note comes with what European regulators decided and the questions to ask.
 
-Hooli has no notes yet on desogestrel or etonogestrel, so it doesn't flag them after a meningioma: if you use one of them, ask your doctor or pharmacist. Every other scan works as it does for everyone. Your health profile stays on your phone.
+Hooli has no notes yet on desogestrel or etonogestrel, so it doesn't flag them after a meningioma: if you use one of them, talk to your doctor. Every other scan works as it does for everyone. Your health profile stays on your phone.
 
 ## Sources
 

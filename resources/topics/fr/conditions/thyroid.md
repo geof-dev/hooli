@@ -40,12 +40,12 @@ facts:
   biotin:
     role: "Vitamine B7"
     why: "Une vitamine B, souvent présente dans les compléments pour les cheveux et les ongles."
-related: [conditions/pregnancy, conditions/menopause, conditions/pcos]
+related: [medicines/levothyroxine, conditions/pregnancy, conditions/menopause, conditions/pcos]
 faq:
   - q: "Peut-on boire un café avec le Levothyrox ?"
     a: "Pas en même temps. Le café diminue l’absorption de la lévothyroxine. Prenez votre comprimé à jeun avec de l’eau, une demi-heure avant le petit-déjeuner, et attendez avant votre premier café."
   - q: "Combien de temps entre le Levothyrox et le fer ou le calcium ?"
-    a: "La notice de Levothyrox demande plus de deux heures si possible ; les recommandations américaines citent quatre heures comme écart habituel. Hooli signale le calcium et le fer pendant les quatre heures qui suivent votre comprimé."
+    a: "La notice de Levothyrox demande plus de deux heures si possible ; les recommandations américaines citent quatre heures comme écart habituel. Hooli signale le calcium et le fer dans les compléments, et rappelle de les garder à quatre heures de votre comprimé."
   - q: "Faut-il arrêter la biotine avant une prise de sang ?"
     a: "Demandez à votre médecin. La biotine peut fausser les résultats d’analyses, dont celles de la thyroïde. Dites au médecin et au laboratoire que vous en prenez : votre médecin pourra vous demander de l’arrêter quelque temps avant l’analyse."
   - q: "Le soja est-il mauvais pour la thyroïde ?"

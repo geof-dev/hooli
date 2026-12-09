@@ -17,7 +17,7 @@ kb: [combined-contraceptive, cyproterone]
 labels:
   combined-contraceptive: "The combined pill"
   cyproterone: "Cyproterone (Androcur)"
-related: [conditions/pregnancy, conditions/meningioma, conditions/thyroid]
+related: [medicines/combined-pill, medicines/androcur, conditions/pregnancy, conditions/meningioma, conditions/thyroid]
 faq:
   - q: "Is PCOS now called PMOS?"
     a: "Yes. On 12 May 2026, an international consensus published in The Lancet renamed polycystic ovary syndrome polyendocrine metabolic ovarian syndrome (PMOS). The condition is the same; both names will be used until the international guideline adopts PMOS in its 2028 update."

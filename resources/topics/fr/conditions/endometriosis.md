@@ -23,7 +23,7 @@ facts:
     questions:
       - "Combien de temps dois-je le prendre ?"
       - "Que faire si mon moral baisse ?"
-related: [conditions/meningioma, conditions/pcos, conditions/pregnancy]
+related: [medicines/visanne, medicines/luteran, conditions/meningioma, conditions/pcos, conditions/pregnancy]
 faq:
   - q: "Quels sont les premiers signes de l’endométriose ?"
     a: "Des règles très douloureuses sont le signe le plus fréquent, souvent avec des règles abondantes, des douleurs pelviennes en dehors des règles, des douleurs pendant ou après les rapports, des ballonnements ou des nausées, et parfois des difficultés à concevoir. Si la douleur vous empêche de vivre normalement, consultez."

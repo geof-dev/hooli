@@ -19,12 +19,12 @@ labels:
   triclosan: "Triclosan"
   iodine: "Iodine"
   biotin: "Biotin"
-related: [conditions/pregnancy, conditions/menopause, conditions/pcos]
+related: [medicines/levothyroxine, conditions/pregnancy, conditions/menopause, conditions/pcos]
 faq:
   - q: "Can I drink coffee with levothyroxine?"
     a: "Not at the same time. Coffee lowers how much levothyroxine you absorb. Take your tablet with water on an empty stomach, 30 to 60 minutes before breakfast and before any drink with caffeine."
   - q: "How long should I wait between levothyroxine and calcium or iron?"
-    a: "Several hours. Leaflets ask you to keep them apart, and the American Thyroid Association says a four-hour gap is the traditional one. Hooli flags calcium and iron for the four hours after your tablet."
+    a: "Several hours. Leaflets ask you to keep them apart, and the American Thyroid Association says a four-hour gap is the traditional one. Hooli flags calcium and iron in supplements, and reminds you to keep them four hours from your tablet."
   - q: "Should I stop biotin before a thyroid blood test?"
     a: "Ask your doctor. Biotin can make lab tests, thyroid tests included, read wrong. Tell your doctor and the lab you take it: your doctor may ask you to stop it for a while before the test."
   - q: "Is soy bad for the thyroid?"
@@ -61,7 +61,8 @@ More isn't better. The NHS warns that high doses of iodine taken for a long time
 
 ## Biotin and thyroid blood tests
 
-Biotin, vitamin B7, is in many supplements for hair, skin and nails, and in some multivitamins. In large amounts, it can make some lab tests read wrong. The US Food and Drug Administration has warned about it, and the NHS notes that biotin can affect your thyroid tests. 
+Biotin, vitamin B7, is in many supplements for hair, skin and nails, and in some multivitamins. In large amounts, it can make some lab tests read wrong. The US Food and Drug Administration has warned about it, and the NHS notes that biotin can affect your thyroid tests.
+
 The fix is simple: tell your doctor and the lab that you take biotin. Your doctor may ask you to stop it for a while before a blood test.
 
 ## Thyroid and endocrine disruptors: what matters in your products

@@ -16,7 +16,7 @@ points:
 kb: [dienogest]
 labels:
   dienogest: "Dienogest (Visanne)"
-related: [conditions/meningioma, conditions/pcos, conditions/pregnancy]
+related: [medicines/visanne, medicines/luteran, conditions/meningioma, conditions/pcos, conditions/pregnancy]
 faq:
   - q: "What are the first signs of endometriosis?"
     a: "Severe period pain is the most common sign, often with heavy periods, pelvic pain that lasts beyond your period, pain during or after sex, bloating or nausea, and sometimes difficulty getting pregnant. If pain stops you from living normally, see your doctor."

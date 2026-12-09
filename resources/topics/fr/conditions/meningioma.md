@@ -14,7 +14,7 @@ points:
   - "À l’arrêt de la cyprotérone, la plupart des méningiomes associés régressent ou se stabilisent : la chirurgie n’est pas toujours nécessaire."
   - "Avec le méningiome dans votre profil, les fiches médicaments de Hooli vous alertent sur la cyprotérone, le nomégestrol, la chlormadinone et la médroxyprogestérone à forte dose. Elles ne couvrent pas encore le désogestrel ni l’étonogestrel."
 kb: []
-related: [conditions/menopause, conditions/endometriosis, conditions/pcos]
+related: [medicines/meningioma-pill-list, medicines/desogestrel, conditions/menopause, conditions/endometriosis, conditions/pcos]
 faq:
   - q: "Un méningiome est-il un cancer du cerveau ?"
     a: "Le plus souvent, non. Il se développe à partir des méninges, les enveloppes du cerveau, et grossit lentement. Il peut toutefois appuyer sur le cerveau ou sur des nerfs, et nécessiter un traitement selon sa taille et sa place."
@@ -56,19 +56,11 @@ Au quotidien, trois habitudes comptent :
 
 ## Méningiome et pilule : quels progestatifs sont concernés ?
 
-Les progestatifs agissent comme la progestérone. La plupart ne présentent aucun risque connu de méningiome. L’ANSM en classe cinq comme progestatifs à risque :
+Les progestatifs agissent comme la progestérone. La plupart ne présentent aucun risque connu de méningiome. L’ANSM en classe cinq comme progestatifs à risque : la cyprotérone (Androcur), le nomégestrol (Lutényl), la chlormadinone (Lutéran), la médrogestone (Colprone) et la médroxyprogestérone (Depo Provera). Le risque augmente avec la dose et la durée, et ces traitements font l’objet d’un suivi renforcé : réévaluation chaque année, IRM dans certaines situations, attestation annuelle d’information.
 
-- l’acétate de **cyprotérone** (Androcur et génériques)
-- l’acétate de **nomégestrol** (Lutényl et génériques)
-- l’acétate de **chlormadinone** (Lutéran et génériques)
-- la **médrogestone** (Colprone)
-- l’acétate de **médroxyprogestérone** (Depo Provera)
+Pour le désogestrel, une pilule progestative (Cerazette, Optimizette, Antigone, Elfasette et génériques), l’ANSM décrit un risque très faible : environ un cas supplémentaire pour un peu plus de 67 000 utilisatrices, un peu plus élevé après 45 ans ou après de longues années, et qui disparaît un an après l’arrêt. Une grande étude française, publiée dans *The BMJ* en 2024, n’a trouvé aucun surrisque avec la progestérone (Utrogestan), la dydrogestérone (Duphaston) ni les stérilets hormonaux au lévonorgestrel.
 
-Le risque augmente avec la dose et la durée. Pour la cyprotérone, le nomégestrol et la chlormadinone, l’ANSM demande une réévaluation au moins une fois par an, une IRM dans certaines situations et, au-delà d’un an, une attestation annuelle d’information, signée avec votre médecin et à présenter en pharmacie.
-
-Une grande étude française, publiée dans *The BMJ* en 2024, n’a trouvé aucun surrisque avec la progestérone (Utrogestan), la dydrogestérone (Duphaston) ni les stérilets hormonaux au lévonorgestrel. Pour le désogestrel, une pilule progestative (Cerazette, Optimizette, Antigone, Elfasette et génériques), l’ANSM décrit un risque très faible : environ un cas supplémentaire pour un peu plus de 67 000 utilisatrices, un peu plus élevé après 45 ans ou après de longues années, et qui disparaît un an après l’arrêt.
-
-Notre [liste des pilules et progestatifs liés au méningiome](/fr/guides/progestatifs-meningiome) détaille chaque médicament, ce qu’ont décidé les autorités et les questions à poser. Si vous prenez l’un d’eux, ne l’arrêtez pas de vous-même : parlez-en d’abord à votre médecin.
+Notre [liste des pilules et progestatifs liés au méningiome](/fr/medicaments/liste-pilules-meningiome) détaille chaque médicament, ce qu’ont décidé les autorités et les questions à poser. Si vous prenez l’un d’eux, ne l’arrêtez pas de vous-même : parlez-en d’abord à votre médecin.
 
 ## Après un méningiome : les médicaments à éviter
 
@@ -91,7 +83,7 @@ Aucun ingrédient des notes de Hooli ne change de niveau pour un méningiome : 
 
 Avec le méningiome dans votre profil, les fiches médicaments de Hooli couvrent quatre progestatifs à ne pas utiliser après un méningiome. Scannez une boîte de cyprotérone, de nomégestrol ou de chlormadinone : la note pour vous rappelle que ce médicament ne doit pas être utilisé après un méningiome, et vous invite à en parler vite à votre médecin, sans arrêter de vous-même. Pour la médroxyprogestérone, elle dit la même chose des fortes doses, sauf pour traiter un cancer. Chaque fiche donne aussi ce qu’ont décidé les autorités européennes et les questions à poser.
 
-Hooli n’a pas encore de fiche sur le désogestrel ni l’étonogestrel, et ne les signale donc pas après un méningiome : si vous en utilisez un, parlez-en à votre médecin ou à votre pharmacien. L’application est en anglais, en estonien et en russe. Votre profil de santé reste sur votre téléphone.
+Hooli n’a pas encore de fiche sur le désogestrel ni l’étonogestrel, et ne les signale donc pas après un méningiome : si vous en utilisez un, parlez-en à votre médecin. L’application est en anglais, en estonien et en russe. Votre profil de santé reste sur votre téléphone.
 
 ## Sources
 
