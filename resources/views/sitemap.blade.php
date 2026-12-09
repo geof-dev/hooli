@@ -1,12 +1,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-@foreach ($pages as $alternates)
-@foreach ($alternates as $url)
+@foreach ($pages as $page)
+@foreach ($page['urls'] as $url)
     <url>
         <loc>{{ $url }}</loc>
-@foreach ($alternates as $locale => $alternate)
+@if ($page['lastmod'])
+        <lastmod>{{ $page['lastmod'] }}</lastmod>
+@endif
+@foreach ($page['urls'] as $locale => $alternate)
         <xhtml:link rel="alternate" hreflang="{{ $locale }}" href="{{ $alternate }}"/>
 @endforeach
-        <xhtml:link rel="alternate" hreflang="x-default" href="{{ $alternates['en'] }}"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="{{ $page['urls']['en'] ?? \Illuminate\Support\Arr::first($page['urls']) }}"/>
     </url>
 @endforeach
 @endforeach

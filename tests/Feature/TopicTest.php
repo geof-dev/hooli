@@ -1,7 +1,8 @@
 <?php
 
 // The pages read test topics (tests/fixtures/topics): parabens is live in English and French, phthalates a draft in
-// English but live in French, androcur live in English only.
+// English but live in French, androcur live in English only. The meningioma pill list, live in English, is read only by
+// the tests that add it to the config.
 beforeEach(function () {
     config([
         'hooli.topics_path' => base_path('tests/fixtures/topics'),
@@ -18,7 +19,8 @@ it('shows a live topic with its facts, its FAQ and what search engines read', fu
     expect($html)->toContain('"@type":"Article"')->toContain('"@type":"BreadcrumbList"')->toContain('"@type":"FAQPage"')
         ->toContain('<link rel="canonical" href="'.url('/ingredients/parabens').'">')
         ->toContain('<link rel="alternate" hreflang="fr" href="'.url('/fr/ingredients/parabenes').'">')
-        ->not->toContain('reviewedBy');
+        ->not->toContain('reviewedBy')
+        ->not->toContain('name="robots"');
 });
 
 it('hides a draft in production and shows it, marked, locally', function () {
@@ -54,15 +56,17 @@ it('makes the only live translation of a page the default for search engines', f
         ->not->toContain('og:locale:alternate');
 });
 
-it('links related pages only once they are live', function () {
+it('links related pages, and pages named in the text, only once they are live', function () {
     config(['hooli.show_drafts' => false]);
-    $this->get('/ingredients/parabens')->assertDontSee('href="'.url('/ingredients/phthalates').'"', false);
+    $this->get('/ingredients/parabens')->assertDontSee('href="'.url('/ingredients/phthalates').'"', false)
+        ->assertDontSee('href="/ingredients/phthalates"', false)->assertSee('next to phthalates in the same products', false);
     $this->get('/fr/ingredients/parabenes')->assertSee('href="'.url('/fr/ingredients/phtalates').'"', false);
     config(['hooli.show_drafts' => true]);
-    $this->get('/ingredients/parabens')->assertSee('href="'.url('/ingredients/phthalates').'"', false);
+    $this->get('/ingredients/parabens')->assertSee('href="'.url('/ingredients/phthalates').'"', false)
+        ->assertSee('next to <a href="/ingredients/phthalates">phthalates</a> in the same products', false);
 });
 
-it('shows a medicine\'s questions for the doctor, and who checked the page when someone did', function () {
+it('shows a medicine\'s questions for the doctor, and who checked the page, and when, when someone did', function () {
     $html = $this->get('/medicines/androcur')->assertOk()
         ->assertSee('Progestin')->assertSee('Talk to your doctor')
         ->assertSee('Should I have a brain MRI, now or later?')
@@ -70,16 +74,30 @@ it('shows a medicine\'s questions for the doctor, and who checked the page when 
         ->assertSee('on your own')
         ->assertSee('Reviewed by Dr Jane Doe, Gynaecologist')
         ->getContent();
-    expect($html)->toContain('"@type":"WebPage","url":"'.url('/medicines/androcur').'","reviewedBy":{"@type":"Person","name":"Dr Jane Doe","jobTitle":"Gynaecologist"},"lastReviewed":"2026-12-09"')
+    // The day of the check, not the day the page was last updated (2026-12-09).
+    expect($html)->toContain('"@type":"WebPage","url":"'.url('/medicines/androcur').'","reviewedBy":{"@type":"Person","name":"Dr Jane Doe","jobTitle":"Gynaecologist"},"lastReviewed":"2026-12-01"}')
         ->not->toContain('"@type":"FAQPage"');
+
+    // A check with no date claims none.
+    config(['hooli.topics.medicines' => ['androcur', 'meningioma-pill-list']]);
+    expect($this->get('/medicines/meningioma-pill-list')->assertOk()->getContent())
+        ->toContain('"@type":"WebPage","url":"'.url('/medicines/meningioma-pill-list').'","reviewedBy":{"@type":"Person","name":"Dr Jane Doe","jobTitle":"Gynaecologist"}}')
+        ->not->toContain('lastReviewed');
 });
 
 it('names each ingredient or medicine of the facts card, or the page itself when it has one', function () {
-    expect(factsCard($this->get('/ingredients/parabens')->getContent()))
+    // The facts card of a page's HTML, so what it says isn't confused with the rest of the page.
+    $factsCard = function (string $html): string {
+        preg_match('/<section[^>]*aria-labelledby="facts-title".*?<\/section>/s', $html, $card);
+
+        return $card[0] ?? '';
+    };
+
+    expect($factsCard($this->get('/ingredients/parabens')->getContent()))
         ->toContain('>Propylparaben</h3>')->toContain('>Banned parabens</h3>');
-    expect(factsCard($this->get('/fr/ingredients/parabenes')->getContent()))
+    expect($factsCard($this->get('/fr/ingredients/parabenes')->getContent()))
         ->toContain('>Propylparabène</h3>')->toContain('>Parabènes interdits</h3>');
-    expect(factsCard($this->get('/medicines/androcur')->getContent()))->toContain('>Androcur</h3>');
+    expect($factsCard($this->get('/medicines/androcur')->getContent()))->toContain('>Androcur</h3>');
 });
 
 it('has every word of a topic page in French', function () {
@@ -95,11 +113,3 @@ it('has every word of a topic page in French', function () {
 
     expect(array_unique($missing))->toBe([]);
 });
-
-// The facts card of a page's HTML, so what it says isn't confused with the rest of the page.
-function factsCard(string $html): string
-{
-    preg_match('/<section[^>]*aria-labelledby="facts-title".*?<\/section>/s', $html, $card);
-
-    return $card[0] ?? '';
-}

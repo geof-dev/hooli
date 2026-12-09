@@ -10,6 +10,7 @@ live: true
 reviewed_by:
   name: "Dr Jane Doe"
   title: "Gynaecologist"
+  date: '2026-12-01'
 points:
   - "Cyproterone acetate is a progestin, sold as Androcur."
   - "At high doses, it is linked to a higher risk of meningioma."

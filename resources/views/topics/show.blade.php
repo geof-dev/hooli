@@ -7,10 +7,8 @@
     if (! $topic->live) {
         $robots = 'noindex';
     }
-    $hubLink = [
-        'name' => ['ingredients' => __('Ingredients'), 'medicines' => __('Medicines'), 'conditions' => __('Conditions')][$topic->kind],
-        'url' => localized_route($topic->kind),
-    ];
+    $hub = \App\Hub::get($topic->kind, $locale);
+    $hubLink = ['name' => $hub->name, 'url' => $hub->url()];
     $facts = $topic->facts();
     $related = $topic->related();
 
@@ -26,11 +24,12 @@
             ['@type' => 'ListItem', 'position' => 3, 'name' => $topic->short, 'item' => $topic->url()],
         ]],
     ];
-    // Only a real check by a health professional is claimed. Schema.org says who reviewed a page on the page itself.
+    // Only a real check by a health professional is claimed, and its day only when the page gives it. Schema.org says
+    // who reviewed a page on the page itself.
     if ($topic->reviewedBy) {
         $jsonLd[] = ['@context' => 'https://schema.org', '@type' => 'WebPage', 'url' => $topic->url(),
-            'reviewedBy' => ['@type' => 'Person', 'name' => $topic->reviewedBy['name'], 'jobTitle' => $topic->reviewedBy['title']],
-            'lastReviewed' => $topic->updated->toDateString()];
+            'reviewedBy' => ['@type' => 'Person', 'name' => $topic->reviewedBy['name'], 'jobTitle' => $topic->reviewedBy['title']]]
+            + (isset($topic->reviewedBy['date']) ? ['lastReviewed' => \Illuminate\Support\Carbon::parse($topic->reviewedBy['date'])->toDateString()] : []);
     }
     if ($topic->faq) {
         $jsonLd[] = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => array_map(fn (array $item) => [
@@ -66,45 +65,16 @@
 
         <div class="gutter pb-14 sm:pb-20">
             <div class="wrap grid gap-10 border-t-[1.5px] border-ink pt-10 sm:pt-14 lg:grid-cols-[14rem_minmax(0,41rem)] lg:justify-between lg:gap-16">
-                {{-- The sections, to jump to: beside the text on wide screens, folded above it on phones. --}}
-                <nav aria-labelledby="contents-title">
-                    <details class="group rounded-[20px] bg-white shadow-[0_0_0_1px_var(--color-line)] lg:hidden">
-                        <summary class="flex cursor-pointer list-none items-center justify-between px-5 py-4 font-semibold [&::-webkit-details-marker]:hidden">
-                            {{ __('On this page') }}
-                            <svg viewBox="0 0 16 16" class="size-4 text-sage-deep transition group-open:rotate-45" aria-hidden="true"><path d="M8 2v12M2 8h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                        </summary>
-                        <ol class="grid gap-2 px-5 pb-5 text-[16px]">
-                            @foreach ($topic->contents as $id => $heading)
-                                <li><a class="text-ink-2 hover:text-ink hover:underline" href="#{{ $id }}">{{ $heading }}</a></li>
-                            @endforeach
-                        </ol>
-                    </details>
-                    <div class="sticky top-8 hidden gap-3 lg:grid">
-                        <p id="contents-title" class="font-semibold">{{ __('On this page') }}</p>
-                        <ol class="grid gap-2.5 border-l border-line text-[15px] leading-snug">
-                            @foreach ($topic->contents as $id => $heading)
-                                <li><a class="-ml-px block border-l border-transparent pl-4 text-ink-2 hover:border-sage-deep hover:text-ink" href="#{{ $id }}">{{ $heading }}</a></li>
-                            @endforeach
-                        </ol>
-                    </div>
-                </nav>
+                @include('partials.contents', ['contents' => $topic->contents, 'surface' => 'bg-white'])
 
                 <article class="grid gap-10">
-                    {{-- The answer first, for the reader in a hurry. --}}
-                    <div class="rounded-[24px] bg-mist p-6 sm:p-8">
-                        <p class="font-display text-[26px] leading-tight">{{ __('In short') }}</p>
-                        <ul class="mt-4 grid gap-3">
-                            @foreach ($topic->points as $point)
-                                <li class="flex gap-3"><span class="mt-[.6em] size-2 shrink-0 rounded-full bg-sage-deep"></span>{{ $point }}</li>
-                            @endforeach
-                        </ul>
-                    </div>
+                    @include('partials.in-short', ['points' => $topic->points, 'box' => 'bg-mist', 'dot' => 'bg-sage-deep'])
 
                     @if ($facts)
                         @include('topics.facts', ['facts' => $facts])
                     @endif
 
-                    <div class="prose">{!! $topic->html !!}</div>
+                    <div class="prose">{!! \App\Links::withoutDrafts($topic->html) !!}</div>
 
                     @if ($topic->faq)
                         <section class="grid gap-6" aria-labelledby="faq-title">
@@ -123,10 +93,7 @@
                         </section>
                     @endif
 
-                    <p class="rounded-[20px] bg-blush-pale p-5 text-[16px] text-clay">
-                        <span class="font-semibold">{{ __('Hooli provides information, not medical advice.') }}</span>
-                        {{ __('It does not replace diagnosis or treatment by a health professional. Always talk to your doctor before changing a medication.') }}
-                    </p>
+                    @include('partials.disclaimer')
                 </article>
             </div>
         </div>

@@ -5,6 +5,7 @@ namespace App;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
+use Illuminate\Support\Str;
 
 /**
  * A topic: the page on one ingredient, medicine or condition (its kind), written once per language in
@@ -27,9 +28,10 @@ final class Topic
      * @param  list<string>  $kb  the ids of the app's notes this page shows (App\Kb), in its facts card
      * @param  array<string, string>  $labels  what the facts card calls each kb id, in the page's language (the app's names are for matching labels, not for reading)
      * @param  array<string, array<string, mixed>>  $translatedFacts  on a page not in English, those notes in its language, by kb id
+     * @param  list<string>  $aliases  other names a reader may search the page by, besides its titles and the app's names
      * @param  list<string>  $related  the topics this one leads to, as kind/key
      * @param  list<array{q: string, a: string}>  $faq
-     * @param  array{name: string, title: string}|null  $reviewedBy  the health professional who checked the page, if one has
+     * @param  array{name: string, title: string, date?: string}|null  $reviewedBy  the health professional who checked the page, if one has, and the day they did (YYYY-MM-DD), if given
      * @param  array<string, string>  $contents  the text's sections, by the id of their heading
      */
     public function __construct(
@@ -46,6 +48,7 @@ final class Topic
         public readonly array $kb,
         public readonly array $labels,
         public readonly array $translatedFacts,
+        public readonly array $aliases,
         public readonly array $related,
         public readonly array $faq,
         public readonly ?array $reviewedBy,
@@ -66,6 +69,29 @@ final class Topic
             ->flatMap(fn (array $keys, string $kind) => array_map(fn (string $key) => self::get($kind, $key, $locale), $keys))
             ->filter(fn (?self $topic) => $topic?->visible())
             ->values();
+    }
+
+    /**
+     * What the search box looks through: every visible topic of a language, with its title, short title, address and
+     * kind, and its terms: the titles, the page's names for its ingredients or medicines, the app's names for them and
+     * the page's aliases, in lower-case ASCII, so a search finds them with or without accents and capitals. The app's
+     * names hold Estonian and Russian words too: they are for finding a page, never shown.
+     *
+     * @return list<array{title: string, short: string, url: string, kind: string, terms: string}>
+     */
+    public static function searchIndex(string $locale): array
+    {
+        return self::all($locale)->map(fn (self $topic) => [
+            'title' => $topic->title,
+            'short' => $topic->short,
+            'url' => $topic->url(),
+            'kind' => $topic->kind,
+            'terms' => collect([$topic->title, $topic->short, ...array_values($topic->labels), ...$topic->aliases])
+                ->merge(collect($topic->kb)->flatMap(fn (string $id) => (Kb::substance($id) ?? Kb::medicine($id))['names'] ?? []))
+                ->map(fn (string $term) => Str::lower(Str::ascii($term)))
+                ->unique()
+                ->implode(' '),
+        ])->all();
     }
 
     public static function find(string $kind, string $locale, string $slug): ?self
@@ -158,6 +184,7 @@ final class Topic
             kb: $meta['kb'] ?? [],
             labels: $meta['labels'] ?? [],
             translatedFacts: $meta['facts'] ?? [],
+            aliases: $meta['aliases'] ?? [],
             related: $meta['related'] ?? [],
             faq: $meta['faq'] ?? [],
             reviewedBy: $meta['reviewed_by'] ?? null,

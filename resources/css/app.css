@@ -172,6 +172,29 @@
         color: var(--color-clay-deep);
     }
 
+    /* The search box of the hubs: large, white, outlined in ink, with its magnifier inside it, so that the box is
+     * all there is to hide without JavaScript. */
+    .topic-search {
+        width: 100%;
+        border-radius: 16px;
+        background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2324302A' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 20px center / 20px;
+        padding: 17px 20px 17px 52px;
+        box-shadow: 0 0 0 1.5px var(--color-ink);
+        color: var(--color-ink);
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    @media (min-width: 640px) {
+        .topic-search {
+            font-size: 18px;
+        }
+    }
+
+    .topic-search::placeholder {
+        color: var(--color-ink-2);
+    }
+
     /* ---------------------------------------------------------------------------------------------------------
      * A guide's text, written in Markdown (resources/guides). Set for reading: a little larger than the page,
      * looser lines, sections that breathe. Tables scroll on their own on phones instead of the page.

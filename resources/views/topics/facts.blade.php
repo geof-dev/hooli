@@ -6,11 +6,6 @@
     it, and the questions to bring to the doctor. Nothing is red, as in the app.
 --}}
 @php
-    $levels = [
-        'fine' => ['tag-fine', __('No concern')],
-        'know' => ['tag-know', __('Worth knowing')],
-        'swap' => ['tag-swap', __('Better to swap')],
-    ];
     $tones = ['doctor' => ['tag-know', __('Talk to your doctor')], 'info' => ['tag-fine', __('Good to know')]];
     $hormones = [
         'oestrogen' => __('Oestrogen'), 'testosterone' => __('Testosterone'), 'thyroid' => __('Thyroid hormones'),
@@ -25,7 +20,6 @@
     <ul class="mt-6 grid gap-6">
         @foreach ($facts as $fact)
             @php
-                [$tagClass, $tagWord] = $fact['type'] === 'substance' ? $levels[$fact['level']] : $tones[$fact['tone']];
                 $what = $fact['role'] ?? $fact['family'] ?? null;
                 $text = $fact['why'] ?? $fact['summary'] ?? null;
             @endphp
@@ -33,7 +27,11 @@
                 <div class="grid gap-2">
                     <h3 class="text-[25px] leading-tight">{{ $fact['label'] }}</h3>
                     <p class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-                        <span class="tag {{ $tagClass }}">{{ $tagWord }}</span>
+                        @if ($fact['type'] === 'substance')
+                            @include('topics.level', ['level' => $fact['level']])
+                        @else
+                            <span class="tag {{ $tones[$fact['tone']][0] }}">{{ $tones[$fact['tone']][1] }}</span>
+                        @endif
                         @if ($what)
                             <span class="text-[15px] font-semibold text-sage-deep">{{ $what }}</span>
                         @endif

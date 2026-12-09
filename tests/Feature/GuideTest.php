@@ -1,6 +1,9 @@
 <?php
 
 use App\Guide;
+use App\Hub;
+use App\Links;
+use App\Topic;
 
 it('has every guide in every language', function () {
     foreach (array_keys(config('hooli.locales')) as $locale) {
@@ -33,7 +36,8 @@ it('shows a guide with its key points, its sections and the structured data sear
 it('leads only to pages that exist', function () {
     foreach (array_keys(config('hooli.locales')) as $locale) {
         foreach (Guide::all($locale) as $guide) {
-            preg_match_all('/href="(\/[^"#]*)"/', $guide->html, $links);
+            // As the page shows it: a link to a page that isn't out yet is plain text.
+            preg_match_all('/href="(\/[^"#]*)"/', Links::withoutDrafts($guide->html), $links);
             foreach ($links[1] as $link) {
                 $this->get($link)->assertOk();
             }
@@ -57,7 +61,12 @@ it('gives search engines a sitemap of every page in every language', function ()
     $response = $this->get('/sitemap.xml')->assertOk()->assertHeader('Content-Type', 'application/xml');
     $xml = simplexml_load_string($response->getContent());
 
-    expect($xml->url)->toHaveCount(2 * (3 + count(config('hooli.guides'))));
+    // The home, the guides and the privacy policy in each language, then each guide, hub and topic in the languages
+    // it is out in.
+    $locales = array_keys(config('hooli.locales'));
+    $pages = collect($locales)->sum(fn (string $locale) => 3 + Guide::all($locale)->count() + Topic::all($locale)->count()
+        + collect(config('hooli.topics'))->keys()->filter(fn (string $kind) => Hub::get($kind, $locale)->visible())->count());
+    expect($xml->url)->toHaveCount($pages);
     expect($response->getContent())
         ->toContain('<xhtml:link rel="alternate" hreflang="fr" href="'.url('/fr/guides/perturbateurs-endocriniens').'"/>');
     expect(file_get_contents(public_path('robots.txt')))->toContain('Sitemap: https://gethooli.app/sitemap.xml');
