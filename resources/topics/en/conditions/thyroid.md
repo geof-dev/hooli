@@ -96,7 +96,7 @@ With a thyroid condition in your profile, every scan points out ingredients stud
 - **Iodine in a supplement** goes from "No concern" to "Worth knowing": "Large amounts of iodine, as in kelp supplements, can upset a thyroid condition. Ask your doctor before taking it."
 - **Biotin in a supplement** goes to "Worth knowing": "Biotin can make thyroid blood tests read wrong. Tell your doctor you take it, and ask whether to pause it before a test."
 
-If you also say you take levothyroxine, Hooli tells you what to keep four hours from your tablet, like calcium and iron, and points out soy foods and drinks. What you tell Hooli about your health stays on your phone.
+If you also say you take levothyroxine, Hooli tells you what to keep four hours from your tablet, like calcium and iron, and points out soy foods and drinks. Your health profile stays on your phone.
 
 ## Sources
 

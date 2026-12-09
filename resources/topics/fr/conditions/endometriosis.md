@@ -12,7 +12,7 @@ points:
   - "L’endométriose touche près de 10 % des femmes en âge d’avoir des enfants, soit 1,5 à 2,5 millions en France. Le diagnostic arrive souvent après des années."
   - "Elle ne se guérit pas encore, mais la douleur se traite : antalgiques, traitements hormonaux comme la pilule ou un progestatif, parfois chirurgie."
   - "Aucun régime n’a fait la preuve de son efficacité. Bien manger et prendre soin de sa qualité de vie restent utiles."
-  - "Avec l’endométriose dans votre profil, chaque scan Hooli signale les ingrédients étudiés comme perturbateurs endocriniens, et les fiches médicaments expliquent les traitements progestatifs."
+  - "Avec l’endométriose dans votre profil, chaque scan Hooli signale les ingrédients étudiés comme perturbateurs endocriniens, et ses fiches médicaments expliquent le diénogest (Visanne), la chlormadinone et le nomégestrol."
 kb: [dienogest]
 labels:
   dienogest: "Diénogest (Visanne)"
@@ -91,9 +91,9 @@ Notre [guide des perturbateurs endocriniens](/fr/guides/perturbateurs-endocrinie
 
 ## Ce que Hooli change quand vous choisissez l’endométriose
 
-Avec l’endométriose dans votre profil, chaque scan signale les ingrédients étudiés comme perturbateurs endocriniens, avec des mots simples et ce que disent les règles européennes. Les fiches médicaments expliquent les traitements progestatifs : scannez la boîte de votre traitement, et Hooli affiche sa note, comme celle de cette page, avec les questions à poser à votre médecin. Si vous indiquez aussi prendre un progestatif, Hooli vous dit ce qu’ont décidé les autorités européennes à son sujet.
+Avec l’endométriose dans votre profil, chaque scan signale les ingrédients étudiés comme perturbateurs endocriniens, avec des mots simples et ce que disent les règles européennes. Hooli a des fiches sur le diénogest (Visanne), la chlormadinone (Lutéran) et le nomégestrol (Lutényl) : scannez la boîte, et Hooli affiche la fiche, comme celle de cette page, avec les questions à poser à votre médecin. Les fiches de la chlormadinone et du nomégestrol disent aussi ce qu’ont décidé les autorités européennes. Les autres progestatifs n’ont pas encore de fiche.
 
-L’application est en anglais, en estonien et en russe. Ce que vous lui dites de votre santé reste sur votre téléphone.
+L’application est en anglais, en estonien et en russe. Votre profil de santé reste sur votre téléphone.
 
 ## Sources
 

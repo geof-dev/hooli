@@ -119,7 +119,7 @@ Avec un trouble thyroïdien dans votre profil, chaque scan signale les ingrédie
 - **L’iode dans un complément** passe de « Rien à signaler » à « Bon à savoir », avec le conseil d’en parler à votre médecin avant d’en prendre.
 - **La biotine dans un complément** passe à « Bon à savoir » : dites à votre médecin que vous en prenez, et demandez s’il faut l’arrêter avant une analyse.
 
-Si vous indiquez aussi prendre de la lévothyroxine, Hooli vous dit quoi garder à quatre heures de votre comprimé, comme le calcium et le fer, et signale les aliments et boissons au soja. L’application est en anglais, en estonien et en russe, et ce que vous lui dites de votre santé reste sur votre téléphone.
+Si vous indiquez aussi prendre de la lévothyroxine, Hooli vous dit quoi garder à quatre heures de votre comprimé, comme le calcium et le fer, et signale les aliments et boissons au soja. L’application est en anglais, en estonien et en russe, et votre profil de santé reste sur votre téléphone.
 
 ## Sources
 

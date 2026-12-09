@@ -12,7 +12,7 @@ points:
   - "Menopause is when your periods stop because of lower hormone levels. It usually happens between 45 and 55, after years of perimenopause."
   - "HRT replaces oestrogen, with a progestogen to protect the womb if you have one. Whether it suits you is a decision to make with your doctor."
   - "A balanced diet with calcium and vitamin D, and weight-bearing exercise, help your bones. Herbal remedies have little evidence and can interact with medicines."
-  - "With menopause in your profile, every Hooli scan points out the ingredients studied as endocrine disruptors, and medicine checks explain your treatment with questions for your doctor."
+  - "With menopause in your profile, every Hooli scan points out the ingredients studied as endocrine disruptors. Hooli has no notes of its own on HRT yet."
 kb: []
 related: [conditions/meningioma, conditions/thyroid, conditions/endometriosis]
 faq:
@@ -93,7 +93,7 @@ Our [guide to endocrine disruptors](/guides/endocrine-disruptors) explains where
 
 With menopause in your profile, every scan points out the ingredients studied as endocrine disruptors, in plain words, with what EU rules say about them.
 
-If you also say you take menopause hormone therapy, medicine checks explain your treatment in plain words, with questions for your doctor: scan the box of your HRT, and Hooli shows what it is and what to ask. What you tell Hooli about your health stays on your phone.
+Hooli has no notes of its own on menopause hormone therapy yet. If you scan the box of your HRT, the app either shows a reading written by AI for that product, marked as not yet reviewed, or says it has no notes on that medicine yet. For questions about your treatment, your doctor or pharmacist is the one to ask. Your health profile stays on your phone.
 
 ## Sources
 

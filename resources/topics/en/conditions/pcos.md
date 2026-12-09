@@ -101,7 +101,7 @@ Hooli reads every scan with your situation in mind. With PCOS in your profile:
 - **Food high in sugar**, already "Worth knowing" for everyone, gets a note for you: "With PCOS, steadier blood sugar helps: keep sweet foods for now and then."
 - **Every scan** points out the ingredients studied as endocrine disruptors, in plain words, with what EU rules say.
 
-Scan the box of your pill or another medicine, and Hooli shows its notes, like the ones on this page, with the questions to bring to your doctor. What you tell Hooli about your health stays on your phone.
+Scan the box of a combined pill or of cyproterone, and Hooli shows its note, like the ones on this page, with the questions to bring to your doctor. Your health profile stays on your phone.
 
 ## Sources
 

@@ -12,7 +12,7 @@ points:
   - "Un méningiome se développe à partir des enveloppes du cerveau. Il est le plus souvent non cancéreux et grossit lentement."
   - "Certains progestatifs, surtout à forte dose et sur plusieurs années, augmentent le risque. Après un méningiome, ils sont contre-indiqués, comme le désogestrel et l’implant Nexplanon."
   - "À l’arrêt de la cyprotérone, la plupart des méningiomes associés régressent ou se stabilisent : la chirurgie n’est pas toujours nécessaire."
-  - "Avec le méningiome dans votre profil, les fiches médicaments de Hooli indiquent quels progestatifs ne doivent pas être utilisés après un méningiome."
+  - "Avec le méningiome dans votre profil, les fiches médicaments de Hooli vous alertent sur la cyprotérone, le nomégestrol, la chlormadinone et la médroxyprogestérone à forte dose. Elles ne couvrent pas encore le désogestrel ni l’étonogestrel."
 kb: []
 related: [conditions/menopause, conditions/endometriosis, conditions/pcos]
 faq:
@@ -72,7 +72,7 @@ Notre [liste des pilules et progestatifs liés au méningiome](/fr/guides/proges
 
 ## Après un méningiome : les médicaments à éviter
 
-Si un méningiome est découvert pendant un traitement par cyprotérone, nomégestrol ou chlormadinone, le médecin arrête ce traitement définitivement, et ces médicaments ne devront jamais être repris. Les cinq progestatifs à risque sont contre-indiqués en cas de méningiome actuel ou passé ; pour la médroxyprogestérone, une exception existe pour le traitement d’un cancer. Le désogestrel et l’étonogestrel (l’implant Nexplanon, certains anneaux) ne doivent pas non plus être utilisés. Pour les autres progestatifs, l’ANSM recommande de ne pas les utiliser, sauf situation exceptionnelle décidée en réunion avec un gynécologue ou un endocrinologue et un neurochirurgien.
+Si un méningiome est découvert pendant un traitement par cyprotérone, nomégestrol ou chlormadinone, le médecin arrête ce traitement définitivement, et ces médicaments ne devront jamais être repris. Les cinq progestatifs à risque sont contre-indiqués en cas de méningiome actuel ou passé ; pour la médroxyprogestérone, une exception existe pour le traitement d’un cancer. Le désogestrel et l’étonogestrel (l’implant Nexplanon, certains anneaux) ne doivent pas non plus être utilisés, comme l’a décidé l’Agence européenne des médicaments en juillet 2026. Pour les autres progestatifs, l’ANSM recommande de ne pas les utiliser, sauf situation exceptionnelle décidée en réunion avec un gynécologue ou un endocrinologue et un neurochirurgien.
 
 Il y a aussi une nouvelle rassurante. Selon l’ANSM, la majorité des méningiomes associés à la cyprotérone régressent ou se stabilisent à l’arrêt du traitement. Une approche sans chirurgie est souvent possible, à discuter avec le neurochirurgien.
 
@@ -89,9 +89,9 @@ Aucun ingrédient des notes de Hooli ne change de niveau pour un méningiome : 
 
 ## Ce que Hooli change quand vous choisissez le méningiome
 
-Avec le méningiome dans votre profil, les fiches médicaments de Hooli indiquent quels progestatifs ne doivent pas être utilisés après un méningiome. Scannez une boîte de cyprotérone, de nomégestrol ou de chlormadinone : la note pour vous rappelle que ce médicament ne doit pas être utilisé après un méningiome, et vous invite à en parler vite à votre médecin, sans arrêter de vous-même. Pour la médroxyprogestérone, elle dit la même chose des fortes doses, sauf pour traiter un cancer. Chaque fiche donne aussi ce qu’ont décidé les autorités européennes et les questions à poser.
+Avec le méningiome dans votre profil, les fiches médicaments de Hooli couvrent quatre progestatifs à ne pas utiliser après un méningiome. Scannez une boîte de cyprotérone, de nomégestrol ou de chlormadinone : la note pour vous rappelle que ce médicament ne doit pas être utilisé après un méningiome, et vous invite à en parler vite à votre médecin, sans arrêter de vous-même. Pour la médroxyprogestérone, elle dit la même chose des fortes doses, sauf pour traiter un cancer. Chaque fiche donne aussi ce qu’ont décidé les autorités européennes et les questions à poser.
 
-L’application est en anglais, en estonien et en russe. Ce que vous lui dites de votre santé reste sur votre téléphone.
+Hooli n’a pas encore de fiche sur le désogestrel ni l’étonogestrel, et ne les signale donc pas après un méningiome : si vous en utilisez un, parlez-en à votre médecin ou à votre pharmacien. L’application est en anglais, en estonien et en russe. Votre profil de santé reste sur votre téléphone.
 
 ## Sources
 
@@ -104,4 +104,5 @@ L’application est en anglais, en estonien et en russe. Ce que vous lui dites d
 - European Medicines Agency, restrictions in use of cyproterone due to meningioma risk (2020).
 - European Medicines Agency, new measures to minimise risk of meningioma with nomegestrol or chlormadinone (2022).
 - European Medicines Agency, PRAC recommendations on signals: medroxyprogesterone acetate and meningioma (2024).
+- European Medicines Agency, PRAC meeting highlights, 6–9 July 2026: desogestrel and etonogestrel and meningioma.
 - Roland N. et al., *Use of progestogens and the risk of intracranial meningioma: national case-control study*, The BMJ (2024).

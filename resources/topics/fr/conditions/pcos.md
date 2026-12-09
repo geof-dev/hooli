@@ -117,7 +117,7 @@ Avec le SOPK dans votre profil, Hooli lit chaque scan en en tenant compte :
 - **Un aliment très sucré**, déjà « Bon à savoir » pour tout le monde, reçoit une note pour vous : gardez le sucré pour de temps en temps.
 - **Chaque scan** signale les ingrédients étudiés comme perturbateurs endocriniens, avec des mots simples et ce que disent les règles européennes.
 
-Scannez la boîte de votre pilule ou d’un autre médicament : Hooli affiche ses notes, comme celles de cette page, avec les questions à poser à votre médecin. L’application est en anglais, en estonien et en russe, et ce que vous lui dites de votre santé reste sur votre téléphone.
+Scannez la boîte d’une pilule combinée ou de cyprotérone : Hooli affiche sa fiche, comme celles de cette page, avec les questions à poser à votre médecin. L’application est en anglais, en estonien et en russe, et votre profil de santé reste sur votre téléphone.
 
 ## Sources
 

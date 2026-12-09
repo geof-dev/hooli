@@ -83,7 +83,7 @@ With pregnancy in your profile, ingredients worth pausing, like retinoids in ski
 - **Caffeine and liquorice** in food go to "Worth knowing", and food that is sugary or mostly refined starch gets a note on steadier blood sugar.
 - **Medicine checks** show a note for pregnancy on anti-inflammatory painkillers like ibuprofen, on levothyroxine and on the combined pill.
 
-What you tell Hooli about your health stays on your phone.
+Your health profile stays on your phone.
 
 ## Sources
 

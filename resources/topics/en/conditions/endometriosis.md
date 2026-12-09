@@ -12,7 +12,7 @@ points:
   - "Endometriosis affects about 10% of women of reproductive age, 190 million worldwide. It can take years to be diagnosed."
   - "There's no cure yet, but pain can be treated: painkillers, hormone treatments such as the pill or a progestin, and sometimes surgery."
   - "No diet has been shown to treat it. Eating well and caring for your quality of life still matter."
-  - "With endometriosis in your profile, every Hooli scan points out the ingredients studied as endocrine disruptors, and medicine checks explain progestin treatments."
+  - "With endometriosis in your profile, every Hooli scan points out the ingredients studied as endocrine disruptors, and its medicine notes explain dienogest (Visanne), chlormadinone and nomegestrol."
 kb: [dienogest]
 labels:
   dienogest: "Dienogest (Visanne)"
@@ -84,9 +84,9 @@ Our [guide to endocrine disruptors](/guides/endocrine-disruptors) explains where
 
 ## What Hooli changes when you choose endometriosis
 
-With endometriosis in your profile, every scan points out the ingredients studied as endocrine disruptors, in plain words, with what EU rules say. Medicine checks explain progestin treatments: scan the box of your treatment, and Hooli shows its note, like the one on this page, with the questions to bring to your doctor. If you also say you take a progestin, Hooli's checks tell you what European regulators decided about it.
+With endometriosis in your profile, every scan points out the ingredients studied as endocrine disruptors, in plain words, with what EU rules say. Hooli has medicine notes on dienogest (Visanne), chlormadinone (Lutéran) and nomegestrol (Lutényl): scan the box, and Hooli shows the note, like the one on this page, with the questions to bring to your doctor. The notes on chlormadinone and nomegestrol also say what European regulators decided about them. Other progestins don't have a note yet.
 
-What you tell Hooli about your health stays on your phone.
+Your health profile stays on your phone.
 
 ## Sources
 

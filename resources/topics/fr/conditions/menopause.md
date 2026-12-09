@@ -12,7 +12,7 @@ points:
   - "La ménopause, c’est l’arrêt des règles depuis au moins 12 mois. En France, elle survient en moyenne à 51 ans, après quelques années de périménopause."
   - "Le traitement hormonal de la ménopause (THM) associe un œstrogène, de préférence en gel ou en patch, et un progestatif si vous avez encore votre utérus. Il se décide avec votre médecin."
   - "Une alimentation riche en calcium, de la vitamine D et une activité physique protègent vos os. Les plantes ont peu de preuves et certaines interagissent avec des médicaments."
-  - "Avec la ménopause dans votre profil, chaque scan Hooli signale les ingrédients étudiés comme perturbateurs endocriniens, et les fiches médicaments expliquent votre traitement."
+  - "Avec la ménopause dans votre profil, chaque scan Hooli signale les ingrédients étudiés comme perturbateurs endocriniens. Hooli n’a pas encore de fiche à lui sur le THM."
 kb: []
 related: [conditions/meningioma, conditions/thyroid, conditions/endometriosis]
 faq:
@@ -90,7 +90,7 @@ Si vous souhaitez réduire votre exposition aux perturbateurs endocriniens, les 
 
 Avec la ménopause dans votre profil, chaque scan signale les ingrédients étudiés comme perturbateurs endocriniens, avec des mots simples et ce qu’en disent les règles européennes.
 
-Si vous indiquez aussi suivre un traitement hormonal de la ménopause, les fiches médicaments expliquent votre traitement simplement, avec des questions à poser à votre médecin : scannez la boîte, et Hooli vous dit ce que c’est et quoi demander. L’application est en anglais, en estonien et en russe. Ce que vous lui dites de votre santé reste sur votre téléphone.
+Hooli n’a pas encore de fiche à lui sur le traitement hormonal de la ménopause. Si vous scannez la boîte de votre THM, l’application affiche soit une lecture rédigée par une IA pour ce produit, signalée comme pas encore vérifiée, soit un message indiquant qu’elle n’a pas encore de fiche sur ce médicament. Pour vos questions sur votre traitement, adressez-vous à votre médecin ou à votre pharmacien. L’application est en anglais, en estonien et en russe. Votre profil de santé reste sur votre téléphone.
 
 ## Sources
 

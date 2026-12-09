@@ -22,7 +22,7 @@ labels:
 facts:
   vitamin-a:
     role: "Vitamine A"
-    why: "La vitamine A, utilisée contre les rides. L’UE a abaissé ses limites dans les cosmétiques en 2024."
+    why: "La vitamine A, utilisée contre les rides. L’UE a fixé des limites dans les cosmétiques en 2024, plus basses dans les laits corporels."
   benzophenone-3:
     role: "Filtre UV"
     why: "Un filtre UV examiné pour ses effets hormonaux. Depuis 2022, l’UE ne l’autorise qu’en plus petite quantité, et au-delà de 0,5 % l’étiquette doit le mentionner."
@@ -99,7 +99,7 @@ Avec la grossesse dans votre profil, les ingrédients qui méritent une pause, c
 - **La caféine et la réglisse** dans les aliments passent à « Bon à savoir », et les aliments sucrés ou faits surtout de féculents raffinés reçoivent une note sur la glycémie.
 - **Les fiches médicaments** ajoutent une note pour la grossesse sur les anti-inflammatoires comme l’ibuprofène, la lévothyroxine et la pilule combinée.
 
-L’application est en anglais, en estonien et en russe. Ce que vous lui dites de votre santé reste sur votre téléphone.
+L’application est en anglais, en estonien et en russe. Votre profil de santé reste sur votre téléphone.
 
 ## Sources
 
