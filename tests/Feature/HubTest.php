@@ -145,6 +145,32 @@ it('sends a replaced guide to its topic in the same language, or that language\'
     $this->get('/guides/progestins-meningioma')->assertStatus(301)->assertRedirect('/ingredients');
 });
 
+it('leads a link to a replaced guide where the guide\'s address leads, and leaves it while the guide stays', function () {
+    config(['hooli.show_drafts' => false]);
+    $guideLinks = function (string $url): array {
+        preg_match_all('/href="([^"]*\/guides\/[^"]*|[^"]*\/(?:medicines|medicaments|ingredients)\/[^"]*)"/', $this->get($url)->assertOk()->getContent(), $links);
+
+        return $links[1];
+    };
+
+    // The pill list isn't in the config: the endocrine disruptors guide still leads to the progestins guide.
+    expect($guideLinks('/guides/endocrine-disruptors'))->toContain('/guides/progestins-meningioma');
+
+    // Out in English: the English guide's link leads to it. The French one stays, as the French guide does.
+    config(['hooli.topics.medicines' => ['androcur', 'meningioma-pill-list']]);
+    expect($guideLinks('/guides/endocrine-disruptors'))->toContain('/medicines/meningioma-pill-list')
+        ->not->toContain('/guides/progestins-meningioma');
+    expect($guideLinks('/fr/guides/perturbateurs-endocriniens'))->toContain('/fr/guides/progestatifs-meningiome');
+    expect(Links::withoutDrafts('<a href="/guides/progestins-meningioma#sources" class="x">the list</a>'))
+        ->toBe('<a href="/medicines/meningioma-pill-list" class="x">the list</a>');
+
+    // Phthalates: a draft in English, live in French. The French link follows; the English one goes to the hub.
+    config(['hooli.replaced_guides' => ['progestins-meningioma' => 'ingredients/phthalates']]);
+    expect($guideLinks('/fr/guides/perturbateurs-endocriniens'))->toContain('/fr/ingredients/phtalates')
+        ->not->toContain('/fr/guides/progestatifs-meningiome');
+    expect(Links::withoutDrafts('<a href="/guides/progestins-meningioma">the list</a>'))->toBe('<a href="/ingredients">the list</a>');
+});
+
 it('has every word of a hub in French', function () {
     $missing = [];
     app('translator')->handleMissingKeysUsing(function (string $key, array $replace, ?string $locale) use (&$missing) {
