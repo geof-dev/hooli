@@ -48,7 +48,7 @@ return [
     // read them before they go live.
     'topics' => [
         'ingredients' => [],
-        'conditions' => [],
+        'conditions' => ['pcos', 'meningioma', 'endometriosis', 'thyroid', 'pregnancy', 'menopause'],
         'medicines' => [],
     ],
     'topics_path' => resource_path('topics'),
