@@ -91,7 +91,7 @@ Notre [guide des perturbateurs endocriniens](/fr/guides/perturbateurs-endocrinie
 
 ## Ce que Hooli change quand vous choisissez l’endométriose
 
-Avec l’endométriose dans votre profil, chaque scan signale les ingrédients étudiés comme perturbateurs endocriniens, avec des mots simples et ce que disent les règles européennes. Hooli a des fiches sur le diénogest (Visanne), la chlormadinone (Lutéran) et le nomégestrol (Lutényl) : scannez la boîte, et Hooli affiche la fiche, comme celle de cette page, avec les questions à poser à votre médecin. Les fiches de la chlormadinone et du nomégestrol disent aussi ce qu’ont décidé les autorités européennes. Les autres progestatifs n’ont pas encore de fiche.
+Avec l’endométriose dans votre profil, chaque scan signale les ingrédients étudiés comme perturbateurs endocriniens, avec des mots simples et ce que disent les règles européennes. Hooli a des fiches sur le diénogest (Visanne), la chlormadinone (Lutéran) et le nomégestrol (Lutényl) : scannez la boîte, et Hooli affiche la fiche, comme celle de cette page, avec les questions à poser à votre médecin. Les fiches de la chlormadinone et du nomégestrol disent aussi ce qu’ont décidé les autorités européennes. Des progestatifs comme le désogestrel et l’étonogestrel n’ont pas encore de fiche.
 
 L’application est en anglais, en estonien et en russe. Votre profil de santé reste sur votre téléphone.
 

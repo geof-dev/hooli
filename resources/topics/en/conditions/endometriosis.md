@@ -84,7 +84,7 @@ Our [guide to endocrine disruptors](/guides/endocrine-disruptors) explains where
 
 ## What Hooli changes when you choose endometriosis
 
-With endometriosis in your profile, every scan points out the ingredients studied as endocrine disruptors, in plain words, with what EU rules say. Hooli has medicine notes on dienogest (Visanne), chlormadinone (Lutéran) and nomegestrol (Lutényl): scan the box, and Hooli shows the note, like the one on this page, with the questions to bring to your doctor. The notes on chlormadinone and nomegestrol also say what European regulators decided about them. Other progestins don't have a note yet.
+With endometriosis in your profile, every scan points out the ingredients studied as endocrine disruptors, in plain words, with what EU rules say. Hooli has medicine notes on dienogest (Visanne), chlormadinone (Lutéran) and nomegestrol (Lutényl): scan the box, and Hooli shows the note, like the one on this page, with the questions to bring to your doctor. The notes on chlormadinone and nomegestrol also say what European regulators decided about them. Progestins such as desogestrel and etonogestrel don't have a note yet.
 
 Your health profile stays on your phone.
 
