@@ -45,7 +45,7 @@ it('links to Google Play and the App Store', function () {
         ->assertDontSee('Coming soon');
     $this->get('/fr')->assertSee(asset('images/badges/google-play-fr.png'));
 
-    foreach (['en', 'fr', 'et'] as $locale) {
+    foreach (['en', 'fr'] as $locale) {
         expect(public_path("images/badges/google-play-$locale.png"))->toBeFile();
     }
     expect(public_path('images/badges/app-store.svg'))->toBeFile();

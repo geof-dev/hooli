@@ -2,6 +2,7 @@
 title: Privaatsuspoliitika
 description: "Mida Hooli rakendus ja gethooli.app sinu kohta teavad, kuhu see läheb ja kuidas lasta see kustutada. Sinu terviseprofiil ja skaneeringud jäävad sinu telefoni."
 updated: '2026-12-07'
+updated_label: Uuendatud
 ---
 
 Hooli on mobiilirakendus ja see veebileht, gethooli.app. Sellel lehel on kirjas, mida kumbki sinu kohta teab, kuhu see läheb ja kuidas lasta see kustutada. Lühidalt: sinu terviseprofiil ja skaneeringud jäävad sinu telefoni, rakendusel pole kontosid ja sinu vastuseid loetakse ainult anonüümselt ning see leht ei kasuta küpsiseid.

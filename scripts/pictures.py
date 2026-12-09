@@ -5,7 +5,7 @@ Usage: python3 scripts/pictures.py   (run from the site root; needs Pillow and f
 The icon is a big capital H, cut from Newsreader like the wordmark, in cream on a sage tile. This script writes:
   resources/views/partials/icon-tile.blade.php   the icon inline, for the page
   public/favicon.svg, favicon.ico, apple-touch-icon.png, images/icon-192.png, images/icon-512.png
-  public/images/og.jpg, og-fr.jpg, og-et.jpg      the share picture in each language, 1200x630
+  public/images/og.jpg, og-fr.jpg                 the share picture in each language, 1200x630
   public/images/logo/                            the logo files: icon, H alone, icon with the wordmark, as SVG and PNG
 """
 import pathlib
@@ -154,8 +154,6 @@ SHARE_WORDS = {
            ['Scan everyday products and medicines.', 'Calm, evidence-based answers. Join the waitlist.']),
     'fr': (['Prenez soin de vos', 'hormones, un scan', 'à la fois.'],
            ['Scannez produits du quotidien et médicaments.', 'Des réponses calmes et sourcées. Liste d’attente ouverte.']),
-    'et': (['Hooli oma', 'hormoonidest –', 'skaneeri ja saa aru.'],
-           ['Skaneeri igapäevaseid tooteid ja ravimeid.', 'Rahulikud, tõenduspõhised vastused. Liitu ootenimekirjaga.']),
 }
 
 

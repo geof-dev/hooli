@@ -2,12 +2,13 @@
 
 use App\Http\Controllers\GuideController;
 use App\Http\Controllers\PrivacyController;
+use App\Http\Controllers\RetiredGuideController;
 use App\Http\Controllers\SitemapController;
 use App\Http\Middleware\SetLocale;
 use Illuminate\Support\Facades\Route;
 
-// Every page, once per language: / and /guides in English, /fr and /fr/guides in French, /et and /et/juhendid in
-// Estonian. Names carry the language (en.home, fr.home); localized_route() picks the current one.
+// Every page, once per language: / and /guides in English, /fr and /fr/guides in French. Names carry the language
+// (en.home, fr.home); localized_route() picks the current one.
 foreach (config('hooli.locales') as $locale => $language) {
     Route::prefix($locale === 'en' ? '' : $locale)
         ->middleware(SetLocale::class.':'.$locale)
@@ -20,5 +21,14 @@ foreach (config('hooli.locales') as $locale => $language) {
             Route::get($language['privacy'], PrivacyController::class)->name('privacy');
         });
 }
+
+// Estonian left the site, but the app still opens its addresses: the guides go to their English pages, for good, and
+// the privacy policy stays in Estonian for the app's Estonian users, as a plain page outside the site's languages.
+// The catch-all comes last, so it only takes what is left under /et.
+Route::permanentRedirect('et', '/');
+Route::permanentRedirect('et/juhendid', '/guides');
+Route::get('et/juhendid/{slug}', RetiredGuideController::class);
+Route::get('et/privaatsus', [PrivacyController::class, 'estonian'])->name('privacy.et');
+Route::permanentRedirect('et/{any}', '/')->where('any', '.*');
 
 Route::get('sitemap.xml', SitemapController::class)->name('sitemap');

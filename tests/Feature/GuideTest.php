@@ -27,8 +27,7 @@ it('shows a guide with its key points, its sections and the structured data sear
         ->toContain('<meta property="og:type" content="article">')
         ->toContain('"@type":"Article"')
         ->toContain('"@type":"BreadcrumbList"')
-        ->toContain('<link rel="alternate" hreflang="en" href="'.url('/guides/progestins-meningioma').'">')
-        ->toContain('<link rel="alternate" hreflang="et" href="'.url('/et/juhendid/progestiinid-meningeoom').'">');
+        ->toContain('<link rel="alternate" hreflang="en" href="'.url('/guides/progestins-meningioma').'">');
 });
 
 it('leads only to pages that exist', function () {
@@ -45,8 +44,8 @@ it('leads only to pages that exist', function () {
 it('lists the guides on the home page and on the guides page', function () {
     $this->get('/')->assertSee('Guides for the bigger questions')
         ->assertSee('href="'.url('/guides/endocrine-disruptors').'"', false);
-    $this->get('/et/juhendid')->assertOk()
-        ->assertSee(Guide::get('cosmetic-ingredients', 'et')->title);
+    $this->get('/fr/guides')->assertOk()
+        ->assertSee(Guide::get('cosmetic-ingredients', 'fr')->title);
 });
 
 it('answers a guide that doesn’t exist, or isn’t in that language, with a 404', function () {
@@ -58,9 +57,8 @@ it('gives search engines a sitemap of every page in every language', function ()
     $response = $this->get('/sitemap.xml')->assertOk()->assertHeader('Content-Type', 'application/xml');
     $xml = simplexml_load_string($response->getContent());
 
-    expect($xml->url)->toHaveCount(3 * (3 + count(config('hooli.guides'))));
+    expect($xml->url)->toHaveCount(2 * (3 + count(config('hooli.guides'))));
     expect($response->getContent())
-        ->toContain('<loc>'.url('/et/juhendid/hormoonhairijad').'</loc>')
         ->toContain('<xhtml:link rel="alternate" hreflang="fr" href="'.url('/fr/guides/perturbateurs-endocriniens').'"/>');
     expect(file_get_contents(public_path('robots.txt')))->toContain('Sitemap: https://gethooli.app/sitemap.xml');
 });

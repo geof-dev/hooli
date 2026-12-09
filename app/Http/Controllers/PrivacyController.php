@@ -17,18 +17,50 @@ class PrivacyController extends Controller
 {
     public function __invoke(): View
     {
+        $policy = $this->read(app()->getLocale());
+
+        return view('privacy', [
+            'title' => $policy['title'].' | Hooli',
+            'heading' => $policy['title'],
+            'description' => $policy['description'],
+            'updated' => $policy['updated'],
+            'html' => $policy['html'],
+        ]);
+    }
+
+    /**
+     * The Estonian policy, for the app's Estonian users. Estonian is not a language of the site, so this is a plain
+     * page of its own, with the words of the page taken from the policy's front matter.
+     */
+    public function estonian(): View
+    {
+        $policy = $this->read('et');
+
+        return view('privacy-et', [
+            'title' => $policy['title'].' | Hooli',
+            'heading' => $policy['title'],
+            'description' => $policy['description'],
+            'updated' => $policy['updated']->locale('et')->isoFormat('LL'),
+            'updatedLabel' => $policy['updated_label'],
+            'html' => $policy['html'],
+        ]);
+    }
+
+    /** @return array{title: string, description: string, updated: Carbon, updated_label: ?string, html: string} */
+    private function read(string $locale): array
+    {
         $environment = new Environment;
         $environment->addExtension(new CommonMarkCoreExtension);
         $environment->addExtension(new FrontMatterExtension);
-        $rendered = (new MarkdownConverter($environment))->convert(file_get_contents(resource_path('privacy/'.app()->getLocale().'.md')));
+        $rendered = (new MarkdownConverter($environment))->convert(file_get_contents(resource_path("privacy/$locale.md")));
         $meta = $rendered->getFrontMatter();
 
-        return view('privacy', [
-            'title' => $meta['title'].' | Hooli',
-            'heading' => $meta['title'],
+        return [
+            'title' => $meta['title'],
             'description' => $meta['description'],
             'updated' => Carbon::parse($meta['updated']),
+            'updated_label' => $meta['updated_label'] ?? null,
             'html' => $rendered->getContent(),
-        ]);
+        ];
     }
 }

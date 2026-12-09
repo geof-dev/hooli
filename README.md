@@ -3,7 +3,7 @@
 The pre-launch page for Hooli, a mobile app that helps women protect their hormonal health: it scans everyday
 products and medicines, and answers daily questions with calm, evidence-based advice. The app doesn't exist yet:
 the site measures interest with a waitlist, and answers the questions people search for in a few guides. It lives at
-https://gethooli.app, in English, French and Estonian.
+https://gethooli.app, in English and French.
 
 Laravel 13, Blade, Tailwind 4, no JavaScript framework. No cookies: there are no sessions, and the waitlist form is
 guarded by a honeypot and a rate limit instead of a CSRF token.
@@ -17,21 +17,26 @@ hero (`partials/phone-scan.blade.php`) plays its scan once, when it comes into v
 
 ## Languages
 
-Every page exists once per language: `/` and `/guides` in English, `/fr` and `/fr/guides` in French, `/et` and
-`/et/juhendid` in Estonian (`config/hooli.php`, `locales`). Each page names its translations for search engines
-(hreflang), and `/sitemap.xml` lists them all. A visitor whose browser prefers another of the three languages is
-offered it in a bar at the top; nobody is redirected.
+Every page exists once per language: `/` and `/guides` in English, `/fr` and `/fr/guides` in French
+(`config/hooli.php`, `locales`). Each page names its translations for search engines (hreflang), and `/sitemap.xml`
+lists them all. A visitor whose browser prefers the other language is offered it in a bar at the top; nobody is
+redirected.
 
-The words of the pages are English keys in `__()`, translated in `lang/fr.json` and `lang/et.json`. A test renders
-every page in French and Estonian and fails on any word left untranslated. Use the `localized_route()` helper for
-links: it keeps the visitor in their language.
+The words of the pages are English keys in `__()`, translated in `lang/fr.json`. A test renders every page in French
+and fails on any word left untranslated. Use the `localized_route()` helper for links: it keeps the visitor in their
+language.
+
+Estonian is not a language of the site any more, but the app still opens its addresses. Everything under `/et`
+redirects, for good, to the English page (`routes/web.php`; the old guides' slugs are in `config/hooli.php`, `retired`),
+except the privacy policy: `/et/privaatsus` stays in Estonian for the app's Estonian users, as a plain page of its own
+(`resources/views/privacy-et.blade.php`) with no site menu, no hreflang and no place in the sitemap.
 
 ## The guides
 
 Long reads written for search: endocrine disruptors, progestins and meningioma, cosmetic ingredients. Each is a
 Markdown file per language, `resources/guides/{locale}/{key}.md`; its front matter gives the address (`slug`), the
 titles, the description search engines show and the key points shown first. The list and its order are in
-`config/hooli.php` (`guides`). To add one, write it in all three languages and add its key there. Every guide ends with
+`config/hooli.php` (`guides`). To add one, write it in both languages and add its key there. Every guide ends with
 its sources: keep them, and update `updated` when the facts change.
 
 ## Working on it
