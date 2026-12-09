@@ -1,8 +1,9 @@
 {{--
     A topic's facts card: the app's notes on the ingredients or medicines of the page ($facts, from Topic::facts()), as
-    the app shows them and with their sources. A substance has its level, what it is, why it matters, and the hormones
-    it was studied for, with how strong the evidence is. A medicine has its family, what to know, how to take it, and
-    the questions to bring to the doctor. Nothing is red, as in the app.
+    the app shows them and with their sources, each under the page's name for it (never the app's names, which are for
+    matching labels and hold words in other languages). A substance has its level, what it is, why it matters, and the
+    hormones it was studied for, with how strong the evidence is. A medicine has its family, what to know, how to take
+    it, and the questions to bring to the doctor. Nothing is red, as in the app.
 --}}
 @php
     $levels = [
@@ -29,12 +30,15 @@
                 $text = $fact['why'] ?? $fact['summary'] ?? null;
             @endphp
             <li class="grid gap-4 border-t border-line pt-6">
-                <p class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-                    <span class="tag {{ $tagClass }}">{{ $tagWord }}</span>
-                    @if ($what)
-                        <span class="text-[15px] font-semibold text-sage-deep">{{ $what }}</span>
-                    @endif
-                </p>
+                <div class="grid gap-2">
+                    <h3 class="text-[25px] leading-tight">{{ $fact['label'] }}</h3>
+                    <p class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                        <span class="tag {{ $tagClass }}">{{ $tagWord }}</span>
+                        @if ($what)
+                            <span class="text-[15px] font-semibold text-sage-deep">{{ $what }}</span>
+                        @endif
+                    </p>
+                </div>
                 @if ($text)
                     <p class="leading-normal">{{ $text }}</p>
                 @endif

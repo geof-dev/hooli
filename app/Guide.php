@@ -4,12 +4,6 @@ namespace App;
 
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
-use Illuminate\Support\Str;
-use League\CommonMark\Environment\Environment;
-use League\CommonMark\Extension\CommonMark\CommonMarkCoreExtension;
-use League\CommonMark\Extension\FrontMatter\FrontMatterExtension;
-use League\CommonMark\Extension\Table\TableExtension;
-use League\CommonMark\MarkdownConverter;
 
 /**
  * A guide: a long read on one question, written once per language in resources/guides/{locale}/{key}.md. Its front
@@ -69,22 +63,7 @@ final class Guide
 
     private static function read(string $key, string $locale): self
     {
-        $environment = new Environment;
-        $environment->addExtension(new CommonMarkCoreExtension);
-        $environment->addExtension(new TableExtension);
-        $environment->addExtension(new FrontMatterExtension);
-        $rendered = (new MarkdownConverter($environment))->convert(file_get_contents(resource_path("guides/$locale/$key.md")));
-        $meta = $rendered->getFrontMatter();
-
-        // Each section's heading gets an id, so the contents can link to it.
-        $contents = [];
-        $html = preg_replace_callback('/<h2>(.*?)<\/h2>/s', function (array $match) use (&$contents) {
-            $heading = html_entity_decode(strip_tags($match[1]));
-            $id = Str::slug($heading);
-            $contents[$id] = $heading;
-
-            return '<h2 id="'.$id.'">'.$match[1].'</h2>';
-        }, $rendered->getContent());
+        ['meta' => $meta, 'html' => $html, 'contents' => $contents, 'minutes' => $minutes] = Markdown::read(resource_path("guides/$locale/$key.md"));
 
         return new self(
             key: $key,
@@ -98,8 +77,7 @@ final class Guide
             updated: Carbon::parse($meta['updated']),
             html: $html,
             contents: $contents,
-            // At about 200 words a minute, an unhurried reading pace.
-            minutes: max(1, (int) round(count(preg_split('/\s+/u', strip_tags($html), flags: PREG_SPLIT_NO_EMPTY)) / 200)),
+            minutes: $minutes,
         );
     }
 }

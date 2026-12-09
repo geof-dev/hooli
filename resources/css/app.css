@@ -20,7 +20,8 @@
     --color-ink-2: #56625A;
     --color-blush: #F2C4B3;
     --color-blush-pale: #F8E1D7;
-    --color-clay: #8C4632; /* text on blush: 5.5:1 */
+    --color-clay: #8C4632; /* text on blush-pale: 5.5:1 */
+    --color-clay-deep: #884431; /* the same, a shade darker for text on blush: 4.6:1 */
     --color-on-pine: #F6F0E8;
     --color-on-pine-2: #C9D4C4;
     --color-line: rgb(36 48 42 / .13);
@@ -168,7 +169,7 @@
 
     .tag-swap {
         background: var(--color-blush);
-        color: var(--color-clay);
+        color: var(--color-clay-deep);
     }
 
     /* ---------------------------------------------------------------------------------------------------------

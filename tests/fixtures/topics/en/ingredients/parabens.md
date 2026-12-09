@@ -13,6 +13,9 @@ points:
   - "The EU banned five of them in 2014. Two are still allowed, in small amounts."
   - "They are easy to spot: their names end in -paraben."
 kb: [propylparaben, banned-parabens]
+labels:
+  propylparaben: Propylparaben
+  banned-parabens: Banned parabens
 related: [ingredients/phthalates]
 faq:
   - q: "Are parabens banned in the EU?"

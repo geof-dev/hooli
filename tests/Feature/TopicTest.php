@@ -70,8 +70,16 @@ it('shows a medicine\'s questions for the doctor, and who checked the page when 
         ->assertSee('on your own')
         ->assertSee('Reviewed by Dr Jane Doe, Gynaecologist')
         ->getContent();
-    expect($html)->toContain('"reviewedBy":{"@type":"Person","name":"Dr Jane Doe","jobTitle":"Gynaecologist"}')
+    expect($html)->toContain('"@type":"WebPage","url":"'.url('/medicines/androcur').'","reviewedBy":{"@type":"Person","name":"Dr Jane Doe","jobTitle":"Gynaecologist"},"lastReviewed":"2026-12-09"')
         ->not->toContain('"@type":"FAQPage"');
+});
+
+it('names each ingredient or medicine of the facts card, or the page itself when it has one', function () {
+    expect(factsCard($this->get('/ingredients/parabens')->getContent()))
+        ->toContain('>Propylparaben</h3>')->toContain('>Banned parabens</h3>');
+    expect(factsCard($this->get('/fr/ingredients/parabenes')->getContent()))
+        ->toContain('>Propylparabène</h3>')->toContain('>Parabènes interdits</h3>');
+    expect(factsCard($this->get('/medicines/androcur')->getContent()))->toContain('>Androcur</h3>');
 });
 
 it('has every word of a topic page in French', function () {
@@ -87,3 +95,11 @@ it('has every word of a topic page in French', function () {
 
     expect(array_unique($missing))->toBe([]);
 });
+
+// The facts card of a page's HTML, so what it says isn't confused with the rest of the page.
+function factsCard(string $html): string
+{
+    preg_match('/<section[^>]*aria-labelledby="facts-title".*?<\/section>/s', $html, $card);
+
+    return $card[0] ?? '';
+}

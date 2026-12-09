@@ -5,12 +5,6 @@ namespace App;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
-use Illuminate\Support\Str;
-use League\CommonMark\Environment\Environment;
-use League\CommonMark\Extension\CommonMark\CommonMarkCoreExtension;
-use League\CommonMark\Extension\FrontMatter\FrontMatterExtension;
-use League\CommonMark\Extension\Table\TableExtension;
-use League\CommonMark\MarkdownConverter;
 
 /**
  * A topic: the page on one ingredient, medicine or condition (its kind), written once per language in
@@ -31,6 +25,7 @@ final class Topic
      * @param  string|null  $level  the tag the hub shows for an ingredient: fine, know or swap
      * @param  list<string>  $points  the key points, shown before the text
      * @param  list<string>  $kb  the ids of the app's notes this page shows (App\Kb), in its facts card
+     * @param  array<string, string>  $labels  what the facts card calls each kb id, in the page's language (the app's names are for matching labels, not for reading)
      * @param  array<string, array<string, mixed>>  $translatedFacts  on a page not in English, those notes in its language, by kb id
      * @param  list<string>  $related  the topics this one leads to, as kind/key
      * @param  list<array{q: string, a: string}>  $faq
@@ -49,6 +44,7 @@ final class Topic
         public readonly ?string $level,
         public readonly array $points,
         public readonly array $kb,
+        public readonly array $labels,
         public readonly array $translatedFacts,
         public readonly array $related,
         public readonly array $faq,
@@ -117,10 +113,11 @@ final class Topic
     }
 
     /**
-     * The app's notes on each kb id of this page, for its facts card, with the id and its type (substance or
-     * medicine): a substance's level, role, why, hormones and sources, a medicine's tone, family, summary, tips,
-     * questions and sources. The app writes them in English; on a page in another language, its own `facts` give
-     * the words, and the app only what needs none (the level, the hormones, the sources).
+     * The app's notes on each kb id of this page, for its facts card, with the id, its type (substance or medicine)
+     * and its label (the page's `labels`, or the page's short title when it has none): a substance's level, role,
+     * why, hormones and sources, a medicine's tone, family, summary, tips, questions and sources. The app writes them
+     * in English; on a page in another language, its own `facts` give the words, and the app only what needs none
+     * (the level, the hormones, the sources).
      *
      * @return list<array<string, mixed>>
      */
@@ -135,7 +132,7 @@ final class Topic
             if ($fact === null) {
                 continue;
             }
-            $facts[] = ['id' => $id, 'type' => $type]
+            $facts[] = ['id' => $id, 'type' => $type, 'label' => $this->labels[$id] ?? $this->short]
                 + ($this->translatedFacts[$id] ?? [])
                 + ($this->locale === 'en' ? $fact : Arr::except($fact, self::WORDS));
         }
@@ -145,22 +142,7 @@ final class Topic
 
     private static function read(string $path, string $kind, string $key, string $locale): self
     {
-        $environment = new Environment;
-        $environment->addExtension(new CommonMarkCoreExtension);
-        $environment->addExtension(new TableExtension);
-        $environment->addExtension(new FrontMatterExtension);
-        $rendered = (new MarkdownConverter($environment))->convert(file_get_contents($path));
-        $meta = $rendered->getFrontMatter();
-
-        // Each section's heading gets an id, so the contents can link to it.
-        $contents = [];
-        $html = preg_replace_callback('/<h2>(.*?)<\/h2>/s', function (array $match) use (&$contents) {
-            $heading = html_entity_decode(strip_tags($match[1]));
-            $id = Str::slug($heading);
-            $contents[$id] = $heading;
-
-            return '<h2 id="'.$id.'">'.$match[1].'</h2>';
-        }, $rendered->getContent());
+        ['meta' => $meta, 'html' => $html, 'contents' => $contents, 'minutes' => $minutes] = Markdown::read($path);
 
         return new self(
             kind: $kind,
@@ -174,6 +156,7 @@ final class Topic
             level: $meta['level'] ?? null,
             points: $meta['points'],
             kb: $meta['kb'] ?? [],
+            labels: $meta['labels'] ?? [],
             translatedFacts: $meta['facts'] ?? [],
             related: $meta['related'] ?? [],
             faq: $meta['faq'] ?? [],
@@ -183,8 +166,7 @@ final class Topic
             updated: Carbon::parse($meta['updated']),
             html: $html,
             contents: $contents,
-            // At about 200 words a minute, an unhurried reading pace.
-            minutes: max(1, (int) round(count(preg_split('/\s+/u', strip_tags($html), flags: PREG_SPLIT_NO_EMPTY)) / 200)),
+            minutes: $minutes,
         );
     }
 }

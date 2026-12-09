@@ -14,23 +14,24 @@
     $facts = $topic->facts();
     $related = $topic->related();
 
-    $article = ['@context' => 'https://schema.org', '@type' => 'Article', 'headline' => $topic->title, 'description' => $description, 'inLanguage' => $locale,
-        'url' => $topic->url(), 'mainEntityOfPage' => $topic->url(), 'image' => asset($locale === 'en' ? 'images/og.jpg' : "images/og-$locale.jpg"),
-        'datePublished' => $topic->published->toDateString(), 'dateModified' => $topic->updated->toDateString(),
-        'author' => ['@type' => 'Organization', 'name' => 'Hooli', 'url' => url('/')],
-        'publisher' => ['@type' => 'Organization', 'name' => 'Hooli', 'url' => url('/'), 'logo' => ['@type' => 'ImageObject', 'url' => asset('images/icon-512.png')]]];
-    // Only a real check by a health professional is claimed.
-    if ($topic->reviewedBy) {
-        $article['reviewedBy'] = ['@type' => 'Person', 'name' => $topic->reviewedBy['name'], 'jobTitle' => $topic->reviewedBy['title']];
-    }
     $jsonLd = [
-        $article,
+        ['@context' => 'https://schema.org', '@type' => 'Article', 'headline' => $topic->title, 'description' => $description, 'inLanguage' => $locale,
+            'url' => $topic->url(), 'mainEntityOfPage' => $topic->url(), 'image' => asset($locale === 'en' ? 'images/og.jpg' : "images/og-$locale.jpg"),
+            'datePublished' => $topic->published->toDateString(), 'dateModified' => $topic->updated->toDateString(),
+            'author' => ['@type' => 'Organization', 'name' => 'Hooli', 'url' => url('/')],
+            'publisher' => ['@type' => 'Organization', 'name' => 'Hooli', 'url' => url('/'), 'logo' => ['@type' => 'ImageObject', 'url' => asset('images/icon-512.png')]]],
         ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => [
             ['@type' => 'ListItem', 'position' => 1, 'name' => 'Hooli', 'item' => localized_route('home')],
             ['@type' => 'ListItem', 'position' => 2, 'name' => $hubLink['name'], 'item' => $hubLink['url']],
             ['@type' => 'ListItem', 'position' => 3, 'name' => $topic->short, 'item' => $topic->url()],
         ]],
     ];
+    // Only a real check by a health professional is claimed. Schema.org says who reviewed a page on the page itself.
+    if ($topic->reviewedBy) {
+        $jsonLd[] = ['@context' => 'https://schema.org', '@type' => 'WebPage', 'url' => $topic->url(),
+            'reviewedBy' => ['@type' => 'Person', 'name' => $topic->reviewedBy['name'], 'jobTitle' => $topic->reviewedBy['title']],
+            'lastReviewed' => $topic->updated->toDateString()];
+    }
     if ($topic->faq) {
         $jsonLd[] = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => array_map(fn (array $item) => [
             '@type' => 'Question', 'name' => $item['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item['a']],

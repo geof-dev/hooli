@@ -11,6 +11,9 @@ points:
   - "Phthalates soften plastics and make fragrance last."
   - "The EU banned the most studied ones in cosmetics."
 kb: [banned-phthalates, diethyl-phthalate]
+labels:
+  banned-phthalates: Banned phthalates
+  diethyl-phthalate: Diethyl phthalate
 related: [ingredients/parabens]
 faq: []
 ---

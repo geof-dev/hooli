@@ -12,6 +12,9 @@ points:
   - "Les parabènes sont des conservateurs : ils empêchent les germes de se développer dans les crèmes et les laits."
   - "L’UE en a interdit cinq en 2014. Deux restent autorisés, en petite quantité."
 kb: [propylparaben, banned-parabens]
+labels:
+  propylparaben: Propylparabène
+  banned-parabens: Parabènes interdits
 facts:
   propylparaben:
     role: Conservateur
