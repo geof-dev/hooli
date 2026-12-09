@@ -27,7 +27,7 @@ faq:
   - q: "Is the levonorgestrel pill linked to meningioma?"
     a: "No extra risk was found. Two large French studies, published in The BMJ in 2024 and 2025, found none with levonorgestrel, whether in a hormonal IUD, a pill on its own or a combined pill."
   - q: "Do I need a brain MRI if I take one of these?"
-    a: "It depends on the medicine and how long you've taken it. In France, MRIs are planned for the higher-risk progestins taken for more than a year; for desogestrel, no routine MRI is advised. Whatever you take, symptoms such as persistent headaches or changes in vision call for a visit to your doctor."
+    a: "It depends on the medicine and how long you've taken it. In France, MRIs are planned for the higher-risk progestins: from the start for cyproterone, and after a year of treatment for the others. For desogestrel, no routine MRI is advised. Whatever you take, symptoms such as persistent headaches or changes in vision call for a visit to your doctor."
   - q: "Does the risk go away when you stop?"
     a: "It goes down. With desogestrel, the extra risk was no longer seen a year after stopping, and most meningiomas linked to cyproterone shrink or stop growing once it's stopped. Stopping is decided with your doctor, never on your own."
 ---
@@ -73,7 +73,7 @@ For dienogest (Visanne), the large study had too few users to conclude, and Fran
 
 ## In France: stricter checks
 
-For cyproterone, nomegestrol, chlormadinone, medrogestone and the medroxyprogesterone injection, France asks for more. You and your doctor sign an information form each year, which the pharmacy asks for: from the start for cyproterone, and once treatment passes a year for the others. Brain MRIs are planned: at the start for cyproterone, after a year of treatment for the others, then every two to five years, and at any time if symptoms appear. For desogestrel, no routine MRI is advised.
+For cyproterone, nomegestrol, chlormadinone, medrogestone and the medroxyprogesterone injection, France asks for more. You and your doctor sign an information form each year, which the pharmacy asks for: from the start for cyproterone, and once treatment passes a year for the others. Brain MRIs are planned: for cyproterone, at the start, a second within five years, then every two years; for the others, after a year of treatment, five years later, then every two years. An MRI is done at any time if symptoms appear. For desogestrel, no routine MRI is advised.
 
 ## If you take one of these medicines
 

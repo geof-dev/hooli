@@ -66,7 +66,7 @@ faq:
   - q: "La pilule au lévonorgestrel est-elle concernée ?"
     a: "Aucun surrisque n’a été trouvé. Deux grandes études françaises, publiées dans The BMJ en 2024 et en 2025, n’en ont trouvé aucun avec le lévonorgestrel, qu’il s’agisse d’un stérilet hormonal, d’une pilule progestative ou d’une pilule combinée."
   - q: "Faut-il passer une IRM quand on prend l’un de ces progestatifs ?"
-    a: "Cela dépend du médicament et de la durée. Pour les progestatifs à risque pris plus d’un an, l’ANSM prévoit des IRM ; pour le désogestrel, aucune IRM systématique. Dans tous les cas, des maux de tête persistants ou des troubles de la vue doivent vous faire consulter."
+    a: "Cela dépend du médicament et de la durée. Pour les progestatifs à risque, l’ANSM prévoit des IRM : dès le début pour la cyprotérone, après un an de traitement pour les autres. Pour le désogestrel, aucune IRM systématique. Dans tous les cas, des maux de tête persistants ou des troubles de la vue doivent vous faire consulter."
   - q: "Le risque disparaît-il à l’arrêt ?"
     a: "Il diminue. Avec le désogestrel, le surrisque n’est plus observé un an après l’arrêt, et la plupart des méningiomes liés à la cyprotérone régressent ou se stabilisent à l’arrêt. L’arrêt se décide avec votre médecin, jamais de vous-même."
 ---
@@ -112,14 +112,14 @@ Pour le diénogest (Visanne), la grande étude comptait trop peu d’utilisatric
 
 ## En France, une surveillance renforcée
 
-Pour la cyprotérone, le nomégestrol, la chlormadinone, la médrogestone et l’injection de médroxyprogestérone, l’ANSM demande davantage. Une attestation annuelle d’information, signée avec votre médecin, est à présenter en pharmacie : dès le début pour la cyprotérone, au-delà d’un an de traitement pour les autres. Des IRM cérébrales sont prévues : au début pour la cyprotérone, au bout d’un an de traitement pour les autres, puis tous les deux à cinq ans, et à tout moment en cas de symptômes. Pour le désogestrel, pas d’IRM systématique.
+Pour la cyprotérone, le nomégestrol, la chlormadinone, la médrogestone et l’injection de médroxyprogestérone, l’ANSM demande davantage. Une attestation annuelle d’information, signée avec votre médecin, est à présenter en pharmacie : dès le début pour la cyprotérone, au-delà d’un an de traitement pour les autres. Des IRM cérébrales sont prévues : pour la cyprotérone, au début, une deuxième dans les cinq ans, puis tous les deux ans ; pour les autres, au bout d’un an de traitement, cinq ans plus tard, puis tous les deux ans. Et à tout moment en cas de symptômes. Pour le désogestrel, pas d’IRM systématique.
 
 ## Si vous prenez l’un de ces médicaments
 
 - **N’arrêtez pas de vous-même.** Un arrêt brutal peut faire revenir ce que le traitement contrôlait, ou vous laisser sans contraception. Parlez-en d’abord à votre médecin.
 - **Vérifiez la substance active**, pas la marque : elle figure sur la boîte et dans la notice.
 - **Signalez tous les progestatifs pris auparavant** : le risque peut être plus élevé après l’un de ceux de la liste, et en changer n’efface pas le risque.
-- **Signalez tout symptôme** nouveau ou qui s’aggrave : maux de tête, troubles de la vue, baisse de l’audition ou bourdonnements, perte de l’odorat, troubles de la mémoire, crises d’épilepsie, faiblesse d’un bras ou d’une jambe. Ces symptômes ont bien d’autres causes.
+- **Signalez tout symptôme** nouveau ou qui s’aggrave : maux de tête, troubles de la vue, baisse de l’audition ou bourdonnements, perte de l’odorat, troubles de la mémoire, crises d’épilepsie, faiblesse d’un bras ou d’une jambe.
 
 ### Les questions à poser à votre médecin
 
@@ -131,7 +131,7 @@ Pour la cyprotérone, le nomégestrol, la chlormadinone, la médrogestone et l�
 
 ## Si vous avez ou avez eu un méningiome
 
-Les médicaments de cette liste ne doivent pas être utilisés. L’ANSM recommande aussi d’éviter les autres progestatifs, sauf situation exceptionnelle décidée avec une équipe comprenant un neurochirurgien. Prévenez chaque médecin qui vous prescrit des hormones, y compris pour la contraception ou la ménopause. Notre [page sur le méningiome](/fr/sante/meningiome) parle de la vie avec ou après.
+Les médicaments de cette liste ne doivent pas être utilisés. L’ANSM recommande aussi d’éviter les autres progestatifs, sauf situation exceptionnelle décidée avec une équipe comprenant un neurochirurgien. Prévenez chaque médecin qui vous prescrit des hormones, y compris pour la contraception ou la ménopause. Voir aussi notre [page sur le méningiome](/fr/sante/meningiome).
 
 ## Ce que Hooli affiche quand vous en scannez un
 
