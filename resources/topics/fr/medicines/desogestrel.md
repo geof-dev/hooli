@@ -49,7 +49,7 @@ En chiffres, cela représente un méningiome de plus pour un peu plus de 67 000
 
 En juillet 2026, le comité de sécurité de l’Agence européenne des médicaments a examiné l’étude. Le désogestrel et l’étonogestrel sont désormais contre-indiqués chez les femmes ayant ou ayant eu un méningiome. Si un méningiome est découvert pendant le traitement, celui-ci est arrêté. Avant de les prescrire, le médecin tient compte des progestatifs pris auparavant.
 
-L’agence estime le surrisque à environ un méningiome de plus pour 67 300 utilisatrices. Les notices mentionnent désormais le méningiome comme effet indésirable rare. En septembre 2026, l’ANSM a adressé un courrier personnalisé à environ 1,6 million de femmes ayant eu une prescription remboursée de micropilule au désogestrel dans les 12 derniers mois, ainsi qu’aux médecins et sages-femmes qui la leur avaient prescrite.
+L’agence estime le surrisque à environ un méningiome de plus pour 67 300 utilisatrices. Les notices mentionnent désormais le méningiome comme effet indésirable, de fréquence indéterminée. En septembre 2026, l’ANSM a adressé un courrier personnalisé à environ 1,6 million de femmes ayant eu une prescription remboursée de micropilule au désogestrel dans les 12 derniers mois, ainsi qu’aux médecins et sages-femmes qui la leur avaient prescrite.
 
 ## Faut-il passer une IRM ?
 

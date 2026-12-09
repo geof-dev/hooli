@@ -39,7 +39,7 @@ faq:
 
 Visanne est du diénogest 2 mg, un progestatif, c’est-à-dire un médicament qui agit comme la progestérone. Il est utilisé pour traiter l’endométriose, une maladie où un tissu proche de la muqueuse de l’utérus se développe en dehors de celui-ci et provoque des douleurs. En France, il existe aussi en génériques, comme Dimetrum, Sawis, Endovela ou Erynja.
 
-Le diénogest entre aussi dans certaines pilules contraceptives combinées, à plus faible dose, avec un œstrogène.
+Le diénogest entre aussi dans certaines pilules contraceptives combinées, avec un œstrogène.
 
 ## Comment prendre Visanne
 

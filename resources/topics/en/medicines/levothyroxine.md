@@ -12,7 +12,7 @@ points:
   - "Levothyroxine replaces the thyroid hormone your body doesn't make enough of. How you take it changes how well it works."
   - "Take it with water on an empty stomach, 30 to 60 minutes before breakfast and before any drink with caffeine, at the same time each day."
   - "Keep calcium, iron and antacids several hours away from your tablet. Soy and coffee lower how much you absorb too."
-  - "If you're planning a pregnancy or pregnant, tell your doctor: the dose usually goes up. Don't change it on your own."
+  - "If you're planning a pregnancy or pregnant, tell your doctor: the dose usually goes up. Don't stop or change it on your own: talk to your doctor."
 kb: [levothyroxine]
 labels:
   levothyroxine: "Levothyroxine"
@@ -67,7 +67,7 @@ Levothyroxine can be taken in pregnancy, and it matters to keep taking it. Tell 
 - **during pregnancy**, blood tests every 4 weeks until mid-pregnancy, and once near 30 weeks
 - **after the birth**, the dose can usually go back to what it was, with a blood test six weeks later
 
-Your doctor sets the dose: don't change it on your own. Our [pregnancy page](/conditions/pregnancy) covers what else matters in that time.
+Your doctor sets the dose. Don't stop or change it on your own: talk to your doctor. Our [pregnancy page](/conditions/pregnancy) covers what else matters in that time.
 
 ## Questions for your doctor
 

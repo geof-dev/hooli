@@ -12,7 +12,7 @@ points:
   - "La lévothyroxine remplace l’hormone que votre thyroïde ne fabrique pas assez. La façon de la prendre change son efficacité."
   - "Prenez-la avec de l’eau, à jeun, 30 à 60 minutes avant le petit-déjeuner et avant toute boisson caféinée, à heure fixe."
   - "Gardez le calcium, le fer et les antiacides à plusieurs heures de votre comprimé. Le soja et le café diminuent aussi l’absorption."
-  - "En cas de projet de grossesse ou de grossesse, prévenez votre médecin : la dose augmente souvent. Ne la modifiez pas de vous-même."
+  - "En cas de projet de grossesse ou de grossesse, prévenez votre médecin : la dose augmente souvent. Ne l’arrêtez pas et ne la modifiez pas de vous-même : parlez-en à votre médecin."
 kb: [levothyroxine]
 labels:
   levothyroxine: "Lévothyroxine"

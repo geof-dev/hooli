@@ -49,7 +49,7 @@ In numbers, that's about one more meningioma for every 67,000 women using desoge
 
 In July 2026, the European Medicines Agency's safety committee reviewed the study. Desogestrel and etonogestrel are now contraindicated in women who have a meningioma or have had one in the past. If a meningioma is found during treatment, the medicine is stopped. Before starting one, doctors are asked to consider the progestins a woman has taken before.
 
-The agency puts the extra risk at about one more meningioma for every 67,300 women who use these medicines. The leaflets now name meningioma as a rare side effect. In September 2026, France's medicines agency wrote to about 1.6 million women who had been prescribed the desogestrel mini pill in the past year, and to the doctors and midwives who prescribed it.
+The agency puts the extra risk at about one more meningioma for every 67,300 women who use these medicines. The leaflets now list meningioma as a side effect, with a frequency not known. In September 2026, France's medicines agency wrote to about 1.6 million women who had been prescribed the desogestrel mini pill in the past year, and to the doctors and midwives who prescribed it.
 
 ## Do I need a brain MRI?
 

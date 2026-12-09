@@ -32,7 +32,7 @@ faq:
 
 Visanne is dienogest 2 mg, a progestin, a medicine that acts like the hormone progesterone. It's used to treat endometriosis, a condition where tissue like the lining of the womb grows outside it and causes pain. In France, it's also sold as generics such as Dimetrum, Sawis, Endovela and Erynja.
 
-Dienogest is also in some combined contraceptive pills, at a lower dose with an oestrogen.
+Dienogest is also in some combined contraceptive pills, with an oestrogen.
 
 ## How to take Visanne
 
