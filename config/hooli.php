@@ -11,10 +11,16 @@ return [
     ],
 
     // The site's languages, by the prefix of their URLs: English has none (/), French is /fr. Each language names
-    // itself, and gives its own word for the guides' address.
+    // itself, and gives its own words for the addresses of the guides, the privacy policy and each kind of topic.
     'locales' => [
-        'en' => ['name' => 'English', 'guides' => 'guides', 'privacy' => 'privacy', 'og' => 'en_GB'],
-        'fr' => ['name' => 'Français', 'guides' => 'guides', 'privacy' => 'confidentialite', 'og' => 'fr_FR'],
+        'en' => [
+            'name' => 'English', 'guides' => 'guides', 'privacy' => 'privacy', 'og' => 'en_GB',
+            'kinds' => ['ingredients' => 'ingredients', 'medicines' => 'medicines', 'conditions' => 'conditions'],
+        ],
+        'fr' => [
+            'name' => 'Français', 'guides' => 'guides', 'privacy' => 'confidentialite', 'og' => 'fr_FR',
+            'kinds' => ['ingredients' => 'ingredients', 'medicines' => 'medicaments', 'conditions' => 'sante'],
+        ],
     ],
 
     // Addresses the site no longer has. The Estonian guides went when Estonian left the site, but the app still opens
@@ -30,6 +36,18 @@ return [
     // The guides, in the order the site lists them. Each is written once per language, in
     // resources/guides/{locale}/{key}.md.
     'guides' => ['endocrine-disruptors', 'progestins-meningioma', 'cosmetic-ingredients'],
+
+    // The topics: a page per ingredient, medicine or condition, by kind, in the order the site lists them. Each is
+    // written once per language, in {topics_path}/{locale}/{kind}/{key}.md, and stays a draft until its front matter
+    // says `live: true`. Drafts answer 404 and are linked from nowhere, except where drafts are shown: locally, to
+    // read them before they go live.
+    'topics' => [
+        'conditions' => [],
+        'medicines' => [],
+        'ingredients' => [],
+    ],
+    'topics_path' => resource_path('topics'),
+    'show_drafts' => env('HOOLI_SHOW_DRAFTS', env('APP_ENV') === 'local'),
 
     // Whether the app's API may ask Claude to read the photo of a product. Off, the photos are refused, and the app
     // reads labels on the phone and sends us their text.

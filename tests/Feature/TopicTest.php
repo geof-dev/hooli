@@ -1,0 +1,89 @@
+<?php
+
+// The pages read test topics (tests/fixtures/topics): parabens is live in English and French, phthalates a draft in
+// English but live in French, androcur live in English only.
+beforeEach(function () {
+    config([
+        'hooli.topics_path' => base_path('tests/fixtures/topics'),
+        'hooli.topics' => ['ingredients' => ['parabens', 'phthalates'], 'medicines' => ['androcur'], 'conditions' => []],
+    ]);
+});
+
+it('shows a live topic with its facts, its FAQ and what search engines read', function () {
+    $html = $this->get('/ingredients/parabens')->assertOk()->assertHeaderMissing('Set-Cookie')
+        ->assertSee('Better to swap')->assertSee('Worth knowing')          // banned-parabens, propylparaben
+        ->assertSee('Commission Regulation (EU) No 1004/2014')
+        ->assertSeeText('Hooli provides information, not medical advice.')
+        ->getContent();
+    expect($html)->toContain('"@type":"Article"')->toContain('"@type":"BreadcrumbList"')->toContain('"@type":"FAQPage"')
+        ->toContain('<link rel="canonical" href="'.url('/ingredients/parabens').'">')
+        ->toContain('<link rel="alternate" hreflang="fr" href="'.url('/fr/ingredients/parabenes').'">')
+        ->not->toContain('reviewedBy');
+});
+
+it('hides a draft in production and shows it, marked, locally', function () {
+    config(['hooli.show_drafts' => false]);
+    $this->get('/ingredients/phthalates')->assertNotFound();
+    config(['hooli.show_drafts' => true]);
+    $this->get('/ingredients/phthalates')->assertOk()->assertSee('Draft')->assertSee('<meta name="robots" content="noindex">', false);
+});
+
+it('names only the translations that are live', function () {
+    config(['hooli.show_drafts' => false]);
+    $html = $this->get('/medicines/androcur')->assertOk()->getContent();
+    expect($html)->not->toContain('hreflang="fr"');
+    $this->get('/fr/medicaments/androcur')->assertNotFound();
+});
+
+it('shows French facts in French, and the kb\'s level and sources', function () {
+    $this->get('/fr/ingredients/parabenes')->assertOk()
+        ->assertSee('Mieux vaut remplacer')->assertSee('Bon à savoir')
+        ->assertSee('Commission Regulation (EU) No 1004/2014');
+});
+
+it('answers a slug that is not a topic with a 404', function () {
+    $this->get('/ingredients/nothing-here')->assertNotFound();
+    $this->get('/ingredients/parabenes')->assertNotFound();
+});
+
+it('makes the only live translation of a page the default for search engines', function () {
+    config(['hooli.show_drafts' => false]);
+    $html = $this->get('/fr/ingredients/phtalates')->assertOk()->getContent();
+    expect($html)->toContain('<link rel="alternate" hreflang="x-default" href="'.url('/fr/ingredients/phtalates').'">')
+        ->not->toContain('hreflang="en"')
+        ->not->toContain('og:locale:alternate');
+});
+
+it('links related pages only once they are live', function () {
+    config(['hooli.show_drafts' => false]);
+    $this->get('/ingredients/parabens')->assertDontSee('href="'.url('/ingredients/phthalates').'"', false);
+    $this->get('/fr/ingredients/parabenes')->assertSee('href="'.url('/fr/ingredients/phtalates').'"', false);
+    config(['hooli.show_drafts' => true]);
+    $this->get('/ingredients/parabens')->assertSee('href="'.url('/ingredients/phthalates').'"', false);
+});
+
+it('shows a medicine\'s questions for the doctor, and who checked the page when someone did', function () {
+    $html = $this->get('/medicines/androcur')->assertOk()
+        ->assertSee('Progestin')->assertSee('Talk to your doctor')
+        ->assertSee('Should I have a brain MRI, now or later?')
+        ->assertSee('European Medicines Agency, restrictions in use of cyproterone due to meningioma risk (2020)')
+        ->assertSee('on your own')
+        ->assertSee('Reviewed by Dr Jane Doe, Gynaecologist')
+        ->getContent();
+    expect($html)->toContain('"reviewedBy":{"@type":"Person","name":"Dr Jane Doe","jobTitle":"Gynaecologist"}')
+        ->not->toContain('"@type":"FAQPage"');
+});
+
+it('has every word of a topic page in French', function () {
+    $missing = [];
+    app('translator')->handleMissingKeysUsing(function (string $key, array $replace, ?string $locale) use (&$missing) {
+        if ($locale !== 'en') {
+            $missing[] = "$locale: $key";
+        }
+    });
+
+    $this->get('/fr/ingredients/parabenes')->assertOk();
+    $this->get('/fr/ingredients/phtalates')->assertOk();
+
+    expect(array_unique($missing))->toBe([]);
+});

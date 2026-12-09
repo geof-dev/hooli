@@ -4,6 +4,7 @@ use App\Http\Controllers\GuideController;
 use App\Http\Controllers\PrivacyController;
 use App\Http\Controllers\RetiredGuideController;
 use App\Http\Controllers\SitemapController;
+use App\Http\Controllers\TopicController;
 use App\Http\Middleware\SetLocale;
 use Illuminate\Support\Facades\Route;
 
@@ -19,6 +20,12 @@ foreach (config('hooli.locales') as $locale => $language) {
             Route::get($language['guides'].'/{slug}', [GuideController::class, 'show'])->name('guide');
             // The app links to the English one, /privacy, from its profile and its paywall.
             Route::get($language['privacy'], PrivacyController::class)->name('privacy');
+            // Each kind of topic has a hub (/ingredients, named ingredients) and its pages (/ingredients/parabens,
+            // named ingredients.show), at the language's own word: /fr/medicaments for the medicines.
+            foreach ($language['kinds'] as $kind => $path) {
+                Route::get($path, [TopicController::class, 'index'])->defaults('kind', $kind)->name($kind);
+                Route::get($path.'/{slug}', [TopicController::class, 'show'])->defaults('kind', $kind)->name("$kind.show");
+            }
         });
 }
 

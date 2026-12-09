@@ -1,7 +1,9 @@
 {{--
     Every page's frame: what search engines and link previews read, the header and the footer. A page sets $title,
     $description and $jsonLd, then fills the content section. $alternates are the page's addresses in each language;
-    a page whose route takes no parameters (home, guides) gets them from its route name.
+    a page whose route takes no parameters (home, guides) gets them from its route name. A page that is only in some
+    languages (a topic live in French alone) lists those, and the first is the default when English isn't one of them.
+    $robots, when set, tells search engines what to do with the page (noindex, for a draft shown locally).
 --}}
 @php
     $locale = app()->getLocale();
@@ -21,20 +23,23 @@
     <script>document.documentElement.classList.add('js')</script>
     <title>{{ $title }}</title>
     <meta name="description" content="{{ $description }}">
+    @isset($robots)
+        <meta name="robots" content="{{ $robots }}">
+    @endisset
     <link rel="canonical" href="{{ $alternates[$locale] }}">
     @foreach ($alternates as $code => $url)
         <link rel="alternate" hreflang="{{ $code }}" href="{{ $url }}">
     @endforeach
-    <link rel="alternate" hreflang="x-default" href="{{ $alternates['en'] }}">
+    <link rel="alternate" hreflang="x-default" href="{{ $alternates['en'] ?? \Illuminate\Support\Arr::first($alternates) }}">
     <meta property="og:type" content="{{ $ogType ?? 'website' }}">
     <meta property="og:site_name" content="Hooli">
     <meta property="og:title" content="{{ $title }}">
     <meta property="og:description" content="{{ $description }}">
     <meta property="og:url" content="{{ $alternates[$locale] }}">
     <meta property="og:locale" content="{{ config("hooli.locales.$locale.og") }}">
-    @foreach (config('hooli.locales') as $code => $language)
+    @foreach (array_keys($alternates) as $code)
         @continue($code === $locale)
-        <meta property="og:locale:alternate" content="{{ $language['og'] }}">
+        <meta property="og:locale:alternate" content="{{ config("hooli.locales.$code.og") }}">
     @endforeach
     <meta property="og:image" content="{{ $ogImage }}">
     <meta property="og:image:width" content="1200">

@@ -142,7 +142,8 @@
         color: var(--color-on-pine);
     }
 
-    /* Verdict tags, as the app shows them: sage when it's fine, blush when it's worth knowing. Never red. */
+    /* Verdict tags, as the app shows them: sage when it's fine, blush when it's worth knowing or better to swap.
+     * Never red. */
     .tag {
         display: inline-flex;
         align-items: center;
@@ -162,6 +163,11 @@
 
     .tag-know {
         background: var(--color-blush-pale);
+        color: var(--color-clay);
+    }
+
+    .tag-swap {
+        background: var(--color-blush);
         color: var(--color-clay);
     }
 
