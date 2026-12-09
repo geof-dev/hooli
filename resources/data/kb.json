@@ -1,0 +1,791 @@
+{
+  "exported": "2026-12-09",
+  "substances": {
+    "propylparaben": {
+      "names": [
+        "propylparaben",
+        "sodium propylparaben",
+        "potassium propylparaben"
+      ],
+      "role": "Preservative",
+      "level": "know",
+      "levelFor": {},
+      "why": "Studied for weak oestrogen-like effects. Allowed in the EU up to 0.14%, and banned in leave-on products for the nappy area of children under three.",
+      "forYou": {
+        "pregnancy": "Allowed, but easy to avoid while you’re pregnant or planning to be, if you’d rather."
+      },
+      "hormones": {
+        "oestrogen": "lab"
+      },
+      "sources": [
+        "SCCS opinion on propylparaben (2021)",
+        "Commission Regulation (EU) No 1004/2014"
+      ]
+    },
+    "butylparaben": {
+      "names": [
+        "butylparaben",
+        "sodium butylparaben",
+        "potassium butylparaben"
+      ],
+      "role": "Preservative",
+      "level": "know",
+      "levelFor": {},
+      "why": "Studied for weak oestrogen-like effects. Allowed in the EU up to 0.14%, and banned in leave-on products for the nappy area of children under three.",
+      "forYou": {
+        "pregnancy": "Allowed, but easy to avoid while you’re pregnant or planning to be, if you’d rather."
+      },
+      "hormones": {
+        "oestrogen": "animal"
+      },
+      "sources": [
+        "Commission Regulation (EU) No 1004/2014"
+      ]
+    },
+    "banned-parabens": {
+      "names": [
+        "isopropylparaben",
+        "isobutylparaben",
+        "phenylparaben",
+        "benzylparaben",
+        "pentylparaben"
+      ],
+      "role": "Preservative",
+      "level": "swap",
+      "levelFor": {},
+      "why": "Banned in EU cosmetics since 2014, because its safety could not be shown. A product sold in the EU today shouldn’t contain it.",
+      "forYou": {},
+      "hormones": {
+        "oestrogen": "lab"
+      },
+      "sources": [
+        "Commission Regulation (EU) No 358/2014"
+      ]
+    },
+    "benzophenone-3": {
+      "names": [
+        "benzophenone-3",
+        "benzophenone 3",
+        "oxybenzone",
+        "bp-3"
+      ],
+      "role": "UV filter",
+      "level": "know",
+      "levelFor": {
+        "pregnancy": "swap"
+      },
+      "why": "A UV filter reviewed for hormonal effects. Since 2022 the EU allows it only in lower amounts, and above 0.5% the label must say so.",
+      "forYou": {
+        "pregnancy": "While you’re pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
+      },
+      "hormones": {
+        "oestrogen": "lab",
+        "testosterone": "lab"
+      },
+      "sources": [
+        "SCCS opinion on benzophenone-3 (2021)",
+        "Commission Regulation (EU) 2022/1176"
+      ]
+    },
+    "homosalate": {
+      "names": [
+        "homosalate"
+      ],
+      "role": "UV filter",
+      "level": "know",
+      "levelFor": {},
+      "why": "A UV filter reviewed for hormonal effects. Since 2022 the EU allows it only in face products, in a lower amount.",
+      "forYou": {
+        "pregnancy": "While you’re pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
+      },
+      "hormones": {
+        "oestrogen": "lab",
+        "testosterone": "lab"
+      },
+      "sources": [
+        "SCCS opinion on homosalate (2021)",
+        "Commission Regulation (EU) 2022/2195"
+      ]
+    },
+    "octocrylene": {
+      "names": [
+        "octocrylene"
+      ],
+      "role": "UV filter",
+      "level": "know",
+      "levelFor": {},
+      "why": "A UV filter that can carry traces of benzophenone, a substance studied for hormonal effects. The EU limited it in 2022.",
+      "forYou": {
+        "pregnancy": "While you’re pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
+      },
+      "hormones": {},
+      "sources": [
+        "Commission Regulation (EU) 2022/1176"
+      ]
+    },
+    "octinoxate": {
+      "names": [
+        "ethylhexyl methoxycinnamate",
+        "octinoxate",
+        "octyl methoxycinnamate"
+      ],
+      "role": "UV filter",
+      "level": "know",
+      "levelFor": {},
+      "why": "A UV filter the EU listed in 2019 among the cosmetic ingredients to assess for hormonal effects.",
+      "forYou": {
+        "pregnancy": "While you’re pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
+      },
+      "hormones": {
+        "oestrogen": "animal",
+        "thyroid": "animal"
+      },
+      "sources": [
+        "European Commission, priority list of potential endocrine disruptors in cosmetics (2019)"
+      ]
+    },
+    "4-mbc": {
+      "names": [
+        "4-methylbenzylidene camphor",
+        "4-mbc",
+        "enzacamene"
+      ],
+      "role": "UV filter",
+      "level": "swap",
+      "levelFor": {},
+      "why": "A UV filter with hormonal effects in studies. The EU decided in 2024 to ban it in cosmetics.",
+      "forYou": {},
+      "hormones": {
+        "oestrogen": "animal",
+        "thyroid": "animal"
+      },
+      "sources": [
+        "Commission Regulation (EU) 2024/996"
+      ]
+    },
+    "triclosan": {
+      "names": [
+        "triclosan"
+      ],
+      "role": "Antibacterial",
+      "level": "know",
+      "levelFor": {
+        "thyroid": "swap"
+      },
+      "why": "Studied for effects on thyroid hormones in animals. EU rules allow it only in a few products, such as toothpaste and hand soap, up to 0.3%.",
+      "forYou": {
+        "thyroid": "With a thyroid condition, it’s an easy one to swap out."
+      },
+      "hormones": {
+        "thyroid": "animal"
+      },
+      "sources": [
+        "Commission Regulation (EU) No 358/2014"
+      ]
+    },
+    "triclocarban": {
+      "names": [
+        "triclocarban"
+      ],
+      "role": "Antibacterial",
+      "level": "know",
+      "levelFor": {
+        "thyroid": "swap"
+      },
+      "why": "An antibacterial studied for hormonal effects. The EU tightened its limits in 2024.",
+      "forYou": {},
+      "hormones": {
+        "testosterone": "lab"
+      },
+      "sources": [
+        "Commission Regulation (EU) 2024/996"
+      ]
+    },
+    "resorcinol": {
+      "names": [
+        "resorcinol"
+      ],
+      "role": "Hair dye ingredient",
+      "level": "know",
+      "levelFor": {},
+      "why": "Studied for effects on the thyroid, and on the EU’s 2019 list of cosmetic ingredients to assess for hormonal effects.",
+      "forYou": {
+        "thyroid": "With a thyroid condition, you may prefer a hair dye without it."
+      },
+      "hormones": {
+        "thyroid": "animal"
+      },
+      "sources": [
+        "European Commission, priority list of potential endocrine disruptors in cosmetics (2019)"
+      ]
+    },
+    "bha": {
+      "names": [
+        "bha",
+        "butylated hydroxyanisole",
+        "e320",
+        "e 320"
+      ],
+      "role": "Antioxidant",
+      "level": "know",
+      "levelFor": {},
+      "why": "An antioxidant used in some cosmetics and foods, on the EU’s 2019 list of cosmetic ingredients to assess for hormonal effects.",
+      "forYou": {},
+      "hormones": {
+        "oestrogen": "lab"
+      },
+      "sources": [
+        "European Commission, priority list of potential endocrine disruptors in cosmetics (2019)"
+      ]
+    },
+    "vitamin-a": {
+      "names": [
+        "retinol",
+        "retinyl palmitate",
+        "retinyl acetate",
+        "retinyl propionate",
+        "retinyl linoleate",
+        "retinal",
+        "retinaldehyde"
+      ],
+      "role": "Vitamin A",
+      "level": "fine",
+      "levelFor": {
+        "pregnancy": "know"
+      },
+      "why": "Vitamin A, used against wrinkles. The EU set lower limits for it in cosmetics in 2024.",
+      "forYou": {
+        "pregnancy": "Doctors often suggest pausing retinoids, and avoiding high-dose vitamin A supplements, while you try for a baby and during pregnancy."
+      },
+      "hormones": {},
+      "sources": [
+        "SCCS opinion on vitamin A (2022)",
+        "Commission Regulation (EU) 2024/996"
+      ]
+    },
+    "d4": {
+      "names": [
+        "cyclotetrasiloxane",
+        "octamethylcyclotetrasiloxane",
+        "d4"
+      ],
+      "role": "Silicone",
+      "level": "swap",
+      "levelFor": {},
+      "why": "A silicone classed in the EU as suspected of harming fertility, and restricted in cosmetics.",
+      "forYou": {},
+      "hormones": {
+        "oestrogen": "animal"
+      },
+      "sources": [
+        "REACH Annex XVII, entry 70",
+        "Commission Regulation (EU) 2024/1328"
+      ]
+    },
+    "lilial": {
+      "names": [
+        "butylphenyl methylpropional",
+        "lilial"
+      ],
+      "role": "Fragrance",
+      "level": "swap",
+      "levelFor": {},
+      "why": "Banned in EU cosmetics since March 2022, because it may harm fertility.",
+      "forYou": {},
+      "hormones": {},
+      "sources": [
+        "Commission Regulation (EU) 2021/1902"
+      ]
+    },
+    "banned-phthalates": {
+      "names": [
+        "dibutyl phthalate",
+        "dbp",
+        "diethylhexyl phthalate",
+        "dehp",
+        "benzyl butyl phthalate",
+        "bbp",
+        "diisobutyl phthalate",
+        "dibp"
+      ],
+      "role": "Phthalate",
+      "level": "swap",
+      "levelFor": {},
+      "why": "One of the phthalates most studied as endocrine disruptors, banned in EU cosmetics.",
+      "forYou": {},
+      "hormones": {
+        "testosterone": "animal"
+      },
+      "sources": [
+        "Regulation (EC) No 1223/2009, Annex II"
+      ]
+    },
+    "diethyl-phthalate": {
+      "names": [
+        "diethyl phthalate",
+        "dep"
+      ],
+      "role": "Phthalate",
+      "level": "know",
+      "levelFor": {},
+      "why": "A phthalate still allowed in cosmetics, used to make fragrance last. Studied for hormonal effects.",
+      "forYou": {},
+      "hormones": {
+        "testosterone": "lab"
+      },
+      "sources": [
+        "Regulation (EC) No 1223/2009"
+      ]
+    },
+    "pfas": {
+      "names": [
+        "ptfe",
+        "polytetrafluoroethylene",
+        "perfluorodecalin",
+        "polyperfluoromethylisopropyl ether"
+      ],
+      "role": "PFAS",
+      "level": "know",
+      "levelFor": {},
+      "why": "A “forever chemical”: it breaks down extremely slowly and builds up in the body. Some PFAS are linked to effects on hormones, the thyroid included. France has banned PFAS in cosmetics since 2026.",
+      "forYou": {},
+      "hormones": {
+        "thyroid": "human"
+      },
+      "sources": [
+        "EFSA opinion on PFAS in food (2020)",
+        "French law no. 2025-188 (2025)"
+      ]
+    },
+    "nonylphenol": {
+      "names": [
+        "nonylphenol",
+        "nonylphenol ethoxylate",
+        "nonylphenol ethoxylates"
+      ],
+      "role": "Surfactant",
+      "level": "swap",
+      "levelFor": {},
+      "why": "A hormone-disrupting substance, restricted in the EU in detergents and textiles.",
+      "forYou": {},
+      "hormones": {
+        "oestrogen": "animal"
+      },
+      "sources": [
+        "REACH Annex XVII, entry 46"
+      ]
+    },
+    "liquorice": {
+      "names": [
+        "liquorice",
+        "licorice",
+        "liquorice extract",
+        "licorice extract",
+        "liquorice root",
+        "glycyrrhizin",
+        "glycyrrhizic acid",
+        "e958",
+        "lagrits",
+        "lagritsa",
+        "lagritsaekstrakt",
+        "lakritsi",
+        "лакрица",
+        "солодка",
+        "корень солодки",
+        "экстракт солодки"
+      ],
+      "role": "Liquorice",
+      "level": "fine",
+      "levelFor": {
+        "pregnancy": "know"
+      },
+      "why": "In large amounts, liquorice raises blood pressure.",
+      "forYou": {
+        "pregnancy": "While pregnant, avoid large amounts of liquorice: the Finnish Food Authority advises it."
+      },
+      "hormones": {
+        "cortisol": "human"
+      },
+      "sources": [
+        "Finnish Food Authority, food advice for pregnancy"
+      ]
+    },
+    "caffeine": {
+      "names": [
+        "caffeine",
+        "guarana",
+        "guarana extract",
+        "kofeiin",
+        "кофеин",
+        "гуарана"
+      ],
+      "role": "Caffeine",
+      "level": "fine",
+      "levelFor": {
+        "pregnancy": "know"
+      },
+      "why": "A stimulant in coffee, tea, energy drinks and some sweets.",
+      "forYou": {
+        "pregnancy": "While pregnant, keep to 200 mg of caffeine a day, about two cups of coffee."
+      },
+      "hormones": {},
+      "sources": [
+        "EFSA opinion on the safety of caffeine (2015)"
+      ]
+    },
+    "soy": {
+      "names": [
+        "soy",
+        "soya",
+        "soybean",
+        "soybeans",
+        "soy protein",
+        "soya protein",
+        "soy flour",
+        "soya flour",
+        "isolated soy protein",
+        "soja",
+        "sojauba",
+        "sojaoad",
+        "sojavalk",
+        "соя",
+        "соевый белок",
+        "соевая мука"
+      ],
+      "role": "Soy",
+      "level": "fine",
+      "levelFor": {
+        "levothyroxine": "know"
+      },
+      "why": "Soy foods are fine for most people.",
+      "forYou": {
+        "levothyroxine": "Soy can lower how much levothyroxine you absorb: keep soy foods and drinks a few hours from your tablet."
+      },
+      "hormones": {
+        "oestrogen": "lab"
+      },
+      "sources": [
+        "American Thyroid Association, guidelines for the treatment of hypothyroidism (2014)"
+      ]
+    },
+    "iodine": {
+      "names": [
+        "kelp",
+        "kelp extract",
+        "seaweed",
+        "laminaria",
+        "ascophyllum nodosum",
+        "potassium iodide",
+        "iodine",
+        "jood",
+        "kaaliumjodiid",
+        "йод",
+        "йодид калия",
+        "ламинария"
+      ],
+      "role": "Iodine",
+      "level": "fine",
+      "levelFor": {
+        "thyroid": "know"
+      },
+      "why": "The thyroid needs iodine, in small amounts.",
+      "forYou": {
+        "thyroid": "Large amounts of iodine, as in kelp supplements, can upset a thyroid condition. Ask your doctor before taking it."
+      },
+      "hormones": {
+        "thyroid": "human"
+      },
+      "sources": [
+        "EFSA, dietary reference values for iodine (2014)"
+      ]
+    },
+    "biotin": {
+      "names": [
+        "biotin",
+        "d-biotin",
+        "vitamin b7",
+        "biotiin",
+        "биотин"
+      ],
+      "role": "Vitamin B7",
+      "level": "fine",
+      "levelFor": {
+        "thyroid": "know"
+      },
+      "why": "A B vitamin, often in hair and nail supplements.",
+      "forYou": {
+        "thyroid": "Biotin can make thyroid blood tests read wrong. Tell your doctor you take it, and ask whether to pause it before a test."
+      },
+      "hormones": {},
+      "sources": [
+        "US FDA safety communication on biotin and lab tests (2019)"
+      ]
+    },
+    "calcium-iron": {
+      "names": [
+        "calcium carbonate",
+        "calcium citrate",
+        "ferrous sulphate",
+        "ferrous sulfate",
+        "ferrous fumarate",
+        "ferrous gluconate",
+        "ferrous bisglycinate",
+        "iron bisglycinate",
+        "ferric pyrophosphate",
+        "kaltsiumkarbonaat",
+        "карбонат кальция",
+        "фумарат железа"
+      ],
+      "role": "Calcium or iron",
+      "level": "fine",
+      "levelFor": {
+        "levothyroxine": "know"
+      },
+      "why": "Calcium and iron, common in supplements.",
+      "forYou": {
+        "levothyroxine": "Take it at least four hours apart from levothyroxine: calcium and iron stop the tablet from being absorbed."
+      },
+      "hormones": {},
+      "sources": [
+        "Levothyroxine package leaflet"
+      ]
+    },
+    "st-johns-wort": {
+      "names": [
+        "st john’s wort",
+        "st john's wort",
+        "st. john's wort",
+        "st johns wort",
+        "hypericum perforatum",
+        "hypericum perforatum extract",
+        "naistepuna",
+        "зверобой"
+      ],
+      "role": "Herbal remedy",
+      "level": "fine",
+      "levelFor": {
+        "contraceptive": "know"
+      },
+      "why": "A herb taken for low mood.",
+      "forYou": {
+        "contraceptive": "St John’s wort can make the pill, the implant and the ring less reliable. Ask your pharmacist before taking it."
+      },
+      "hormones": {},
+      "sources": [
+        "Faculty of Sexual & Reproductive Healthcare, drug interactions with hormonal contraception (2022)"
+      ]
+    }
+  },
+  "medicines": {
+    "levothyroxine": {
+      "names": [
+        "levothyroxine",
+        "levothyroxine sodium",
+        "l-thyroxine",
+        "thyroxine",
+        "levotüroksiin",
+        "levotiroksiin",
+        "левотироксин",
+        "левотироксин натрия"
+      ],
+      "family": "Thyroid hormone",
+      "tone": "info",
+      "summary": "Replaces the hormone your thyroid doesn’t make enough of. How you take it changes how well it works.",
+      "tips": [
+        "Take it on an empty stomach, 30 to 60 minutes before breakfast.",
+        "Keep calcium, iron and antacids at least four hours apart.",
+        "Coffee and soy lower absorption too: wait before your first cup."
+      ],
+      "forYou": {
+        "pregnancy": "Tell your doctor as soon as you’re pregnant: the dose often needs to go up in the first weeks."
+      },
+      "questions": [
+        "How often should I check my TSH?",
+        "Should my dose change if I get pregnant?",
+        "Are my supplements spaced well enough from my tablet?"
+      ],
+      "sources": [
+        "American Thyroid Association, guidelines for thyroid disease in pregnancy (2017)",
+        "Levothyroxine package leaflet"
+      ]
+    },
+    "cyproterone": {
+      "names": [
+        "cyproterone",
+        "cyproterone acetate",
+        "tsüproteroon",
+        "tsüproteroonatsetaat",
+        "ципротерон",
+        "ципротерона ацетат"
+      ],
+      "family": "Progestin",
+      "tone": "doctor",
+      "summary": "Linked to a higher risk of meningioma, a usually benign tumour of the membranes around the brain. The risk grows with the dose and the length of treatment; low doses combined with an oestrogen, in some acne pills, haven’t shown a risk.",
+      "tips": [],
+      "forYou": {
+        "meningioma": "It is not to be used by anyone who has or has had a meningioma. Talk to your doctor soon, and don’t stop on your own."
+      },
+      "questions": [
+        "Is this still the right treatment for me, at this dose?",
+        "Could a lower dose, a shorter course or another option work as well?",
+        "Should I have a brain MRI, now or later?",
+        "Which symptoms should make me call you before my next appointment?"
+      ],
+      "sources": [
+        "European Medicines Agency, restrictions in use of cyproterone due to meningioma risk (2020)"
+      ]
+    },
+    "nomegestrol": {
+      "names": [
+        "nomegestrol",
+        "nomegestrol acetate",
+        "nomegestroolatsetaat",
+        "номегэстрол",
+        "номегестрол"
+      ],
+      "family": "Progestin",
+      "tone": "doctor",
+      "summary": "At high doses (3.75 to 5 mg), linked to meningioma. Since 2022 these doses are kept for when other options aren’t suitable, at the lowest dose for the shortest time.",
+      "tips": [],
+      "forYou": {
+        "meningioma": "It is not to be used by anyone who has or has had a meningioma. Talk to your doctor soon, and don’t stop on your own."
+      },
+      "questions": [
+        "Is this still the right treatment for me, at this dose?",
+        "Could a lower dose, a shorter course or another option work as well?",
+        "Should I have a brain MRI, now or later?",
+        "Which symptoms should make me call you before my next appointment?"
+      ],
+      "sources": [
+        "European Medicines Agency, new measures to minimise risk of meningioma with nomegestrol or chlormadinone (2022)"
+      ]
+    },
+    "chlormadinone": {
+      "names": [
+        "chlormadinone",
+        "chlormadinone acetate",
+        "kloormadinoonatsetaat",
+        "хлормадинон",
+        "хлормадинона ацетат"
+      ],
+      "family": "Progestin",
+      "tone": "doctor",
+      "summary": "At high doses (5 to 10 mg), linked to meningioma. Since 2022 these doses are kept for when other options aren’t suitable, at the lowest dose for the shortest time.",
+      "tips": [],
+      "forYou": {
+        "meningioma": "It is not to be used by anyone who has or has had a meningioma. Talk to your doctor soon, and don’t stop on your own."
+      },
+      "questions": [
+        "Is this still the right treatment for me, at this dose?",
+        "Could a lower dose, a shorter course or another option work as well?",
+        "Should I have a brain MRI, now or later?",
+        "Which symptoms should make me call you before my next appointment?"
+      ],
+      "sources": [
+        "European Medicines Agency, new measures to minimise risk of meningioma with nomegestrol or chlormadinone (2022)"
+      ]
+    },
+    "medroxyprogesterone": {
+      "names": [
+        "medroxyprogesterone",
+        "medroxyprogesterone acetate",
+        "medroksüprogesteroon",
+        "medroksüprogesteroonatsetaat",
+        "медроксипрогестерон"
+      ],
+      "family": "Progestin",
+      "tone": "doctor",
+      "summary": "At high doses, the contraceptive injection and tablets of 100 mg or more, linked to meningioma since 2024.",
+      "tips": [],
+      "forYou": {
+        "meningioma": "High doses are not to be used by anyone who has or has had a meningioma, except to treat cancer. Talk to your doctor soon, and don’t stop on your own."
+      },
+      "questions": [
+        "Is this still the right treatment for me, at this dose?",
+        "Could a lower dose, a shorter course or another option work as well?",
+        "Should I have a brain MRI, now or later?",
+        "Which symptoms should make me call you before my next appointment?"
+      ],
+      "sources": [
+        "European Medicines Agency, PRAC recommendations on signals: medroxyprogesterone acetate and meningioma (2024)"
+      ]
+    },
+    "combined-contraceptive": {
+      "names": [
+        "ethinylestradiol",
+        "ethinyl estradiol",
+        "etinüülöstradiool",
+        "этинилэстрадиол",
+        "estetrol",
+        "estetrool",
+        "эстетрол"
+      ],
+      "family": "Combined hormonal contraceptive",
+      "tone": "info",
+      "summary": "Combined pills, patches and rings slightly raise the risk of blood clots. The risk depends on the progestin, and is higher if you smoke, after 35, or with migraine with aura.",
+      "tips": [
+        "Know the signs of a clot: a painful, swollen leg, sudden breathlessness or chest pain. Get help at once."
+      ],
+      "forYou": {
+        "pregnancy": "Planning a pregnancy: you can usually stop at the end of a pack, and fertility comes back quickly. Ask your doctor about folic acid."
+      },
+      "questions": [
+        "Is my pill one with a lower clot risk?",
+        "Is it still right for me if I smoke or get migraines?"
+      ],
+      "sources": [
+        "European Medicines Agency, review of combined hormonal contraceptives (2014)"
+      ]
+    },
+    "nsaid": {
+      "names": [
+        "ibuprofen",
+        "naproxen",
+        "diclofenac",
+        "ketoprofen",
+        "dexketoprofen",
+        "ibuprofeen",
+        "naprokseen",
+        "diklofenak",
+        "ketoprofeen",
+        "ибупрофен",
+        "напроксен",
+        "диклофенак",
+        "кетопрофен"
+      ],
+      "family": "Anti-inflammatory painkiller (NSAID)",
+      "tone": "info",
+      "summary": "Eases pain, fever and inflammation. For most people it’s fine now and then: take it with food, at the lowest dose for the shortest time.",
+      "tips": [],
+      "forYou": {
+        "pregnancy": "Its leaflet says it may make it harder to get pregnant while you take it. Once pregnant, avoid it from 20 weeks unless your doctor advises it. Ask your pharmacist what suits you instead."
+      },
+      "questions": [
+        "Is another painkiller a better choice for me right now?",
+        "How many days in a row can I take it?"
+      ],
+      "sources": [
+        "US FDA safety communication on NSAIDs from 20 weeks of pregnancy (2020)",
+        "Ibuprofen package leaflet: fertility and pregnancy"
+      ]
+    },
+    "dienogest": {
+      "names": [
+        "dienogest",
+        "диеногест"
+      ],
+      "family": "Progestin",
+      "tone": "info",
+      "summary": "A progestin used for endometriosis and in some pills. Mood changes and irregular bleeding can happen, mostly at the start.",
+      "tips": [],
+      "forYou": {},
+      "questions": [
+        "How long should I take it?",
+        "What should I do if my mood drops?"
+      ],
+      "sources": [
+        "Dienogest package leaflet"
+      ]
+    }
+  }
+}
