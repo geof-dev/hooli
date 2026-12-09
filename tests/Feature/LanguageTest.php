@@ -10,6 +10,13 @@ it('speaks French at /fr', function () {
         ->assertSee('alt="Télécharger dans l’App Store"', false);
 });
 
+it('names in French, too, only the sources the app shows', function () {
+    $this->get('/fr')->assertOk()
+        ->assertSee('Comité scientifique pour la sécurité des consommateurs')
+        ->assertDontSee('ECHA')
+        ->assertDontSee('Agence européenne des produits chimiques');
+});
+
 it('links every page to its translations, and calls English the default', function () {
     $html = $this->get('/fr/guides')->getContent();
 

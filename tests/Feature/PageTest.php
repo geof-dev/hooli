@@ -86,6 +86,14 @@ it('gives each search box of a page its own id', function () {
     $this->get('/ingredients')->assertSee('aria-controls="hub-search-results"', false)->assertSee('id="hub-search-results"', false);
 });
 
+it('names as its sources only those the app shows', function () {
+    $this->get('/')->assertOk()
+        ->assertSee('Every answer shows its sources: EU law, SCCS, EFSA, EMA, WHO.')
+        ->assertSee('Scientific Committee on Consumer Safety')
+        ->assertDontSee('ECHA')
+        ->assertDontSee('European Chemicals Agency');
+});
+
 it('answers today\'s questions, without a price or a language still to come', function () {
     $this->get('/')->assertSee('Is my data private?')
         ->assertDontSee('Is Hooli free?')

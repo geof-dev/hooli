@@ -29,7 +29,7 @@
 
     // Only what is true of the app: its sources, and the privacy policy's own words.
     $promises = [
-        [__('Sourced'), __('Every answer shows its sources: EFSA, ECHA, EMA, WHO, SCCS.')],
+        [__('Sourced'), __('Every answer shows its sources: EU law, SCCS, EFSA, EMA, WHO.')],
         [__('On your phone'), __('Your health profile and your scans stay on your phone.')],
         [__('No ads'), __('The app shows no advertising, and this site sets no cookies.')],
     ];
@@ -38,7 +38,7 @@
         ['q' => __('Is Hooli medical advice?'), 'a' => __('No. Hooli gives you information, so you can make everyday choices and bring better questions to your doctor. It doesn’t diagnose anything, and it doesn’t replace diagnosis or treatment by a health professional. Always talk to your doctor before changing a medication.')],
         ['q' => __('What are endocrine disruptors?'), 'a' => __('Substances that can interfere with how hormones work. Some are found in everyday products: certain preservatives and UV filters in cosmetics, bisphenols in some plastics, PFAS in non-stick and waterproof coatings. EU rules ban or limit many of them, and you can lower your exposure further with a few simple habits.'), 'guide' => $guides->firstWhere('key', 'endocrine-disruptors')],
         ['q' => __('Is my data private?'), 'a' => __('Yes. Your health profile is used for one thing: adapting Hooli’s advice to you. It is never sold or used for advertising, and you can delete it whenever you like. Hooli follows the GDPR, the European data protection law that gives health data its strongest protection. This website sets no cookies and uses no trackers.')],
-        ['q' => __('Where does Hooli’s information come from?'), 'a' => __('From health agencies and scientific assessments, such as those of the European Food Safety Authority, the European Chemicals Agency and the European Medicines Agency. Every answer shows its sources, so you can check them or take them to your doctor.')],
+        ['q' => __('Where does Hooli’s information come from?'), 'a' => __('From health agencies and scientific assessments, such as those of the European Commission’s Scientific Committee on Consumer Safety, the European Food Safety Authority and the European Medicines Agency. Every answer shows its sources, so you can check them or take them to your doctor.')],
         ['q' => __('Where can I use Hooli, and in which languages?'), 'a' => __('Hooli starts in Europe. The app speaks English, Estonian and Russian, and this site English and French. Safer swaps show products sold in your country.')],
     ];
 
