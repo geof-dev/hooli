@@ -25,6 +25,15 @@ final class Hub
         public readonly string $html,
     ) {}
 
+    /** @return Collection<int, self> the hubs open in a language, in the order of the config: what the menus list */
+    public static function all(string $locale): Collection
+    {
+        return collect(config('hooli.topics'))->keys()
+            ->map(fn (string $kind) => self::get($kind, $locale))
+            ->filter(fn (self $hub) => $hub->visible())
+            ->values();
+    }
+
     public static function get(string $kind, string $locale): self
     {
         $path = config('hooli.topics_path')."/$locale/$kind.md";

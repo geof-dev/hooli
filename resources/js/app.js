@@ -1,12 +1,13 @@
-// The hero's scan plays once, when the phone is in view: on phones it sits below the fold.
-const phone = document.querySelector('.phone');
-if (phone) {
-    const observer = new IntersectionObserver((entries) => {
-        if (!entries.some((entry) => entry.isIntersecting)) return;
-        phone.classList.add('play');
-        observer.disconnect();
-    }, { threshold: .4 });
-    observer.observe(phone);
+// "Get the app" leads to the store badges at the foot of the page. On a phone it goes straight to that phone's own
+// store instead: the App Store on an iPhone or an iPad (which may call itself a Mac, but has a touch screen), Google
+// Play on Android.
+const agent = navigator.userAgent;
+const store = /iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1) ? 'ios'
+    : /Android/.test(agent) ? 'android' : null;
+if (store) {
+    document.querySelectorAll('[data-get-app]').forEach((link) => {
+        link.href = link.dataset[store];
+    });
 }
 
 // A visitor whose browser prefers another of the site's languages is offered this page in it, once: closing the

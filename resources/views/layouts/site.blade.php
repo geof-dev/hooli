@@ -4,6 +4,7 @@
     a page whose route takes no parameters (home, guides) gets them from its route name. A page that is only in some
     languages (a topic live in French alone) lists those, and the first is the default when English isn't one of them.
     $robots, when set, tells search engines what to do with the page (noindex, for a draft shown locally).
+    $onPine puts the header on the page's own pine hero (the home page's), in cream.
 --}}
 @php
     $locale = app()->getLocale();
@@ -12,15 +13,16 @@
         ->all();
     $ogImage = asset($locale === 'en' ? 'images/og.jpg' : "images/og-$locale.jpg");
     $contact = config('hooli.contact');
+    $stores = config('hooli.stores');
+    $hubs = \App\Hub::all($locale);
+    $onPine ??= false;
 @endphp
 <!DOCTYPE html>
 <html lang="{{ $locale }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#E3EADD">
-    {{-- Lets the hero's phone wait, as a camera, until it's in view (app.css, .phone). --}}
-    <script>document.documentElement.classList.add('js')</script>
+    <meta name="theme-color" content="{{ $onPine ? '#2A4033' : '#E3EADD' }}">
     <title>{{ $title }}</title>
     <meta name="description" content="{{ $description }}">
     @isset($robots)
@@ -44,7 +46,7 @@
     <meta property="og:image" content="{{ $ogImage }}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="{{ __('Hooli. Care for your hormones, one scan at a time.') }}">
+    <meta property="og:image:alt" content="{{ __('Hooli. Your home, scored for your hormones.') }}">
     <meta name="twitter:card" content="summary_large_image">
     @foreach ($jsonLd ?? [] as $data)
         <script type="application/ld+json">{!! json_encode($data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
@@ -74,15 +76,29 @@
     </div>
 @endforeach
 
-<header class="gutter bg-mist">
+{{-- On the home page, the header lies over the hero's pine, which starts at the top of this box. --}}
+<div class="relative">
+<header @class(['gutter', 'bg-mist' => ! $onPine, 'on-pine absolute inset-x-0 top-0 z-20' => $onPine])>
     <div class="wrap flex items-center justify-between gap-3 py-4 sm:py-5">
         <a href="{{ localized_route('home') }}" class="flex shrink-0 items-center gap-2.5" aria-label="{{ __('Hooli, home') }}">
             @include('partials.icon-tile', ['class' => 'size-7 sm:size-8'])
-            <span class="font-display text-[28px] leading-none text-ink sm:text-[32px]">Hooli</span>
+            <span @class(['font-display text-[28px] leading-none sm:text-[32px]', 'text-ink' => ! $onPine, 'text-on-pine' => $onPine])>Hooli</span>
         </a>
-        <nav class="flex items-center gap-1 sm:gap-3" aria-label="{{ __('Main') }}">
-            <a href="{{ localized_route('guides') }}" class="hidden rounded-full px-3 py-2 font-semibold text-ink-2 hover:text-ink sm:block" @if (request()->routeIs('*.guide*')) aria-current="page" @endif>{{ __('Guides') }}</a>
+        <nav class="flex items-center gap-1 lg:gap-2" aria-label="{{ __('Main') }}">
+            {{-- The hubs and the guides on a wide screen; on a phone, the home page and the footer list them. --}}
+            <ul @class(['hidden items-center text-[16px] font-semibold sm:flex', 'text-ink-2' => ! $onPine, 'text-on-pine-2' => $onPine])>
+                @foreach ($hubs as $menuHub)
+                    <li class="hidden lg:block"><a href="{{ $menuHub->url() }}" @class(['rounded-full px-3 py-2', 'hover:text-ink' => ! $onPine, 'hover:text-on-pine' => $onPine]) @if (request()->routeIs("*.$menuHub->kind", "*.$menuHub->kind.show")) aria-current="page" @endif>{{ $menuHub->name }}</a></li>
+                @endforeach
+                <li><a href="{{ localized_route('guides') }}" @class(['rounded-full px-3 py-2', 'hover:text-ink' => ! $onPine, 'hover:text-on-pine' => $onPine]) @if (request()->routeIs('*.guide*')) aria-current="page" @endif>{{ __('Guides') }}</a></li>
+            </ul>
             @include('partials.language-menu')
+            {{-- The badges in the footer, or on a phone its own store: app.js knows which phone it is. --}}
+            <a href="#get-the-app" data-get-app data-ios="{{ $stores['ios'] }}" data-android="{{ $stores['android'] }}" @class([
+                'ml-1 shrink-0 rounded-full px-4 py-2.5 text-[15px] leading-tight font-semibold transition-colors sm:px-5',
+                'bg-pine text-cream hover:bg-sage-deep' => ! $onPine,
+                'bg-blush text-pine hover:bg-blush-pale' => $onPine,
+            ])>{{ __('Get the app') }}</a>
         </nav>
     </div>
 </header>
@@ -90,19 +106,30 @@
 <main id="main">
     @yield('content')
 </main>
+</div>
 
 <footer class="on-pine gutter bg-pine pt-16 pb-10 text-on-pine">
-    <div class="wrap grid gap-10 md:grid-cols-[1fr_1fr_1.4fr] md:gap-12">
+    <div class="wrap grid gap-12 md:grid-cols-2 lg:grid-cols-[1.25fr_1fr_1.2fr] lg:gap-14">
         <div class="grid content-start gap-4">
             <a href="{{ localized_route('home') }}" class="flex w-fit items-center gap-2.5 text-on-pine" aria-label="{{ __('Hooli, home') }}">
                 @include('partials.icon-tile', ['class' => 'size-7'])
                 <span class="font-display text-[28px] leading-none">Hooli</span>
             </a>
             <p class="max-w-[24em] text-on-pine-2">{{ __('Care for your hormones, one scan at a time.') }}</p>
-            <p><a class="link" href="mailto:{{ $contact }}">{{ $contact }}</a></p>
-            <p><a class="link" href="{{ localized_route('privacy') }}">{{ __('Privacy policy') }}</a></p>
+            {{-- Where every "Get the app" leads, with JavaScript or without. --}}
+            <div id="get-the-app" class="mt-3 grid gap-3">
+                <p class="font-semibold">{{ __('Get the app') }}</p>
+                @include('partials.store-badges')
+            </div>
         </div>
-        <nav class="grid content-start gap-6 sm:grid-cols-2 md:grid-cols-1" aria-label="{{ __('Footer') }}">
+        <nav class="grid content-start gap-7 sm:grid-cols-2 md:grid-cols-1" aria-label="{{ __('Footer') }}">
+            @if ($hubs->isNotEmpty())
+                <ul class="grid content-start gap-2 font-semibold">
+                    @foreach ($hubs as $menuHub)
+                        <li><a class="hover:underline" href="{{ $menuHub->url() }}">{{ $menuHub->name }}</a></li>
+                    @endforeach
+                </ul>
+            @endif
             <div class="grid content-start gap-2">
                 <p class="font-semibold"><a class="hover:underline" href="{{ localized_route('guides') }}">{{ __('Guides') }}</a></p>
                 <ul class="grid gap-1.5 text-[16px] text-on-pine-2">
@@ -120,10 +147,16 @@
                 </ul>
             </div>
         </nav>
-        <p class="h-fit max-w-[38em] rounded-[20px] p-5 text-[16px] text-on-pine-2 shadow-[inset_0_0_0_1.5px_var(--color-line-pine)]">
-            <span class="font-semibold text-on-pine">{{ __('Hooli provides information, not medical advice.') }}</span>
-            {{ __('It does not replace diagnosis or treatment by a health professional. Always talk to your doctor before changing a medication.') }}
-        </p>
+        <div class="grid content-start gap-5 md:col-span-2 lg:col-span-1">
+            <p class="max-w-[38em] rounded-[20px] p-5 text-[16px] text-on-pine-2 shadow-[inset_0_0_0_1.5px_var(--color-line-pine)]">
+                <span class="font-semibold text-on-pine">{{ __('Hooli provides information, not medical advice.') }}</span>
+                {{ __('It does not replace diagnosis or treatment by a health professional. Always talk to your doctor before changing a medication.') }}
+            </p>
+            <ul class="grid gap-1.5 text-[16px] text-on-pine-2">
+                <li><a class="link" href="mailto:{{ $contact }}">{{ $contact }}</a></li>
+                <li><a class="link" href="{{ localized_route('privacy') }}">{{ __('Privacy policy') }}</a></li>
+            </ul>
+        </div>
     </div>
     <p class="wrap mt-12 border-t border-line-pine pt-6 text-[15px] text-on-pine-2">© {{ date('Y') }} Hooli. {{ __('No cookies, no trackers on this site.') }}</p>
     {{-- The attribution the store badges' guidelines ask for. --}}

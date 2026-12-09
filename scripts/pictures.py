@@ -147,13 +147,13 @@ def heading_font(size: int) -> ImageFont.FreeTypeFont:
     return face
 
 
-# The share picture's words, in each of the site's languages: the headline in three lines, then two lines of text.
-# English is og.jpg; the others og-{locale}.jpg, as the page's layout expects.
+# The share picture's words, in each of the site's languages: the home page's headline in two lines, then two lines of
+# text. English is og.jpg; the others og-{locale}.jpg, as the page's layout expects.
 SHARE_WORDS = {
-    'en': (['Care for your', 'hormones, one', 'scan at a time.'],
-           ['Scan everyday products and medicines.', 'Calm, evidence-based answers. Join the waitlist.']),
-    'fr': (['Prenez soin de vos', 'hormones, un scan', 'à la fois.'],
-           ['Scannez produits du quotidien et médicaments.', 'Des réponses calmes et sourcées. Liste d’attente ouverte.']),
+    'en': (['Your home, scored', 'for your hormones.'],
+           ['Scan everyday products and medicines.', 'Calm answers, each with its sources. On iPhone and Android.']),
+    'fr': (['Votre maison, notée', 'pour vos hormones.'],
+           ['Scannez produits du quotidien et médicaments.', 'Des réponses calmes et sourcées. Sur iPhone et Android.']),
 }
 
 
@@ -168,9 +168,10 @@ def share_picture(path: pathlib.Path, headline_lines: list[str], text_lines: lis
     draw_tile(draw, 72 * s, 62 * s, 52 * s)
     draw.text((140 * s, 104 * s), 'Hooli', font=heading_font(46), fill=INK, anchor='ls')
 
-    headline = heading_font(72)
+    # The headline ends where the text's space begins, whatever its number of lines.
+    headline = heading_font(84)
     for i, line in enumerate(headline_lines):
-        draw.text((72 * s, (264 + i * 80) * s), line, font=headline, fill=INK, anchor='ls')
+        draw.text((72 * s, (424 - (len(headline_lines) - 1 - i) * 92) * s), line, font=headline, fill=INK, anchor='ls')
     for i, line in enumerate(text_lines):
         draw.text((72 * s, (520 + i * 40) * s), line, font=text_font(28), fill=INK_2, anchor='ls')
 

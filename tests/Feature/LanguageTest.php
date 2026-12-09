@@ -5,7 +5,7 @@ use App\Guide;
 it('speaks French at /fr', function () {
     $this->get('/fr')->assertOk()
         ->assertSee('<html lang="fr">', false)
-        ->assertSee('Prenez soin de vos hormones, un scan à la fois.')
+        ->assertSeeText('Votre maison, notée pour vos hormones.')
         ->assertSee('alt="Télécharger dans l’App Store"', false);
 });
 

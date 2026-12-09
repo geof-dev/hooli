@@ -25,7 +25,7 @@
                 <p class="max-w-[36em] text-[clamp(18px,1.7vw,21px)] text-ink-2">{{ $hub->description }}</p>
                 <div class="prose max-w-[38em] text-[18px]">{!! \App\Links::withoutDrafts($hub->html) !!}</div>
                 <div class="mt-2 max-w-[42rem]">
-                    @include('topics.search')
+                    @include('topics.search', ['id' => 'hub-search-results'])
                 </div>
             </div>
         </section>
@@ -41,7 +41,8 @@
 
     <div class="gutter py-14 sm:py-20">
         <div class="wrap">
-            <div class="max-w-[41rem]">
+            <div class="grid max-w-[41rem] gap-8">
+                @include('partials.disclaimer')
                 @include('partials.app-card')
             </div>
         </div>

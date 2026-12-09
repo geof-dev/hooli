@@ -1,14 +1,94 @@
 <?php
 
-it('shows the landing page with every section the brief asks for', function () {
+it('shows the new home page, section by section', function () {
     $this->get('/')->assertOk()
-        ->assertSee('Care for your hormones, one scan at a time.')
-        ->assertSee('The answers exist. They’re just hard to find.')
-        ->assertSee('How Hooli works')
-        ->assertSee('Check your medication')
-        ->assertSee('Clear answers to everyday questions')
-        ->assertSee('Why I’m building Hooli')
-        ->assertSee('Questions and answers');
+        ->assertSee('The hormone scanner')
+        // The headline's last words are set apart, so its text is read without the tags.
+        ->assertSeeText('Your home, scored for your hormones.')
+        ->assertSee('Scan anything. Get a calm, clear answer.')
+        ->assertSee('Look anything up, in plain words')
+        ->assertSee('Why I built Hooli')
+        ->assertSee('Questions and answers')
+        ->assertSee(asset('images/app/home-794.webp'));
+});
+
+it('describes the app to search engines, without a rating', function () {
+    $html = $this->get('/')->getContent();
+    expect($html)->toContain('"@type":"MobileApplication"')
+        ->toContain('https://apps.apple.com/us/app/hooli-hormone-scanner/id6828442716')
+        ->not->toContain('aggregateRating');
+});
+
+it('has a way to the app on every page, even without JavaScript', function () {
+    foreach (['/', '/guides', '/privacy', '/fr'] as $page) {
+        $this->get($page)->assertSee('href="#get-the-app"', false)->assertSee('id="get-the-app"', false);
+    }
+});
+
+// The tests of the home's hub read the test topics (tests/fixtures/topics): parabens live, phthalates a draft, androcur
+// live, no condition written, and the meningioma pill list (live) only when added to the config.
+it('links the hub only to visible pages', function () {
+    config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
+        'hooli.topics' => ['ingredients' => ['parabens', 'phthalates'], 'medicines' => ['androcur'], 'conditions' => []]]);
+    $this->get('/')->assertSee('href="'.url('/ingredients/parabens').'"', false)->assertDontSee('/ingredients/phthalates');
+});
+
+it('gives the store button both stores, for app.js to pick the phone\'s own', function () {
+    $this->get('/guides')->assertSee('<a href="#get-the-app" data-get-app data-ios="https://apps.apple.com/us/app/hooli-hormone-scanner/id6828442716" data-android="https://play.google.com/store/apps/details?id=dev.independence.hooli"', false);
+});
+
+it('leaves a hub with no visible page out of the header, the home and the footer', function () {
+    config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
+        'hooli.topics' => ['ingredients' => ['parabens', 'phthalates'], 'medicines' => ['androcur'], 'conditions' => []]]);
+    $html = $this->get('/')->assertOk()
+        ->assertSee('href="'.url('/medicines/androcur').'"', false)
+        ->getContent();
+
+    // Ingredients and medicines each have a page out; conditions have none.
+    expect(substr_count($html, 'href="'.url('/ingredients').'"'))->toBeGreaterThanOrEqual(3)     // header, hub column, footer
+        ->and(substr_count($html, 'href="'.url('/medicines').'"'))->toBeGreaterThanOrEqual(3)
+        ->and($html)->not->toContain('href="'.url('/conditions').'"');
+
+    // With no page out at all, no hub is linked, and the search box has nothing to look through.
+    config(['hooli.topics' => ['ingredients' => [], 'medicines' => [], 'conditions' => []]]);
+    $html = $this->get('/')->assertOk()->getContent();
+    expect($html)->not->toContain('href="'.url('/ingredients').'"')->not->toContain('data-topic-search');
+});
+
+it('leads to the pill list and the ingredients list once they are out, and to the guides until then', function () {
+    $topics = fn (array $medicines) => config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
+        'hooli.topics' => ['ingredients' => ['parabens', 'phthalates'], 'medicines' => $medicines, 'conditions' => []]]);
+
+    // Nothing out: the guides.
+    $this->get('/')->assertSee('Guides for the bigger questions');
+
+    // The ingredients list is out, the pill list isn't: the one, and the guides.
+    $topics(['androcur']);
+    $this->get('/')->assertSee('Endocrine disruptors list: every ingredient Hooli checks')
+        ->assertDontSee('Pills and progestins linked to meningioma: the list')
+        ->assertSee('Guides for the bigger questions');
+
+    // Both out: the two, in place of the guides.
+    $topics(['androcur', 'meningioma-pill-list']);
+    $this->get('/')->assertSee('Endocrine disruptors list: every ingredient Hooli checks')
+        ->assertSee('Pills and progestins linked to meningioma: the list')
+        ->assertSee('href="'.url('/medicines/meningioma-pill-list').'"', false)
+        ->assertDontSee('Guides for the bigger questions');
+});
+
+it('gives each search box of a page its own id', function () {
+    config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
+        'hooli.topics' => ['ingredients' => ['parabens', 'phthalates'], 'medicines' => ['androcur'], 'conditions' => []]]);
+    $this->get('/')->assertSee('aria-controls="home-search-results"', false)->assertSee('id="home-search-results"', false)
+        ->assertDontSee('id="topic-search-results"', false);
+    $this->get('/ingredients')->assertSee('aria-controls="hub-search-results"', false)->assertSee('id="hub-search-results"', false);
+});
+
+it('answers today\'s questions, without a price or a language still to come', function () {
+    $this->get('/')->assertSee('Is my data private?')
+        ->assertDontSee('Is Hooli free?')
+        ->assertDontSee('to follow')
+        ->assertDontSee('1 sec');
 });
 
 it('carries the required disclaimer, word for word', function () {

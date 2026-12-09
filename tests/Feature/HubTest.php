@@ -4,6 +4,7 @@ use App\Guide;
 use App\Links;
 use App\Topic;
 use Illuminate\Support\Carbon;
+use Illuminate\Support\Str;
 
 // The hubs read test topics (tests/fixtures/topics) and their hub files: parabens is live in English and French,
 // phthalates a draft in English but live in French, androcur live in English only, and no condition is written. The
@@ -68,6 +69,8 @@ it('shows a hub in the calm magazine style: its words, a search box for JavaScri
         ->toContain('<link rel="canonical" href="'.url('/ingredients').'">')
         ->toContain('<link rel="alternate" hreflang="fr" href="'.url('/fr/ingredients').'">')
         ->not->toContain('name="robots"');
+    // The disclaimer is the page's own, not only the footer's.
+    expect(Str::between($html, '<main id="main">', '</main>'))->toContain('Hooli provides information, not medical advice.');
 });
 
 it('opens a hub in the languages it has a page in, and nowhere else', function () {

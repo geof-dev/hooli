@@ -6,7 +6,7 @@
 
 /*
  * Hooli: sage for calm, warm cream for the page, blush for what deserves a second look. Nothing on the page is
- * red, because nothing Hooli says is an alarm. The scan in the hero is the one moment of motion; the rest is quiet.
+ * red, because nothing Hooli says is an alarm.
  */
 @theme {
     --color-shell: #F6F0E8;
@@ -29,8 +29,6 @@
 
     --font-display: var(--font-newsreader), 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
     --font-sans: var(--font-figtree), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-
-    --ease-settle: cubic-bezier(.2, .8, .2, 1);
 }
 
 @layer base {
@@ -284,220 +282,25 @@
     }
 
     /* ---------------------------------------------------------------------------------------------------------
-     * The phone in the hero. When it comes into view, the camera reads a real-looking ingredient label, the two
-     * ingredients worth knowing light up, and the result rises over it. The resting styles are the finished
-     * result: that's what shows without JavaScript, and with reduced motion the scan is over in an instant.
+     * The home's hero: the app's own pine, lit from behind the phones, with the outline of a house.
      * ------------------------------------------------------------------------------------------------------ */
-    .phone {
-        position: relative;
-        width: 300px;
-        aspect-ratio: 300 / 620;
-        border-radius: 50px;
-        padding: 10px;
-        background: #1E2923;
-        box-shadow:
-            inset 0 0 0 1.5px rgb(255 255 255 / .08),
-            0 2px 0 1px #34433A,
-            0 50px 80px -30px rgb(42 64 51 / .5),
-            0 30px 40px -30px rgb(42 64 51 / .4);
+    .hero-pine {
+        background: radial-gradient(1200px 600px at 75% 30%, #35513F 0%, var(--color-pine) 55%, #22352A 100%);
     }
 
-    .phone-screen {
-        position: relative;
-        height: 100%;
-        overflow: hidden;
-        border-radius: 40px;
-        background: #CDBFAF;
-        font-size: 13px;
-        line-height: 1.4;
+    /* A phone: a dark frame around a real screen of the app. The corners are shares of the phone's size, so a phone
+     * of any width keeps the same shape. */
+    .device {
+        border-radius: 15.5% / 8.4%;
+        background: #111;
+        padding: 7px;
+        box-shadow: 0 40px 60px -30px rgb(20 30 25 / .55), 0 0 0 1px rgb(0 0 0 / .2);
     }
 
-    .phone-island {
-        position: absolute;
-        top: 11px;
-        left: 50%;
-        z-index: 5;
-        width: 86px;
-        height: 25px;
-        translate: -50% 0;
-        border-radius: 999px;
-        background: #0F1512;
-    }
-
-    /* The camera: the back of a lotion bottle, close up, on a blurred bathroom shelf. */
-    .camera {
-        position: absolute;
-        inset: 0;
-        display: grid;
-        place-items: start center;
-        padding-top: 100px;
-        background:
-            radial-gradient(80% 50% at 15% 85%, #9FAE9C 0%, transparent 70%),
-            radial-gradient(70% 40% at 95% 10%, #C9D1C2 0%, transparent 70%),
-            linear-gradient(170deg, #B8C2B2, #8E9C8B);
-        filter: blur(2px) brightness(.85);
-    }
-
-    /* The bottle: a cylinder, lit from the left. */
-    .camera::before {
-        content: '';
-        position: absolute;
-        inset: 64px 9% -40px;
-        border-radius: 46px 46px 0 0;
-        background: linear-gradient(90deg, #D9C3B3 0%, #F4E6DA 22%, #F7ECE2 48%, #EBD9CB 78%, #CDB5A4 100%);
-        box-shadow: 0 0 40px rgb(40 50 40 / .25);
-    }
-
-    .camera-hint {
-        position: absolute;
-        top: 52px;
-        left: 50%;
-        translate: -50% 0;
-        border-radius: 999px;
-        background: rgb(30 41 35 / .55);
-        color: #fff;
-        padding: .35em .9em;
-        font-size: 12px;
-        font-weight: 600;
-        white-space: nowrap;
-        backdrop-filter: blur(6px);
-    }
-
-    .label {
-        position: relative;
-        width: 70%;
-        rotate: -3deg;
-        border-radius: 6px;
-        background: #FFFBF6;
-        padding: 14px 14px 16px;
-        color: #5D5148;
-        font-size: 8.6px;
-        letter-spacing: .03em;
-        line-height: 1.5;
-        text-transform: uppercase;
-        box-shadow: 0 1px 2px rgb(60 45 35 / .2);
-    }
-
-    .label b {
-        font-weight: 700;
-    }
-
-    .label mark {
-        background: var(--color-blush);
-        color: inherit;
-        border-radius: 2px;
-    }
-
-    .scan-frame {
-        position: absolute;
-        inset: -16px -12px;
-        pointer-events: none;
-        background:
-            linear-gradient(#fff, #fff) top left / 22px 3px no-repeat,
-            linear-gradient(#fff, #fff) top left / 3px 22px no-repeat,
-            linear-gradient(#fff, #fff) top right / 22px 3px no-repeat,
-            linear-gradient(#fff, #fff) top right / 3px 22px no-repeat,
-            linear-gradient(#fff, #fff) bottom left / 22px 3px no-repeat,
-            linear-gradient(#fff, #fff) bottom left / 3px 22px no-repeat,
-            linear-gradient(#fff, #fff) bottom right / 22px 3px no-repeat,
-            linear-gradient(#fff, #fff) bottom right / 3px 22px no-repeat;
-        filter: drop-shadow(0 1px 2px rgb(0 0 0 / .25));
-    }
-
-    .scan-line {
-        position: absolute;
-        left: -6px;
-        right: -6px;
-        top: 0;
-        height: 2px;
-        border-radius: 2px;
-        background: var(--color-sage);
-        box-shadow: 0 0 14px 4px rgb(126 154 128 / .55);
-        opacity: 0;
-    }
-
-    /* The result, rising over the camera like a sheet. */
-    .sheet {
-        position: absolute;
-        inset: 27% 0 0;
-        z-index: 2;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-        border-radius: 26px 26px 0 0;
-        background: var(--color-cream);
-        padding: 10px 18px 20px;
-        color: var(--color-ink);
-        box-shadow: 0 -10px 30px -10px rgb(42 64 51 / .3);
-    }
-
-    .sheet-handle {
-        width: 36px;
-        height: 4px;
-        margin: 0 auto 2px;
-        border-radius: 999px;
-        background: var(--color-line);
-    }
-
-    .sheet-verdict {
-        border-radius: 16px;
-        background: var(--color-blush-pale);
-        padding: 10px 12px;
-        color: var(--color-clay);
-    }
-
-    .sheet-row {
-        display: grid;
-        gap: 2px;
-        border-top: 1px solid var(--color-line);
-        padding-top: 9px;
-    }
-
-    .sheet-swap {
-        margin-top: auto;
-        border-radius: 999px;
-        background: var(--color-sage-deep);
-        color: var(--color-cream);
-        padding: .7em;
-        text-align: center;
-        font-weight: 600;
-    }
-
-    /* Waiting to be seen: the camera, before the scan. app.js adds .play once the phone is in view. */
-    .js .phone:not(.play) .camera { filter: none; }
-    .js .phone:not(.play) .label mark { background: transparent; }
-    .js .phone:not(.play) .sheet { translate: 0 105%; }
-
-    .play .scan-line { animation: scan 1.5s var(--ease-settle) .4s both; }
-    .play .label mark { animation: label-find .5s ease 1.65s both; }
-    .play .label mark + mark { animation-delay: 1.9s; }
-    .play .camera { animation: camera-dim .7s ease 2.4s both; }
-    .play .sheet { animation: sheet-rise .8s var(--ease-settle) 2.35s both; }
-
-    @keyframes scan {
-        0% { top: 0; opacity: 0; }
-        10% { opacity: 1; }
-        90% { opacity: 1; }
-        100% { top: 100%; opacity: 0; }
-    }
-
-    @keyframes label-find {
-        from { background: transparent; }
-    }
-
-    @keyframes camera-dim {
-        from { filter: none; }
-    }
-
-    @keyframes sheet-rise {
-        from { translate: 0 105%; }
-    }
-
-    /* On phones the hero shows the top of the phone, rising out of the section's edge. */
-    @media (max-width: 1023px) {
-        .phone-crop {
-            height: 470px;
-            overflow: hidden;
-        }
+    .device img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 13% / 7%;
     }
 }

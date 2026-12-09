@@ -47,9 +47,9 @@ return [
     // says `live: true`. Drafts answer 404 and are linked from nowhere, except where drafts are shown: locally, to
     // read them before they go live.
     'topics' => [
+        'ingredients' => [],
         'conditions' => [],
         'medicines' => [],
-        'ingredients' => [],
     ],
     'topics_path' => resource_path('topics'),
     'show_drafts' => env('HOOLI_SHOW_DRAFTS', env('APP_ENV') === 'local'),
