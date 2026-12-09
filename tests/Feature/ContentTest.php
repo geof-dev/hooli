@@ -1,5 +1,6 @@
 <?php
 
+use App\Guide;
 use App\Kb;
 use App\Topic;
 
@@ -62,3 +63,40 @@ it('is written in English and French, and complete', function (string $kind, str
 it('starts every page as a draft', function (string $kind, string $key) {
     expect(Topic::get($kind, $key, 'en')->live)->toBeFalse();
 })->with('topics');
+
+it('links only to pages the site has, from every topic and every guide', function () {
+    config(['hooli.show_drafts' => true]);
+    $path = fn (string $url) => rtrim(parse_url($url, PHP_URL_PATH) ?? '', '/') ?: '/';
+    $broken = [];
+
+    foreach (array_keys(config('hooli.locales')) as $locale) {
+        // What a page in this language may lead to: a topic of the config in this language, out or not, a hub, a
+        // guide (even one a topic replaces: its address leads on), the guides page, the home or the privacy policy.
+        $topics = collect(config('hooli.topics'))
+            ->flatMap(fn (array $keys, string $kind) => array_map(fn (string $key) => Topic::get($kind, $key, $locale), $keys))
+            ->filter();
+        $known = collect(['home', 'guides', 'privacy', ...array_keys(config('hooli.topics'))])
+            ->map(fn (string $name) => localized_route($name, locale: $locale))
+            ->merge(collect(config('hooli.guides'))->map(fn (string $key) => Guide::get($key, $locale)->url()))
+            ->merge($topics->map(fn (Topic $topic) => $topic->url()))
+            ->map($path)
+            ->all();
+
+        $pages = $topics->mapWithKeys(fn (Topic $topic) => ["$locale/$topic->kind/$topic->key" => $topic->html])
+            ->merge(collect(config('hooli.guides'))->mapWithKeys(fn (string $key) => ["$locale/guides/$key" => Guide::get($key, $locale)->html]));
+        foreach ($pages as $page => $html) {
+            preg_match_all('/href="(\/[^"]*)"/', $html, $links);
+            foreach ($links[1] as $link) {
+                // The ingredient pages are written in Task 8, which removes this exemption.
+                if (preg_match('#^(/fr)?/ingredients/#', $link)) {
+                    continue;
+                }
+                if (! in_array($path($link), $known, true)) {
+                    $broken[] = "$page → $link";
+                }
+            }
+        }
+    }
+
+    expect($broken)->toBe([]);
+});

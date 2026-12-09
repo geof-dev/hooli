@@ -49,7 +49,10 @@ return [
     'topics' => [
         'ingredients' => [],
         'conditions' => ['pcos', 'meningioma', 'endometriosis', 'thyroid', 'pregnancy', 'menopause'],
-        'medicines' => [],
+        'medicines' => [
+            'meningioma-pill-list', 'depo-provera', 'desogestrel', 'androcur', 'lutenyl', 'luteran', 'visanne', 'combined-pill',
+            'levothyroxine',
+        ],
     ],
     'topics_path' => resource_path('topics'),
     'show_drafts' => env('HOOLI_SHOW_DRAFTS', env('APP_ENV') === 'local'),
