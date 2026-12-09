@@ -209,7 +209,9 @@ WebP at 1× and 2× with width and height set; the hero's screen is preloaded. T
 - `config('hooli.locales')` keeps `en` and `fr`; `lang/et.json`, `resources/guides/et/` and `public/images/og-et.jpg`
   are removed.
 - 301 redirects: `/et` → `/`, `/et/juhendid` → `/guides`, `/et/juhendid/{slug}` → the same guide in English (by its
-  key), `/et/privaatsus` → `/privacy`, anything else under `/et/` → `/`.
+  key), anything else under `/et/` → `/`.
+- Except the privacy policy (owner's decision, 2026-12-09): `/et/privaatsus` stays in Estonian for the app's Estonian
+  users, as a plain page outside the site's languages (no hreflang, not in the sitemap, no site menu).
 - hreflang: `en`, `fr`, `x-default` (English).
 
 ### Technical SEO, every page
