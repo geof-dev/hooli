@@ -1,0 +1,10 @@
+section: food
+for: [pcos, pregnancy]
+hormones: [insulin]
+published: '2026-12-10'
+live: true
+sources:
+  - "NHS, Sugar: the facts."
+  - "NHS, 5 A Day: what counts?"
+  - "Fruit smoothie label, read on S-kaupat.fi (December 2026)."
+  - "International evidence-based guideline for the assessment and management of PCOS (2023)."

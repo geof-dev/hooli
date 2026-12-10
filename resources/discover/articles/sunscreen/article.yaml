@@ -1,0 +1,9 @@
+section: bathroom
+for: [pregnancy]
+hormones: [oestrogen, testosterone]
+published: '2026-12-10'
+live: true
+sources:
+  - "SCCS opinions on benzophenone-3 and homosalate (2021)."
+  - "Commission Regulation (EU) 2022/1176, on benzophenone-3."
+  - "Commission Regulation (EU) 2022/2195, on homosalate."

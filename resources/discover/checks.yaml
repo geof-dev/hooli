@@ -1,0 +1,34 @@
+# The week's check on the app's Home: scan `count` products of these categories. The weeks of the year take them in
+# turn, in this order. Categories are config/hooli.php's.
+- id: breakfast
+  categories: [bread-cereals, dairy, drink, sauces-spreads, fruit-veg]
+  count: 3
+  title: { en: "Check your breakfast", et: "Kontrolli oma hommikusööki", ru: "Проверьте свой завтрак" }
+- id: face
+  categories: [face-care, sun-care, makeup]
+  count: 3
+  title: { en: "Check what’s on your face", et: "Kontrolli, mis on su näol", ru: "Проверьте, что у вас на лице" }
+- id: snacks
+  categories: [snacks-sweets, drink]
+  count: 3
+  title: { en: "Check your snacks", et: "Kontrolli oma vahepalasid", ru: "Проверьте свои перекусы" }
+- id: shower
+  categories: [body-care, hair-care, intimate-care]
+  count: 3
+  title: { en: "Check your shower", et: "Kontrolli oma duširiiulit", ru: "Проверьте свою полку в душе" }
+- id: sink
+  categories: [cleaning, laundry]
+  count: 2
+  title: { en: "Check under the sink", et: "Kontrolli valamualust kappi", ru: "Проверьте шкафчик под раковиной" }
+- id: sauces
+  categories: [sauces-spreads, ready-meals]
+  count: 2
+  title: { en: "Check your sauces", et: "Kontrolli oma kastmeid", ru: "Проверьте свои соусы" }
+- id: bag
+  categories: [makeup, fragrance]
+  count: 2
+  title: { en: "Check your make-up bag", et: "Kontrolli oma meigikotti", ru: "Проверьте свою косметичку" }
+- id: morning
+  categories: [oral-care, deodorant, face-care]
+  count: 3
+  title: { en: "Check your morning shelf", et: "Kontrolli oma hommikust riiulit", ru: "Проверьте свою утреннюю полку" }

@@ -95,6 +95,24 @@ longer than the 60 characters search results have room for, `seo_title` is the o
 are in `config/hooli.php` (`guides`). To add one, write it in both languages and add its key there. Every guide ends
 with its sources: keep them, and update `updated` when the facts change.
 
+## The app's articles
+
+Short reads the app shows in Discover, in its own languages: English, Estonian and Russian. They are not pages of the
+site. Each is a folder, `resources/discover/articles/{key}/`:
+
+- `article.yaml`: its `section` (`bathroom`, `food`, `home` or `medicine`), who it is `for` (the app's flags, `pcos` or
+  `levothyroxine` say: the phone puts it first for them), the `hormones` it is about, its `sources`, the day it was
+  `published`, and `live`. Without `live: true` it is a draft, shown only where drafts are.
+- `en.md`, `et.md`, `ru.md`: its `title` (46 characters at most), its `lead` (90), and its words. Headings (`##`),
+  lists, bold and one note (`>`): the app draws nothing else. A line that starts with a year and a full stop is a list
+  in Markdown: put a word before it.
+
+Its pictures are `public/images/articles/{key}.jpg` (1200 x 900) and `{key}-small.jpg` (360 x 360). The list and its
+order are in `config/hooli.php` (`articles`): the first is the app's big one, unless another is for the person. Beside
+the articles are the morning tips (`tips.yaml`) and the week's checks (`checks.yaml`). `DiscoverTest` checks them all.
+
+To add or correct one: write it, run `php artisan test`, and deploy. The apps show it at their next launch.
+
 ## Working on it
 
 ```sh
@@ -173,6 +191,9 @@ Claude.
   With a `country`, only those sold there. With the `types` of the product scanned, from the most general to the most
   specific, they are of the most specific type that gives at least five (white breads), or else of a more general one
   (breads), or else of the category. The phone scores them.
+- `GET /api/v1/discover?locale=et`: what the app's Discover shows, the same for everyone (see "The app's articles"):
+  `articles`, `guides` (the site's, in English, by their address), `tips` and `checks`. It is asked for at every
+  launch, so it carries an ETag: an app that has it gets a 304.
 - `GET /api/v1/updates`: changes to EU rules the app checks the user's products against, in English, Estonian and
   Russian. They are listed in `config/hooli.php` (`updates`), with the kinds and categories a product can have.
 

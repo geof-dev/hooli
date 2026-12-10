@@ -1,0 +1,9 @@
+section: home
+for: [pregnancy]
+hormones: [oestrogen]
+published: '2026-12-10'
+live: true
+sources:
+  - "Commission Regulation (EU) 2016/2235 on bisphenol A in thermal paper."
+  - "ECHA, bisphenol S identified as a substance of very high concern (2023)."
+  - "Hormann and others, PLOS ONE (2014), on thermal paper and hand sanitiser."

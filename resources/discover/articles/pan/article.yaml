@@ -1,0 +1,8 @@
+section: home
+for: [thyroid]
+hormones: [thyroid]
+published: '2026-12-10'
+live: true
+sources:
+  - "BfR, questions and answers on cookware with a non-stick coating (2018)."
+  - "EFSA, opinion on PFAS in food (2020)."

@@ -60,6 +60,14 @@ return [
     'topics_path' => resource_path('topics'),
     'show_drafts' => filter_var(env('HOOLI_SHOW_DRAFTS', false), FILTER_VALIDATE_BOOL),
 
+    // What the app's Discover shows, from /api/v1/discover: short reads, in the order it lists them, each in a folder of
+    // articles_path with its words in every language the app speaks. The tips and the week's checks sit beside them.
+    'app_locales' => ['en', 'et', 'ru'],
+    'articles' => [
+        'lotion', 'ketchup', 'plastic', 'thyroid-tablet', 'parfum', 'smoothie', 'receipts', 'sunscreen', 'pan', 'tap-water',
+    ],
+    'articles_path' => resource_path('discover/articles'),
+
     // Whether the app's API may ask Claude to read the photo of a product. Off, the photos are refused, and the app
     // reads labels on the phone and sends us their text.
     'ai' => env('HOOLI_AI', false),

@@ -1,0 +1,9 @@
+section: medicine
+for: [levothyroxine, thyroid]
+hormones: [thyroid]
+published: '2026-12-10'
+live: true
+sources:
+  - "NHS, Levothyroxine (2026)."
+  - "American Thyroid Association, guidelines for the treatment of hypothyroidism (2014)."
+  - "Levothyroxine package leaflet."

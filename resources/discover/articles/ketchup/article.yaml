@@ -1,0 +1,10 @@
+section: food
+for: [pcos, pregnancy]
+hormones: [insulin]
+published: '2026-12-10'
+live: true
+sources:
+  - "Tomato ketchup label, read on S-kaupat.fi (December 2026)."
+  - "UK guide to front-of-pack nutrition labelling (2016)."
+  - "WHO guideline: sugars intake for adults and children (2015)."
+  - "International evidence-based guideline for the assessment and management of PCOS (2023)."

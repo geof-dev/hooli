@@ -1,0 +1,9 @@
+section: bathroom
+for: [pregnancy]
+hormones: [oestrogen]
+published: '2026-12-10'
+live: true
+sources:
+  - "Commission Regulation (EU) No 1004/2014, on propylparaben and butylparaben."
+  - "SCCS opinions on propylparaben (2021) and butylparaben (2023)."
+  - "Regulation (EC) No 1223/2009 on cosmetic products, Article 19."

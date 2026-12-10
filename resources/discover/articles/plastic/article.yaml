@@ -1,0 +1,9 @@
+section: home
+for: [pregnancy]
+hormones: [oestrogen]
+published: '2026-12-10'
+live: true
+sources:
+  - "American Academy of Pediatrics, Food Additives and Child Health (2018)."
+  - "EFSA, re-evaluation of bisphenol A (2023)."
+  - "Commission Regulation (EU) 2024/3190 on bisphenol A in food contact materials."

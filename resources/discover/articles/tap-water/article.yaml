@@ -1,0 +1,8 @@
+section: home
+for: [pregnancy]
+hormones: [oestrogen, thyroid]
+published: '2026-12-10'
+live: true
+sources:
+  - "Directive (EU) 2020/2184 on the quality of water intended for human consumption."
+  - "US EPA, Reducing PFAS in your drinking water with a home filter (2024)."
