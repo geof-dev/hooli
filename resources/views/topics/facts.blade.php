@@ -3,7 +3,9 @@
     the app shows them and with their sources, each under the page's name for it (never the app's names, which are for
     matching labels and hold words in other languages). A substance has its level, what it is, why it matters, and the
     hormones it was studied for, with how strong the evidence is. A medicine has its family, what to know, how to take
-    it, and the questions to bring to the doctor. Nothing is red, as in the app.
+    it, and the questions to bring to the doctor: under each medicine, or, when $together is set (a long card, which
+    the page shows after its text), once after the last one, every distinct question in the order first met. Nothing
+    is red, as in the app.
 --}}
 @php
     $tones = ['doctor' => ['tag-know', __('Talk to your doctor')], 'info' => ['tag-fine', __('Good to know')]];
@@ -12,6 +14,8 @@
         'progesterone' => __('Progesterone'), 'cortisol' => __('Cortisol'), 'insulin' => __('Insulin'),
     ];
     $evidence = ['lab' => __('in lab studies'), 'animal' => __('in animal studies'), 'human' => __('in studies of people')];
+    // Every distinct question of the medicines, in the order first met, for when they are shown together.
+    $questions = collect($facts)->flatMap(fn (array $fact) => $fact['questions'] ?? [])->unique()->values();
 @endphp
 <section class="rounded-[24px] bg-white p-6 shadow-[0_0_0_1px_var(--color-line)] sm:p-8" aria-labelledby="facts-title">
     <h2 id="facts-title" class="text-[clamp(28px,3vw,34px)]">{{ __('What Hooli says') }}</h2>
@@ -63,15 +67,8 @@
                     </div>
                 @endif
 
-                @if (! empty($fact['questions']))
-                    <div class="rounded-[18px] bg-mist p-4 sm:p-5">
-                        <p class="text-[15px] font-semibold text-sage-deep">{{ __('Questions for your next appointment') }}</p>
-                        <ul class="mt-2 grid gap-1.5 text-[16px] leading-snug">
-                            @foreach ($fact['questions'] as $question)
-                                <li class="flex gap-2.5"><span class="mt-[.55em] size-1.5 shrink-0 rounded-full bg-sage"></span>{{ $question }}</li>
-                            @endforeach
-                        </ul>
-                    </div>
+                @if (! $together && ! empty($fact['questions']))
+                    @include('topics.questions', ['questions' => $fact['questions']])
                 @endif
 
                 <div class="grid gap-0.5 text-[14px] leading-snug text-ink-2">
@@ -85,6 +82,11 @@
             </li>
         @endforeach
     </ul>
+
+    {{-- With many medicines, the questions for the doctor are mostly the same: they come once, after the last one. --}}
+    @if ($together && $questions->isNotEmpty())
+        <div class="mt-6">@include('topics.questions', ['questions' => $questions])</div>
+    @endif
 
     {{-- A medicine is never stopped on a page's word. --}}
     @if (collect($facts)->contains('type', 'medicine'))

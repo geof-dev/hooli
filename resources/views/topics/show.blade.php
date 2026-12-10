@@ -10,6 +10,8 @@
     $hub = \App\Hub::get($topic->kind, $locale);
     $hubLink = ['name' => $hub->name, 'url' => $hub->url()];
     $facts = $topic->facts();
+    // A long card (more than two ingredients or medicines) would bury the text: it comes after it, with the questions for the doctor once.
+    $longFacts = count($facts) > 2;
     $related = $topic->related();
 
     $jsonLd = [
@@ -70,11 +72,15 @@
                 <article class="grid gap-10">
                     @include('partials.in-short', ['points' => $topic->points, 'box' => 'bg-mist', 'dot' => 'bg-sage-deep'])
 
-                    @if ($facts)
-                        @include('topics.facts', ['facts' => $facts])
+                    @if ($facts && ! $longFacts)
+                        @include('topics.facts', ['facts' => $facts, 'together' => false])
                     @endif
 
                     <div class="prose">{!! \App\Links::withoutDrafts($topic->html) !!}</div>
+
+                    @if ($facts && $longFacts)
+                        @include('topics.facts', ['facts' => $facts, 'together' => true])
+                    @endif
 
                     @if ($topic->faq)
                         <section class="grid gap-6" aria-labelledby="faq-title">

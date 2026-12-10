@@ -2,7 +2,16 @@
 
 // The pages read test topics (tests/fixtures/topics): parabens is live in English and French, phthalates a draft in
 // English but live in French, androcur live in English only. The meningioma pill list, live in English, is read only by
-// the tests that add it to the config.
+// the tests that add it to the config, as are progestin-trio (three medicines, the facts card after the text) and
+// progestin-pair (two, before it).
+// The facts card of a page's HTML, so what it says isn't confused with the rest of the page.
+function factsCard(string $html): string
+{
+    preg_match('/<section[^>]*aria-labelledby="facts-title".*?<\/section>/s', $html, $card);
+
+    return $card[0] ?? '';
+}
+
 beforeEach(function () {
     config([
         'hooli.topics_path' => base_path('tests/fixtures/topics'),
@@ -86,18 +95,11 @@ it('shows a medicine\'s questions for the doctor, and who checked the page, and 
 });
 
 it('names each ingredient or medicine of the facts card, or the page itself when it has one', function () {
-    // The facts card of a page's HTML, so what it says isn't confused with the rest of the page.
-    $factsCard = function (string $html): string {
-        preg_match('/<section[^>]*aria-labelledby="facts-title".*?<\/section>/s', $html, $card);
-
-        return $card[0] ?? '';
-    };
-
-    expect($factsCard($this->get('/ingredients/parabens')->getContent()))
+    expect(factsCard($this->get('/ingredients/parabens')->getContent()))
         ->toContain('>Propylparaben</h3>')->toContain('>Banned parabens</h3>');
-    expect($factsCard($this->get('/fr/ingredients/parabenes')->getContent()))
+    expect(factsCard($this->get('/fr/ingredients/parabenes')->getContent()))
         ->toContain('>Propylparabène</h3>')->toContain('>Parabènes interdits</h3>');
-    expect($factsCard($this->get('/medicines/androcur')->getContent()))->toContain('>Androcur</h3>');
+    expect(factsCard($this->get('/medicines/androcur')->getContent()))->toContain('>Androcur</h3>');
 });
 
 it('has every word of a topic page in French', function () {
@@ -112,4 +114,50 @@ it('has every word of a topic page in French', function () {
     $this->get('/fr/ingredients/phtalates')->assertOk();
 
     expect(array_unique($missing))->toBe([]);
+});
+
+it('shows the facts card after the text when it holds more than two items, and a question once', function () {
+    config(['hooli.topics.medicines' => ['androcur', 'progestin-trio']]);
+    $html = $this->get('/medicines/progestin-trio')->assertOk()->getContent();
+    $card = factsCard($html);
+
+    // After the text and before the FAQ, which comes after the text in any case.
+    expect(strpos($html, 'class="prose"'))->toBeLessThan(strpos($html, 'id="facts-title"'))
+        ->and(strpos($html, 'id="facts-title"'))->toBeLessThan(strpos($html, 'id="faq-title"'));
+
+    // Each medicine keeps its label, tag, family and sources; its questions come once, after the last one.
+    expect($card)->toContain('>Cyproterone acetate</h3>')->toContain('>Nomegestrol acetate</h3>')->toContain('>Dienogest</h3>')
+        ->and(substr_count($card, 'Talk to your doctor'))->toBe(2)->and(substr_count($card, 'Good to know'))->toBe(1)
+        ->and(substr_count($card, '>Progestin</span>'))->toBe(3)
+        ->and(substr_count($card, '>Sources</p>'))->toBe(3)
+        ->and(substr_count($card, 'Questions for your next appointment'))->toBe(1)
+        ->and(substr_count($card, 'Should I have a brain MRI, now or later?'))->toBe(1)
+        ->and(substr_count($card, 'Is this still the right treatment for me, at this dose?'))->toBe(1);
+
+    // Every distinct question, in the order first met: cyproterone's four, then dienogest's two.
+    $questions = ['Is this still the right treatment for me, at this dose?', 'Could a lower dose, a shorter course or another option work as well?',
+        'Should I have a brain MRI, now or later?', 'Which symptoms should make me call you before my next appointment?',
+        'How long should I take it?', 'What should I do if my mood drops?'];
+    $positions = array_map(fn (string $question) => strpos($card, $question), $questions);
+    $sorted = $positions;
+    sort($sorted);
+    expect($positions)->not->toContain(false)->and($positions)->toBe($sorted);
+
+    // After the last item and before the line on not stopping a medicine.
+    expect(strpos($card, 'Questions for your next appointment'))->toBeGreaterThan(strrpos($card, '>Sources</p>'))
+        ->and(strpos($card, 'Questions for your next appointment'))->toBeLessThan(strpos($card, 'on your own'));
+});
+
+it('keeps the facts card before the text when it holds one or two items, each with its own questions', function () {
+    config(['hooli.topics.medicines' => ['androcur', 'progestin-pair']]);
+    config(['hooli.topics.ingredients' => ['parabens', 'phthalates']]);
+
+    foreach (['/medicines/androcur', '/medicines/progestin-pair', '/ingredients/parabens'] as $path) {
+        $html = $this->get($path)->assertOk()->getContent();
+        expect(strpos($html, 'id="facts-title"'))->toBeLessThan(strpos($html, 'class="prose"'), $path);
+    }
+
+    $card = factsCard($this->get('/medicines/progestin-pair')->getContent());
+    expect(substr_count($card, 'Questions for your next appointment'))->toBe(2)
+        ->and(substr_count($card, 'Should I have a brain MRI, now or later?'))->toBe(2);
 });
