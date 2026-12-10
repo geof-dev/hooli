@@ -47,7 +47,10 @@ return [
     // says `live: true`. Drafts answer 404 and are linked from nowhere, except where drafts are shown: locally, to
     // read them before they go live.
     'topics' => [
-        'ingredients' => ['phthalates', 'pfas', 'parabens', 'bpa', 'sunscreen-filters', 'triclosan', 'siloxanes', 'retinol'],
+        'ingredients' => [
+            'phthalates', 'pfas', 'parabens', 'bpa', 'sunscreen-filters', 'oxybenzone', 'homosalate', 'octocrylene',
+            'octinoxate', '4-mbc', 'triclosan', 'bha', 'siloxanes', 'lilial', 'resorcinol', 'nonylphenol', 'retinol',
+        ],
         'conditions' => ['pcos', 'meningioma', 'endometriosis', 'thyroid', 'pregnancy', 'menopause'],
         'medicines' => [
             'meningioma-pill-list', 'depo-provera', 'desogestrel', 'androcur', 'lutenyl', 'luteran', 'visanne', 'combined-pill',
