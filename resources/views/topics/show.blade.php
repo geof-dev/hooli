@@ -10,8 +10,10 @@
     $hub = \App\Hub::get($topic->kind, $locale);
     $hubLink = ['name' => $hub->name, 'url' => $hub->url()];
     $facts = $topic->facts();
-    // A long card (more than two ingredients or medicines) would bury the text: it comes after it, with the questions for the doctor once.
+    // A long card (more than two ingredients or medicines) would bury the text: it comes after it, with once the
+    // questions its medicines share, and the list of the page's sections leads to it.
     $longFacts = count($facts) > 2;
+    $contents = $topic->contents + ($longFacts ? ['facts-title' => __('What Hooli says')] : []);
     $related = $topic->related();
 
     $jsonLd = [
@@ -67,7 +69,7 @@
 
         <div class="gutter pb-14 sm:pb-20">
             <div class="wrap grid gap-10 border-t-[1.5px] border-ink pt-10 sm:pt-14 lg:grid-cols-[14rem_minmax(0,41rem)] lg:justify-between lg:gap-16">
-                @include('partials.contents', ['contents' => $topic->contents, 'surface' => 'bg-white'])
+                @include('partials.contents', ['contents' => $contents, 'surface' => 'bg-white'])
 
                 <article class="grid gap-10">
                     @include('partials.in-short', ['points' => $topic->points, 'box' => 'bg-mist', 'dot' => 'bg-sage-deep'])

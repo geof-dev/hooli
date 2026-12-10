@@ -1,6 +1,6 @@
 {{--
-    The questions to bring to the doctor ($questions, a list of strings), as the facts card shows them: in a box under
-    a medicine, or once for all of them.
+    The questions to bring to the doctor ($questions, a collection of strings), as the facts card shows them: in a box
+    under a medicine, or once for the medicines that share them.
 --}}
 <div class="rounded-[18px] bg-mist p-4 sm:p-5">
     <p class="text-[15px] font-semibold text-sage-deep">{{ __('Questions for your next appointment') }}</p>

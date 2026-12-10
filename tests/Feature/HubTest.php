@@ -166,8 +166,9 @@ it('leads a link to a replaced guide where the guide\'s address leads, and leave
 
     // Phthalates: a draft in English, live in French. The French link follows; the English one goes to the hub.
     config(['hooli.replaced_guides' => ['progestins-meningioma' => 'ingredients/phthalates']]);
-    expect($guideLinks('/fr/guides/perturbateurs-endocriniens'))->toContain('/fr/ingredients/phtalates')
-        ->not->toContain('/fr/guides/progestatifs-meningiome');
+    expect($guideLinks('/fr/guides/perturbateurs-endocriniens'))->not->toContain('/fr/guides/progestatifs-meningiome');
+    expect($this->get('/fr/guides/perturbateurs-endocriniens')->getContent())
+        ->toContain('<a href="/fr/ingredients/phtalates">progestatifs et méningiome</a>');
     expect(Links::withoutDrafts('<a href="/guides/progestins-meningioma">the list</a>'))->toBe('<a href="/ingredients">the list</a>');
 });
 

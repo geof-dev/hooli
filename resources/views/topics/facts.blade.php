@@ -3,9 +3,9 @@
     the app shows them and with their sources, each under the page's name for it (never the app's names, which are for
     matching labels and hold words in other languages). A substance has its level, what it is, why it matters, and the
     hormones it was studied for, with how strong the evidence is. A medicine has its family, what to know, how to take
-    it, and the questions to bring to the doctor: under each medicine, or, when $together is set (a long card, which
-    the page shows after its text), once after the last one, every distinct question in the order first met. Nothing
-    is red, as in the app.
+    it, and the questions to bring to the doctor, under it. When $together is set (a long card, which the page shows
+    after its text), the questions two medicines or more share come once, after the last item, in the order first met.
+    Nothing is red, as in the app.
 --}}
 @php
     $tones = ['doctor' => ['tag-know', __('Talk to your doctor')], 'info' => ['tag-fine', __('Good to know')]];
@@ -14,8 +14,9 @@
         'progesterone' => __('Progesterone'), 'cortisol' => __('Cortisol'), 'insulin' => __('Insulin'),
     ];
     $evidence = ['lab' => __('in lab studies'), 'animal' => __('in animal studies'), 'human' => __('in studies of people')];
-    // Every distinct question of the medicines, in the order first met, for when they are shown together.
-    $questions = collect($facts)->flatMap(fn (array $fact) => $fact['questions'] ?? [])->unique()->values();
+    // The questions two medicines or more share, for when those are shown together.
+    $questions = collect($facts)->flatMap(fn (array $fact) => $fact['questions'] ?? []);
+    $shared = $together ? $questions->intersect($questions->duplicates())->unique() : collect();
 @endphp
 <section class="rounded-[24px] bg-white p-6 shadow-[0_0_0_1px_var(--color-line)] sm:p-8" aria-labelledby="facts-title">
     <h2 id="facts-title" class="text-[clamp(28px,3vw,34px)]">{{ __('What Hooli says') }}</h2>
@@ -26,6 +27,7 @@
             @php
                 $what = $fact['role'] ?? $fact['family'] ?? null;
                 $text = $fact['why'] ?? $fact['summary'] ?? null;
+                $own = collect($fact['questions'] ?? [])->diff($shared);
             @endphp
             <li class="grid gap-4 border-t border-line pt-6">
                 <div class="grid gap-2">
@@ -67,8 +69,8 @@
                     </div>
                 @endif
 
-                @if (! $together && ! empty($fact['questions']))
-                    @include('topics.questions', ['questions' => $fact['questions']])
+                @if ($own->isNotEmpty())
+                    @include('topics.questions', ['questions' => $own])
                 @endif
 
                 <div class="grid gap-0.5 text-[14px] leading-snug text-ink-2">
@@ -83,9 +85,9 @@
         @endforeach
     </ul>
 
-    {{-- With many medicines, the questions for the doctor are mostly the same: they come once, after the last one. --}}
-    @if ($together && $questions->isNotEmpty())
-        <div class="mt-6">@include('topics.questions', ['questions' => $questions])</div>
+    {{-- With many medicines, the questions for the doctor are mostly the same: those come once, after the last one. --}}
+    @if ($shared->isNotEmpty())
+        <div class="mt-6">@include('topics.questions', ['questions' => $shared])</div>
     @endif
 
     {{-- A medicine is never stopped on a page's word. --}}
