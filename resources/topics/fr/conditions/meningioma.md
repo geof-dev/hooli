@@ -1,7 +1,7 @@
 ---
 slug: meningiome
 title: "Vivre avec ou après un méningiome : hormones, pilules et questions à poser"
-seo_title: "Méningiome et pilule : vivre avec, médicaments à éviter"
+seo_title: "Méningiome et hormones : vivre avec, médicaments à éviter"
 short: "Méningiome"
 description: "Vivre avec un méningiome, ou après : ce que c’est, comment on le surveille, quels progestatifs et pilules éviter, et quoi demander à votre médecin."
 published: '2026-12-09'

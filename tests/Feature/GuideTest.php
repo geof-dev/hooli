@@ -26,11 +26,22 @@ it('shows a guide with its key points, its sections and the structured data sear
     foreach (array_keys($guide->contents) as $id) {
         expect($html)->toContain('<h2 id="'.$id.'">')->toContain('href="#'.$id.'"');
     }
-    expect($html)->toContain('<title>'.e($guide->title).' | Hooli</title>')
+    expect($html)->toContain('<title>'.e($guide->seoTitle).'</title>')
         ->toContain('<meta property="og:type" content="article">')
         ->toContain('"@type":"Article"')
         ->toContain('"@type":"BreadcrumbList"')
         ->toContain('<link rel="alternate" hreflang="en" href="'.url('/guides/endocrine-disruptors').'">');
+});
+
+it('keeps the title of every guide short enough for search results, and its own title whole on the page', function () {
+    foreach (array_keys(config('hooli.locales')) as $locale) {
+        foreach (Guide::all($locale) as $guide) {
+            $html = $this->get($guide->url())->assertOk()->getContent();
+            preg_match('/<title>(.*)<\/title>/', $html, $title);
+            expect(mb_strlen(html_entity_decode($title[1])))->toBeLessThanOrEqual(60, $title[1])
+                ->and($html)->toMatch('/<h1 [^>]*>'.preg_quote(e($guide->title), '/').'<\/h1>/');
+        }
+    }
 });
 
 it('leads only to pages that exist', function () {

@@ -48,11 +48,32 @@ it('shows a live topic with its facts, its FAQ and what search engines read', fu
         ->not->toContain('name="robots"');
 });
 
-it('hides a draft in production and shows it, marked, locally', function () {
+it('hides a draft from everyone, and shows it, marked, where drafts are shown', function () {
     config(['hooli.show_drafts' => false]);
     $this->get('/ingredients/phthalates')->assertNotFound();
     config(['hooli.show_drafts' => true]);
     $this->get('/ingredients/phthalates')->assertOk()->assertSee('Draft')->assertSee('<meta name="robots" content="noindex">', false);
+});
+
+it('shows drafts only where HOOLI_SHOW_DRAFTS says so, and not for being on a local machine', function () {
+    // The config as a server with these settings reads it.
+    $showDrafts = function (array $settings): bool {
+        [$server, $env, $variable] = [$_SERVER, $_ENV, getenv('HOOLI_SHOW_DRAFTS')];
+        unset($_SERVER['HOOLI_SHOW_DRAFTS'], $_ENV['HOOLI_SHOW_DRAFTS']);
+        putenv('HOOLI_SHOW_DRAFTS');
+        $_SERVER = $settings + $_SERVER;
+        try {
+            return (require config_path('hooli.php'))['show_drafts'];
+        } finally {
+            [$_SERVER, $_ENV] = [$server, $env];
+            putenv($variable === false ? 'HOOLI_SHOW_DRAFTS' : "HOOLI_SHOW_DRAFTS=$variable");
+        }
+    };
+
+    // The .env.example says APP_ENV=local: a server set up from it must not publish pages nobody has checked.
+    expect($showDrafts(['APP_ENV' => 'local']))->toBeFalse()
+        ->and($showDrafts(['APP_ENV' => 'local', 'HOOLI_SHOW_DRAFTS' => 'false']))->toBeFalse()
+        ->and($showDrafts(['APP_ENV' => 'production', 'HOOLI_SHOW_DRAFTS' => 'true']))->toBeTrue();
 });
 
 it('names only the translations that are live', function () {

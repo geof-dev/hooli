@@ -2,6 +2,7 @@
 
 namespace App;
 
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Str;
 use League\CommonMark\Environment\Environment;
 use League\CommonMark\Extension\CommonMark\CommonMarkCoreExtension;
@@ -15,14 +16,29 @@ use League\CommonMark\MarkdownConverter;
  */
 final class Markdown
 {
-    /** @return array{meta: array<string, mixed>, html: string, contents: array<string, string>, minutes: int} */
+    /**
+     * The page in a file. Every page of the site lists others, so each reads them all, and parsing them all takes
+     * longer than everything else it does: so each is parsed once, and kept in the file cache, which needs no
+     * database. It is kept under a key made of its own words: a file that changes is parsed afresh, with nothing to
+     * clear. To change how pages are parsed, raise the number in the key.
+     *
+     * @return array{meta: array<string, mixed>, html: string, contents: array<string, string>, minutes: int}
+     */
     public static function read(string $path): array
+    {
+        $source = file_get_contents($path);
+
+        return Cache::store('file')->rememberForever('markdown:1:'.md5($source), fn () => self::parse($source));
+    }
+
+    /** @return array{meta: array<string, mixed>, html: string, contents: array<string, string>, minutes: int} */
+    private static function parse(string $source): array
     {
         $environment = new Environment;
         $environment->addExtension(new CommonMarkCoreExtension);
         $environment->addExtension(new TableExtension);
         $environment->addExtension(new FrontMatterExtension);
-        $rendered = (new MarkdownConverter($environment))->convert(file_get_contents($path));
+        $rendered = (new MarkdownConverter($environment))->convert($source);
 
         // Each section's heading gets an id, so the contents can link to it.
         $contents = [];

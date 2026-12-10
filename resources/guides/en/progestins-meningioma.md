@@ -1,6 +1,7 @@
 ---
 slug: progestins-meningioma
 title: "Progestins and meningioma: what to know, and what to ask your doctor"
+seo_title: "Progestins and meningioma: what to know, what to ask"
 short: Progestins and meningioma
 description: "Some progestins are linked to meningioma, a usually benign brain tumour. Which medicines are concerned, what European regulators decided, and the questions to ask your doctor."
 published: '2026-10-27'

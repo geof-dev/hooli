@@ -37,15 +37,15 @@ return [
     // resources/guides/{locale}/{key}.md.
     'guides' => ['endocrine-disruptors', 'progestins-meningioma', 'cosmetic-ingredients'],
 
-    // Guides a topic takes the place of, by the guide's key: the topic, as kind/key. Once the topic is out, the
-    // guide leaves the lists and its address leads, for good, to the topic in the guide's language, or to that
-    // language's hub while the topic isn't out in it. Until then, the guide stays as it is.
+    // Guides a topic takes the place of, by the guide's key: the topic, as kind/key. Each language goes by itself: once
+    // the topic is out in it, its guide leaves the lists, and the guide's address leads to the topic for good. Until
+    // then the guide stays as it is, whatever the other languages do.
     'replaced_guides' => ['progestins-meningioma' => 'medicines/meningioma-pill-list'],
 
     // The topics: a page per ingredient, medicine or condition, by kind, in the order the site lists them. Each is
     // written once per language, in {topics_path}/{locale}/{kind}/{key}.md, and stays a draft until its front matter
-    // says `live: true`. Drafts answer 404 and are linked from nowhere, except where drafts are shown: locally, to
-    // read them before they go live.
+    // says `live: true`. Drafts answer 404 and are linked from nowhere, except where HOOLI_SHOW_DRAFTS is true: on
+    // the machine they are read on before they go live. No other setting shows them, so none does by mistake.
     'topics' => [
         'ingredients' => [
             'phthalates', 'pfas', 'parabens', 'bpa', 'sunscreen-filters', 'oxybenzone', 'homosalate', 'octocrylene',
@@ -58,7 +58,7 @@ return [
         ],
     ],
     'topics_path' => resource_path('topics'),
-    'show_drafts' => env('HOOLI_SHOW_DRAFTS', env('APP_ENV') === 'local'),
+    'show_drafts' => (bool) env('HOOLI_SHOW_DRAFTS', false),
 
     // Whether the app's API may ask Claude to read the photo of a product. Off, the photos are refused, and the app
     // reads labels on the phone and sends us their text.

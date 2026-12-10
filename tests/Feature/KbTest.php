@@ -12,7 +12,3 @@ it('knows what the app knows', function () {
         ->and(Kb::substance('nothing'))->toBeNull()
         ->and(Kb::medicine('desogestrel'))->toBeNull();
 });
-
-it('says when it was exported', function () {
-    expect(Kb::exported())->toMatch('/^\d{4}-\d{2}-\d{2}$/');
-});

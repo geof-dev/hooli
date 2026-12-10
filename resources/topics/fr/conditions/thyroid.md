@@ -1,7 +1,7 @@
 ---
 slug: thyroide
 title: "Thyroïde : Levothyrox, alimentation, compléments et perturbateurs endocriniens"
-seo_title: "Thyroïde : Levothyrox, alimentation, iode et biotine"
+seo_title: "Thyroïde : alimentation, compléments, iode et biotine"
 short: "Thyroïde"
 description: "Trouble thyroïdien : bien prendre la lévothyroxine, et ce qu’il faut savoir du café, du soja, du calcium, de l’iode, de la biotine et de vos produits."
 published: '2026-12-09'

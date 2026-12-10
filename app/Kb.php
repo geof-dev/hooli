@@ -24,12 +24,6 @@ final class Kb
         return self::data()['medicines'][$id] ?? null;
     }
 
-    /** The day the file was exported from the app, as YYYY-MM-DD. */
-    public static function exported(): string
-    {
-        return self::data()['exported'];
-    }
-
     private static function data(): array
     {
         return self::$data ??= json_decode(file_get_contents(resource_path('data/kb.json')), true, flags: JSON_THROW_ON_ERROR);

@@ -1,7 +1,7 @@
 ---
 slug: levothyroxine
 title: "Lévothyroxine : comment la prendre, ce qui la gêne, quoi demander"
-seo_title: "Lévothyroxine : comment la prendre, café, calcium et fer"
+seo_title: "Levothyrox (lévothyroxine) : prise, café, calcium et fer"
 short: "Lévothyroxine"
 description: "Bien prendre sa lévothyroxine (Lévothyrox, Thyrofix…) : à jeun, à distance du café, du calcium, du fer et du soja, les changements de marque et la grossesse."
 published: '2026-12-09'

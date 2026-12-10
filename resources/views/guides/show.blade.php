@@ -1,5 +1,5 @@
 @php
-    $title = $guide->title.' | Hooli';
+    $title = $guide->seoTitle;
     $description = $guide->description;
     $ogType = 'article';
     $locale = app()->getLocale();

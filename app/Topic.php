@@ -12,7 +12,8 @@ use Illuminate\Support\Str;
  * {topics_path}/{locale}/{kind}/{key}.md. Its front matter gives the address, the titles, the key points, the app's
  * notes it shows (kb ids), the FAQ and the pages it leads to; the same key in another language is the same topic,
  * translated. A topic is a draft until its front matter says `live: true`: a draft is visible only where drafts are
- * shown (locally), and everywhere else answers 404 and is linked from nowhere. The list lives in config/hooli.php.
+ * shown (HOOLI_SHOW_DRAFTS), and everywhere else answers 404 and is linked from nowhere. The list lives in
+ * config/hooli.php.
  */
 final class Topic
 {

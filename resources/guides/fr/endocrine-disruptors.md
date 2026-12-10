@@ -1,8 +1,9 @@
 ---
 slug: perturbateurs-endocriniens
 title: "Perturbateurs endocriniens : ce que c’est, où ils se cachent, et comment les éviter"
+seo_title: "Perturbateurs endocriniens : où ils sont, comment les éviter"
 short: Perturbateurs endocriniens
-description: "Un guide calme et sourcé sur les perturbateurs endocriniens : ce qu’ils sont, les produits du quotidien qui en contiennent, ce que font déjà les règles européennes, et des gestes simples pour en limiter l’exposition."
+description: "Ce que sont les perturbateurs endocriniens, où on les trouve au quotidien, ce que font déjà les règles européennes, et des gestes simples pour les éviter."
 published: '2026-10-27'
 updated: '2026-12-10'
 points:

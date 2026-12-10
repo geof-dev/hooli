@@ -1,6 +1,7 @@
 ---
 slug: ingredients-cosmetiques-hormones
 title: "Comment Hooli classe les ingrédients, et lesquels peuvent agir sur les hormones"
+seo_title: "Ingrédients cosmétiques et hormones : lesquels connaître"
 short: Ingrédients cosmétiques
 description: "Comment Hooli décide du niveau d’un ingrédient, ce que veut dire « en laboratoire », et les ingrédients cosmétiques étudiés pour leurs effets sur les hormones."
 published: '2026-10-27'

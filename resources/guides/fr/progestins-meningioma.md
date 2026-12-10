@@ -1,8 +1,9 @@
 ---
 slug: progestatifs-meningiome
 title: "Progestatifs et méningiome : ce qu’il faut savoir, et les questions à poser à son médecin"
+seo_title: "Progestatifs et méningiome : risque et questions à poser"
 short: Progestatifs et méningiome
-description: "Certains progestatifs sont associés au méningiome, une tumeur cérébrale le plus souvent bénigne. Quels médicaments sont concernés, ce qu’ont décidé les autorités, et les questions à poser à votre médecin."
+description: "Certains progestatifs sont associés au méningiome, une tumeur le plus souvent bénigne. Les médicaments concernés, et les questions à poser à votre médecin."
 published: '2026-10-27'
 updated: '2026-10-27'
 points:

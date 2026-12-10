@@ -1,6 +1,7 @@
 ---
 slug: cosmetic-ingredients-hormones
 title: "How Hooli rates ingredients, and the cosmetic ones that may affect hormones"
+seo_title: "Cosmetic ingredients and hormones: which ones to know"
 short: Cosmetic ingredients
 description: "How Hooli decides an ingredient's level, what 'lab studies' means, and the cosmetic ingredients studied for effects on hormones, with what EU rules say."
 published: '2026-10-27'

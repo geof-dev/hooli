@@ -116,8 +116,8 @@ it('leaves no link to a page that isn\'t out, in any language, and keeps every o
 it('makes a guide\'s link to a draft plain text too', function () {
     config(['hooli.show_drafts' => false]);
     $guide = new Guide(
-        key: 'endocrine-disruptors', locale: 'en', slug: 'endocrine-disruptors', title: 'A guide', short: 'A guide',
-        description: 'A guide.', points: ['A point.'], published: Carbon::parse('2026-12-09'), updated: Carbon::parse('2026-12-09'),
+        key: 'endocrine-disruptors', locale: 'en', slug: 'endocrine-disruptors', title: 'A guide', seoTitle: 'A guide',
+        short: 'A guide', description: 'A guide.', points: ['A point.'], published: Carbon::parse('2026-12-09'), updated: Carbon::parse('2026-12-09'),
         html: '<p>See <a href="/ingredients/phthalates">phthalates</a> and <a href="/ingredients/parabens">parabens</a>.</p>',
         contents: [], minutes: 1,
     );
@@ -127,10 +127,10 @@ it('makes a guide\'s link to a draft plain text too', function () {
     expect($html)->toContain('See phthalates and <a href="/ingredients/parabens">parabens</a>.');
 });
 
-it('sends a replaced guide to its topic in the same language, or that language\'s hub, and keeps it while neither is out', function () {
+it('sends a replaced guide to its topic in each language the topic is out in, and keeps it in the others', function () {
     config(['hooli.show_drafts' => false, 'hooli.topics.medicines' => ['androcur', 'meningioma-pill-list']]);
 
-    // The pill list is live in English only, and no French medicine is out: the French guide stays, on its own.
+    // The pill list is live in English only: the French guide stays, on its own.
     $html = $this->get('/fr/guides/progestatifs-meningiome')->assertOk()->getContent();
     expect($html)->not->toContain('hreflang="en"');
     expect(Guide::all('fr')->pluck('key'))->toContain('progestins-meningioma');
@@ -139,10 +139,14 @@ it('sends a replaced guide to its topic in the same language, or that language\'
         ->not->toContain(url('/guides/progestins-meningioma'));
     $this->get('/et/juhendid/progestiinid-meningeoom')->assertStatus(301)->assertRedirect('/medicines/meningioma-pill-list');
 
-    // Phthalates: a draft in English, live in French.
+    // Phthalates: live in French, and a draft in English, where another ingredient is out. The English guide stays all
+    // the same: the list of ingredients would say nothing of its subject.
     config(['hooli.replaced_guides' => ['progestins-meningioma' => 'ingredients/phthalates']]);
     $this->get('/fr/guides/progestatifs-meningiome')->assertStatus(301)->assertRedirect('/fr/ingredients/phtalates');
-    $this->get('/guides/progestins-meningioma')->assertStatus(301)->assertRedirect('/ingredients');
+    $this->get('/ingredients')->assertOk();
+    $this->get('/guides/progestins-meningioma')->assertOk()->assertDontSee('hreflang="fr"', false);
+    expect(Guide::all('en')->pluck('key'))->toContain('progestins-meningioma');
+    $this->get('/et/juhendid/progestiinid-meningeoom')->assertStatus(301)->assertRedirect('/guides/progestins-meningioma');
 });
 
 it('leads a link to a replaced guide where the guide\'s address leads, and leaves it while the guide stays', function () {
@@ -164,12 +168,12 @@ it('leads a link to a replaced guide where the guide\'s address leads, and leave
     expect(Links::withoutDrafts('<a href="/guides/progestins-meningioma#sources" class="x">the list</a>'))
         ->toBe('<a href="/medicines/meningioma-pill-list" class="x">the list</a>');
 
-    // Phthalates: a draft in English, live in French. The French link follows; the English one goes to the hub.
+    // Phthalates: a draft in English, live in French. The French link follows; the English one stays.
     config(['hooli.replaced_guides' => ['progestins-meningioma' => 'ingredients/phthalates']]);
     expect($guideLinks('/fr/guides/perturbateurs-endocriniens'))->not->toContain('/fr/guides/progestatifs-meningiome');
     expect($this->get('/fr/guides/perturbateurs-endocriniens')->getContent())
         ->toContain('<a href="/fr/ingredients/phtalates">progestatifs et méningiome</a>');
-    expect(Links::withoutDrafts('<a href="/guides/progestins-meningioma">the list</a>'))->toBe('<a href="/ingredients">the list</a>');
+    expect(Links::withoutDrafts('<a href="/guides/progestins-meningioma">the list</a>'))->toBe('<a href="/guides/progestins-meningioma">the list</a>');
 });
 
 it('has every word of a hub in French', function () {

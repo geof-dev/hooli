@@ -1,6 +1,7 @@
 ---
 slug: endocrine-disruptors
 title: "Endocrine disruptors: what they are, where they hide, and what you can do"
+seo_title: "Endocrine disruptors: what they are, how to avoid them"
 short: Endocrine disruptors
 description: "A calm, sourced guide to endocrine disruptors: what they are, the everyday products they're found in, what EU rules already do, and simple ways to lower your exposure."
 published: '2026-10-27'

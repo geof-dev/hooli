@@ -9,7 +9,8 @@ use Illuminate\Support\Collection;
  * A guide: a long read on one question, written once per language in resources/guides/{locale}/{key}.md. Its front
  * matter gives the address, the titles, the description search engines show, and the key points; the same key in
  * another language is the same guide, translated. The order and the list live in config/hooli.php, and so do the
- * guides a topic replaces: once it's out, the guide leaves the lists and its address leads to the topic.
+ * guides a topic replaces: once it's out in a language, that language's guide leaves the lists and its address leads
+ * to the topic.
  */
 final class Guide
 {
@@ -17,6 +18,7 @@ final class Guide
     private static array $read = [];
 
     /**
+     * @param  string  $seoTitle  the title search engines show, where there is less room
      * @param  list<string>  $points  the key points, shown before the text
      * @param  array<string, string>  $contents  the text's sections, by the id of their heading
      */
@@ -25,6 +27,7 @@ final class Guide
         public readonly string $locale,
         public readonly string $slug,
         public readonly string $title,
+        public readonly string $seoTitle,
         public readonly string $short,
         public readonly string $description,
         public readonly array $points,
@@ -61,9 +64,8 @@ final class Guide
     }
 
     /**
-     * Where this guide's address leads, once the topic that replaces it is out (config hooli.replaced_guides): the
-     * topic in the guide's language, or that language's hub while the topic isn't out in it. Null while the guide
-     * stays: its topic isn't out in any language yet, or neither the topic nor its hub is out in this one.
+     * Where this guide's address leads, once the topic that replaces it (config hooli.replaced_guides) is out in the
+     * guide's language: to that topic. Until then, null: the guide stays, since nothing else says what it says.
      */
     public function replacement(): ?string
     {
@@ -73,18 +75,8 @@ final class Guide
         }
 
         [$kind, $key] = explode('/', $replacedBy);
-        $topic = fn (string $locale) => Topic::all($locale, $kind)->firstWhere('key', $key);
-        if (collect(config('hooli.locales'))->keys()->every(fn (string $locale) => $topic($locale) === null)) {
-            return null;
-        }
 
-        if ($translation = $topic($this->locale)) {
-            return $translation->url();
-        }
-
-        $hub = Hub::get($kind, $this->locale);
-
-        return $hub->visible() ? $hub->url() : null;
+        return Topic::all($this->locale, $kind)->firstWhere('key', $key)?->url();
     }
 
     public function url(): string
@@ -107,6 +99,7 @@ final class Guide
             locale: $locale,
             slug: $meta['slug'],
             title: $meta['title'],
+            seoTitle: $meta['seo_title'] ?? $meta['title'].' | Hooli',
             short: $meta['short'],
             description: $meta['description'],
             points: $meta['points'],

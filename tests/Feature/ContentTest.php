@@ -3,6 +3,7 @@
 use App\Guide;
 use App\Kb;
 use App\Topic;
+use Illuminate\Contracts\Console\Kernel;
 
 // The site's own topics (resources/topics), every key of config('hooli.topics'): each is written in English and in
 // French, long enough to answer its searches, calm, with what the app says of its ingredients and medicines, and the
@@ -10,7 +11,7 @@ use App\Topic;
 // from the app booted the way a test boots it.
 dataset('topics', function () {
     $app = require __DIR__.'/../../bootstrap/app.php';
-    $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+    $app->make(Kernel::class)->bootstrap();
 
     return collect($app['config']['hooli.topics'])
         ->flatMap(fn (array $keys, string $kind) => collect($keys)->mapWithKeys(fn (string $key) => ["$kind/$key" => [$kind, $key]]))
@@ -52,12 +53,54 @@ it('is written in English and French, and complete', function (string $kind, str
                 }
             }
         }
+        // The tag a hub gives an ingredient is the app's level for one of the notes its page shows; with none, no tag.
+        if ($kind === 'ingredients') {
+            $levels = array_map(fn (string $id) => Kb::substance($id)['level'] ?? null, $topic->kb);
+            expect($topic->level)->toBeIn($levels ?: [null], "$locale/$kind/$key has a level that is none of its notes'");
+        }
+        // Who checked the page, once someone has: the page says both.
+        if ($topic->reviewedBy !== null) {
+            expect($topic->reviewedBy)->toHaveKeys(['name', 'title'], "$locale/$kind/$key doesn't say who checked it")
+                ->and($topic->reviewedBy['name'])->toBeString()->not->toBeEmpty()
+                ->and($topic->reviewedBy['title'])->toBeString()->not->toBeEmpty();
+        }
         foreach ($topic->related as $ref) {
             [$k, $rk] = explode('/', $ref);
             expect(in_array($rk, config("hooli.topics.$k"), true))->toBeTrue("$ref doesn't exist");
         }
     }
 })->with('topics');
+
+// Opens pages for real, as a reader would, and gives the words of theirs that French lacks.
+function wordsWithoutFrench(array $urls): array
+{
+    $missing = [];
+    app('translator')->handleMissingKeysUsing(function (string $word, array $replace, ?string $locale) use (&$missing) {
+        // English needs no file: its words are the keys.
+        if ($locale !== 'en') {
+            $missing[] = $word;
+        }
+    });
+    foreach ($urls as $url) {
+        test()->get($url)->assertOk();
+    }
+
+    return array_values(array_unique($missing));
+}
+
+it('opens in English and French, with every word in French', function (string $kind, string $key) {
+    config(['hooli.show_drafts' => true]);
+
+    expect(wordsWithoutFrench(array_map(fn (string $locale) => Topic::get($kind, $key, $locale)->url(), ['en', 'fr'])))->toBe([]);
+})->with('topics');
+
+it('opens every hub, and the home that lists them all, in English and French, with every word in French', function () {
+    config(['hooli.show_drafts' => true]);
+    $pages = collect(['en', 'fr'])->crossJoin(['home', ...array_keys(config('hooli.topics'))])
+        ->map(fn (array $page) => localized_route($page[1], locale: $page[0]));
+
+    expect(wordsWithoutFrench($pages->all()))->toBe([]);
+});
 
 it('says no word that frightens, in any topic or guide', function () {
     config(['hooli.show_drafts' => true]);
