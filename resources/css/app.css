@@ -240,6 +240,17 @@
         vertical-align: top;
     }
 
+    /* With room for it, four columns fit the text's width, and the table needn't scroll. */
+    @media (min-width: 640px) {
+        .prose th, .prose td {
+            min-width: 8em;
+        }
+
+        .prose th:last-child, .prose td:last-child {
+            padding-right: 0;
+        }
+    }
+
     .prose th {
         font-weight: 600;
         color: var(--color-sage-deep);

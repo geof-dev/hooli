@@ -5,7 +5,7 @@ that reading, these are the facts nobody could check at the source while the pag
 source refused automated reading, or only a summary of it was found. Open the source, then confirm the sentence, correct
 it or cut it, in both languages. Take the line out of this list once it's done.
 
-The two guides are live already. The one on progestins and meningioma says nothing of desogestrel, nor of the EMA's
+The three guides are live already. The one on progestins and meningioma says nothing of desogestrel, nor of the EMA's
 decision of July 2026, and leaves once the meningioma pill list is out: that page is worth checking first.
 
 ## Check first

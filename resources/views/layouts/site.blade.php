@@ -95,7 +95,7 @@
             @include('partials.language-menu')
             {{-- The badges in the footer, or on a phone its own store: app.js knows which phone it is. --}}
             <a href="#get-the-app" data-get-app data-ios="{{ $stores['ios'] }}" data-android="{{ $stores['android'] }}" @class([
-                'ml-1 shrink-0 rounded-full px-4 py-2.5 text-[15px] leading-tight font-semibold transition-colors sm:px-5',
+                'ml-1 shrink-0 rounded-full px-4 py-2.5 text-[15px] max-[359px]:ml-0 max-[359px]:px-3 max-[359px]:text-[14px] leading-tight font-semibold transition-colors sm:px-5',
                 'bg-pine text-cream hover:bg-sage-deep' => ! $onPine,
                 'bg-blush text-pine hover:bg-blush-pale' => $onPine,
             ])>{{ __('Get the app') }}</a>
