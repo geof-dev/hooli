@@ -15,7 +15,7 @@ points:
   - "Since January 2026, EU rules cap PFAS in tap water, and France bans them in cosmetics, ski wax, and most clothing and shoes."
   - "In cosmetics, look for PTFE and for names with 'perfluoro' in them. At home, ask your water supplier for its results before buying a filter."
 kb: [pfas]
-related: [ingredients/phthalates, ingredients/bpa, conditions/thyroid, conditions/pregnancy]
+related: [ingredients/phthalates, ingredients/bpa, ingredients/siloxanes, ingredients/nonylphenol, conditions/thyroid, conditions/pregnancy]
 faq:
   - q: "What does PFAS stand for?"
     a: "Per- and polyfluoroalkyl substances: a group of thousands of man-made chemicals built around very strong carbon and fluorine bonds. Those bonds make them repel water and grease, and also make them break down extremely slowly."

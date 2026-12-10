@@ -68,7 +68,7 @@ The risk grows with the dose and the length of treatment, and meningiomas are un
 
 If a meningioma is found while you take cyproterone, nomegestrol, chlormadinone, high-dose medroxyprogesterone, desogestrel or etonogestrel, your doctor stops the treatment. These are not to be used by anyone who has or has had a meningioma; for medroxyprogesterone, an exception is made for cancer treatment. France's medicines agency goes further: it advises not to use other progestins after a meningioma either, except in rare cases decided with a team that includes a neurosurgeon.
 
-There's some reassuring news, too. France's medicines agency reports that most meningiomas linked to cyproterone shrink or stop growing once the treatment stops. So surgery isn't always needed: an approach without surgery is often possible, to be discussed with a neurosurgeon. Shrinkage has also been seen after stopping the medroxyprogesterone injection.
+There's some reassuring news, too. France's medicines agency reports that most meningiomas linked to cyproterone shrink or stop growing once the treatment stops. So surgery isn't always needed: an approach without surgery is often possible, to be discussed with a neurosurgeon. With the medroxyprogesterone injection, the European Medicines Agency notes that some meningiomas shrank after it was stopped.
 
 Questions worth bringing to your next appointment:
 

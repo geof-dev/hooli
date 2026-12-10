@@ -18,7 +18,7 @@ kb: [banned-phthalates, diethyl-phthalate]
 labels:
   banned-phthalates: "DEHP, DBP, BBP and DIBP (banned in cosmetics)"
   diethyl-phthalate: "Diethyl phthalate (DEP)"
-related: [ingredients/parabens, ingredients/bpa, ingredients/pfas, conditions/pregnancy]
+related: [ingredients/parabens, ingredients/lilial, ingredients/bpa, ingredients/pfas, conditions/pregnancy]
 faq:
   - q: "Are phthalates banned in the EU?"
     a: "Some are. DEHP, DBP, BBP and DIBP are banned in cosmetics, and since July 2020 they can't make up 0.1% or more of the soft plastic in most everyday objects. Diethyl phthalate is still allowed in cosmetics."

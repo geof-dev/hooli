@@ -107,7 +107,7 @@ Aucune forme, dose ou association ne peut être recommandée aujourd’hui, et l
 
 **Vos médicaments.** En France, une pilule œstroprogestative est recommandée en première intention en cas de pilosité excessive ; si elle ne suffit pas, la spironolactone peut être prescrite, et la metformine peut l’être pour la glycémie. Comme toute pilule combinée, elle augmente légèrement le risque de caillot : voir notre page sur [la pilule combinée](/fr/medicaments/pilule-combinee).
 
-L’acétate de cyprotérone (Androcur et génériques), un anti-androgène, a longtemps été prescrit contre la pilosité. Les recommandations internationales déconseillent les doses de 10 mg ou plus, à cause d’un risque plus élevé de méningiome, et les règles européennes les réservent aux cas où les autres traitements n’ont pas marché. Elle est contre-indiquée après un méningiome. Notre [page sur Androcur](/fr/medicaments/androcur-cyproterone) donne les questions à poser. N’arrêtez jamais un traitement de vous-même : parlez-en à votre médecin.
+L’acétate de cyprotérone (Androcur et génériques), un anti-androgène, a longtemps été prescrit contre la pilosité. Les recommandations internationales déconseillent les doses de 10 mg ou plus, à cause d’un risque plus élevé de méningiome, et les règles européennes les réservent aux cas où les autres traitements n’ont pas marché. Elle est contre-indiquée après un méningiome. Notre [page sur Androcur](/fr/medicaments/androcur-cyproterone) donne les questions à poser. N’arrêtez pas et ne modifiez pas un traitement de vous-même : parlez-en à votre médecin.
 
 ## Ce que Hooli change quand vous choisissez le SOPK
 

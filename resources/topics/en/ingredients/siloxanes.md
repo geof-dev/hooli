@@ -17,7 +17,7 @@ points:
 kb: [d4]
 labels:
   d4: "D4 (cyclotetrasiloxane)"
-related: [ingredients/phthalates, ingredients/parabens, ingredients/pfas]
+related: [ingredients/lilial, ingredients/phthalates, ingredients/parabens, ingredients/pfas]
 faq:
   - q: "What is D4 in cosmetics?"
     a: "D4 is cyclotetrasiloxane, a cyclic silicone. On a label it appears as Cyclotetrasiloxane, or inside Cyclomethicone, a mix of cyclic silicones. The EU classes it as suspected of harming fertility, and restricts it in cosmetics."

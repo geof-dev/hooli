@@ -25,7 +25,7 @@ facts:
   diethyl-phthalate:
     role: "Phtalate"
     why: "Un phtalate encore autorisé dans les cosmétiques, utilisé pour faire tenir le parfum. Étudié pour ses effets hormonaux."
-related: [ingredients/parabens, ingredients/bpa, ingredients/pfas, conditions/pregnancy]
+related: [ingredients/parabens, ingredients/lilial, ingredients/bpa, ingredients/pfas, conditions/pregnancy]
 faq:
   - q: "Les phtalates sont-ils interdits dans l’UE ?"
     a: "Certains. Le DEHP, le DBP, le BBP et le DIBP sont interdits dans les cosmétiques et, depuis juillet 2020, ils ne peuvent plus représenter 0,1 % ou plus du plastique souple de la plupart des objets du quotidien. Le phtalate de diéthyle reste autorisé dans les cosmétiques."

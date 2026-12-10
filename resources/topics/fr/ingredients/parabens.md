@@ -29,7 +29,7 @@ facts:
   banned-parabens:
     role: "Conservateur"
     why: "Interdit dans les cosmétiques de l’UE depuis 2014, faute de preuves de sa sécurité. Un produit vendu aujourd’hui dans l’UE ne devrait pas en contenir."
-related: [ingredients/phthalates, ingredients/triclosan, ingredients/sunscreen-filters, conditions/pregnancy]
+related: [ingredients/phthalates, ingredients/triclosan, ingredients/bha, ingredients/sunscreen-filters, conditions/pregnancy]
 faq:
   - q: "Les parabènes sont-ils interdits dans l’UE ?"
     a: "Cinq le sont, depuis 2014 : l’isopropylparabène, l’isobutylparabène, le phénylparabène, le benzylparabène et le pentylparabène. Le méthylparabène, l’éthylparabène, le propylparabène et le butylparabène sont autorisés, dans certaines limites."

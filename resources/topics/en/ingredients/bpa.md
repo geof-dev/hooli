@@ -14,7 +14,7 @@ points:
   - "The EU has banned BPA in materials that touch food: most products had to comply by July 2026, some cans by January 2028."
   - "BPA isn't on ingredient lists, so Hooli can't score it. Warming food in glass or ceramic and eating fewer canned foods are the easiest habits."
 kb: []
-related: [ingredients/phthalates, ingredients/pfas, conditions/pregnancy]
+related: [ingredients/phthalates, ingredients/pfas, ingredients/nonylphenol, conditions/pregnancy]
 faq:
   - q: "Is BPA banned in the EU?"
     a: "In anything that touches food, yes. Regulation (EU) 2024/3190 bans BPA in food contact materials. Most products had to comply by 20 July 2026, and some cans, such as those for fish, fruit and vegetables, by 20 January 2028. It has also been restricted in till receipts since 2020."

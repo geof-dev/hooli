@@ -1,16 +1,16 @@
 ---
 slug: grossesse
-title: "Grossesse et projet de bébé : ce qui compte dans vos produits, votre assiette et vos médicaments"
+title: "Grossesse et désir d’enfant : ce qui compte dans vos produits, votre assiette et vos médicaments"
 seo_title: "Grossesse : cosmétiques, crème solaire, café, médicaments"
 short: "Grossesse"
-description: "Enceinte ou en projet de bébé ? Rétinol, filtres solaires, parabènes, caféine, ibuprofène : ce qui mérite une pause, et ce que vous pouvez garder, sans stress."
+description: "Grossesse ou désir d’enfant ? Rétinol, filtres solaires, parabènes, caféine, ibuprofène : ce qui mérite une pause, et ce que vous pouvez garder, sans stress."
 published: '2026-12-09'
 updated: '2026-12-09'
 live: false
 aliases: [grossesse, enceinte, projet de grossesse, désir d’enfant, rétinol grossesse, crème solaire grossesse, café grossesse, ibuprofène grossesse, perturbateurs endocriniens grossesse]
 points:
   - "La grossesse est l’une des périodes les plus sensibles pour les hormones : un bon moment pour réduire son exposition aux perturbateurs endocriniens, sans stress et là où c’est facile."
-  - "Les médecins conseillent souvent de mettre en pause les rétinoïdes et d’éviter les compléments de vitamine A pendant le projet de bébé et la grossesse."
+  - "Les médecins conseillent souvent de mettre en pause les rétinoïdes et d’éviter les compléments de vitamine A quand vous essayez d’avoir un enfant et pendant la grossesse."
   - "Continuez à protéger votre peau : une crème solaire minérale remplace facilement certains filtres chimiques. Pour le café, Hooli retient 200 mg de caféine par jour."
   - "Plus aucun anti-inflammatoire (AINS) à partir du début du 6e mois, et un avis médical avant tout nouveau médicament."
 kb: [vitamin-a, benzophenone-3, caffeine, nsaid]
@@ -35,10 +35,10 @@ facts:
     questions:
       - "Un autre antidouleur me conviendrait-il mieux en ce moment ?"
       - "Combien de jours de suite puis-je le prendre ?"
-related: [conditions/thyroid, medicines/levothyroxine, conditions/pcos, conditions/endometriosis]
+related: [ingredients/retinol, ingredients/sunscreen-filters, conditions/thyroid, medicines/levothyroxine, conditions/pcos, conditions/endometriosis]
 faq:
   - q: "Peut-on utiliser du rétinol enceinte ?"
-    a: "Par précaution, les médecins conseillent souvent de mettre les rétinoïdes en pause pendant le projet de bébé et la grossesse. Les rétinoïdes contre l’acné, en crème comme en comprimé, sont contre-indiqués pendant la grossesse. Si vous avez utilisé une crème au rétinol avant de savoir, pas de panique : parlez-en à votre sage-femme ou à votre médecin."
+    a: "Par précaution, les médecins conseillent souvent de mettre les rétinoïdes en pause quand vous essayez d’avoir un enfant et pendant la grossesse. Les rétinoïdes contre l’acné, en crème comme en comprimé, sont contre-indiqués pendant la grossesse. Si vous avez utilisé une crème au rétinol avant de savoir, pas de panique : parlez-en à votre sage-femme ou à votre médecin."
   - q: "Quelle crème solaire choisir enceinte ?"
     a: "Celle que vous mettrez tous les jours. Si vous préférez éviter certains filtres chimiques, comme la benzophénone-3, une crème solaire minérale à l’oxyde de zinc ou au dioxyde de titane est un échange facile. Continuez à protéger votre peau."
   - q: "Combien de cafés par jour pendant la grossesse ?"
@@ -51,21 +51,21 @@ faq:
 
 Les hormones agissent en toutes petites quantités, et pendant la grossesse elles façonnent un bébé en plein développement. C’est pourquoi l’Organisation mondiale de la santé et le Programme des Nations unies pour l’environnement désignent la vie dans le ventre de la mère, la petite enfance et la puberté comme les périodes où les perturbateurs endocriniens comptent le plus.
 
-Pas de quoi s’inquiéter de chaque produit de la maison. Les règles européennes interdisent ou limitent déjà beaucoup de ces substances. Pendant la grossesse, ou le projet de bébé, éviter certains ingrédients pourtant autorisés est une précaution raisonnable. Commencez par ce que vous utilisez tous les jours et qui reste sur la peau, et remplacez au fur et à mesure.
+Pas de quoi s’inquiéter de chaque produit de la maison. Les règles européennes interdisent ou limitent déjà beaucoup de ces substances. Pendant la grossesse, ou quand vous essayez d’avoir un enfant, éviter certains ingrédients pourtant autorisés est une précaution raisonnable. Commencez par ce que vous utilisez tous les jours et qui reste sur la peau, et remplacez au fur et à mesure.
 
 ## Cosmétiques et grossesse : rétinol et vitamine A
 
 Le rétinol et ses esters sont des formes de vitamine A, utilisées dans les crèmes anti-rides. En 2024, l’Union européenne a fixé des limites dans les cosmétiques, plus basses dans les laits pour le corps que dans les autres produits, après l’avis de son comité scientifique pour la sécurité des consommateurs (CSSC).
 
-Pendant le projet de bébé et la grossesse, les médecins conseillent souvent de mettre les rétinoïdes en pause. Pour les médicaments, la règle est stricte : les rétinoïdes pris par voie orale sont connus pour nuire au développement du bébé, et l’ANSM a contre-indiqué en 2018 les rétinoïdes en crème ou en gel contre l’acné (trétinoïne, adapalène, comme Differine ou Epiduo) chez la femme enceinte et chez celle qui prévoit une grossesse. Si vous en utilisez, parlez-en à votre médecin avant le projet de bébé.
+Quand vous essayez d’avoir un enfant et pendant la grossesse, les médecins conseillent souvent de mettre les rétinoïdes en pause. Pour les médicaments, la règle est stricte : les rétinoïdes pris par voie orale sont connus pour nuire au développement du bébé, et l’ANSM a contre-indiqué en 2018 les rétinoïdes en crème ou en gel contre l’acné (trétinoïne, adapalène, comme Differine ou Epiduo) chez la femme enceinte et chez celle qui prévoit une grossesse. Si vous en utilisez, parlez-en à votre médecin avant d’essayer d’avoir un enfant.
 
-Si vous avez utilisé une crème au rétinol avant de savoir que vous étiez enceinte, pas de panique : parlez-en à votre sage-femme ou à votre médecin. Notre [guide des ingrédients cosmétiques](/fr/guides/ingredients-cosmetiques-hormones) explique comment les repérer.
+Si vous avez utilisé une crème au rétinol avant de savoir que vous étiez enceinte, pas de panique : parlez-en à votre sage-femme ou à votre médecin. Notre [page sur le rétinol](/fr/ingredients/retinol) dit ce que l’UE autorise.
 
 ## Crème solaire et grossesse
 
-Continuez à vous protéger du soleil, pendant la grossesse comme toujours. Quelques filtres UV chimiques ont été examinés pour leurs effets hormonaux. La benzophénone-3, aussi appelée oxybenzone, en fait partie : le comité scientifique européen n’a pas pu conclure qu’elle était un perturbateur endocrinien, mais depuis 2022 l’UE ne l’autorise qu’en plus petite quantité. L’homosalate et l’octocrylène ont eux aussi été limités.
+Continuez à vous protéger du soleil, pendant la grossesse comme toujours. Quelques filtres UV chimiques ont été examinés pour leurs effets hormonaux. La benzophénone-3, aussi appelée [oxybenzone](/fr/ingredients/oxybenzone), en fait partie : le comité scientifique européen n’a pas pu conclure qu’elle était un perturbateur endocrinien, mais depuis 2022 l’UE ne l’autorise qu’en plus petite quantité. L’[homosalate](/fr/ingredients/homosalate) et l’[octocrylène](/fr/ingredients/octocrylene) ont eux aussi été limités.
 
-Pendant la grossesse ou le projet de bébé, une crème solaire minérale, à l’oxyde de zinc ou au dioxyde de titane, est un échange facile.
+Pendant la grossesse, ou quand vous essayez d’avoir un enfant, une crème solaire minérale, à l’oxyde de zinc ou au dioxyde de titane, est un échange facile. Notre page sur les [filtres solaires](/fr/ingredients/filtres-solaires) les passe en revue.
 
 ## Parabènes et conservateurs
 
@@ -76,14 +76,14 @@ Cinq parabènes sont interdits dans les cosmétiques européens depuis 2014. Deu
 - **La caféine.** L’Autorité européenne de sécurité des aliments (EFSA) juge sans risque pour le fœtus jusqu’à 200 mg par jour : c’est le repère que retient Hooli, le plus prudent. L’Assurance Maladie cite aussi Santé Canada, qui conseille de ne pas dépasser 300 mg. Un expresso arabica contient 60 à 90 mg de caféine, un café filtre de 200 ml 80 à 120 mg, et les boissons énergisantes sont à éviter pendant la grossesse.
 - **Le foie.** Il est très riche en vitamine A : le service de santé britannique (NHS) conseille d’éviter le foie et les produits à base de foie.
 - **Le soja et la réglisse.** Par précaution, l’Assurance Maladie recommande de ne pas consommer d’aliments au soja pendant la grossesse et l’allaitement, la sauce soja restant possible de temps en temps, et rappelle que la réglisse, sous toutes ses formes, y est contre-indiquée. Hooli signale la réglisse, pas le soja : fiez-vous à ce repère.
-- **L’acide folique (vitamine B9).** La HAS recommande 400 microgrammes par jour, dès 4 semaines avant la conception et jusqu’à 12 semaines de grossesse. Parlez-en à votre médecin dès votre projet de bébé.
+- **L’acide folique (vitamine B9).** La HAS recommande 400 microgrammes par jour, dès 4 semaines avant la conception et jusqu’à 12 semaines de grossesse. Parlez-en à votre médecin dès votre projet de grossesse.
 - **L’iode.** Les recommandations 2026 de l’Association américaine de la thyroïde (ATA) conseillent un complément de 150 microgrammes par jour, idéalement dès 3 mois avant la conception et jusqu’à la fin de l’allaitement, sauf alimentation déjà riche en iode, et pas plus de 500 microgrammes par jour en complément. Les conseils varient selon les pays : demandez à votre médecin ou à votre sage-femme quel complément vous convient.
 
 ## Médicaments et grossesse : ibuprofène, lévothyroxine, contraception
 
 **Ibuprofène et autres anti-inflammatoires (AINS).** L’ANSM le rappelle : tous les AINS, comme l’ibuprofène, le kétoprofène, le diclofénac ou l’aspirine à forte dose, sont contre-indiqués à partir du début du 6e mois de grossesse, même en une seule prise, sur ordonnance ou non. Avant, ils ne doivent être utilisés que s’ils sont indispensables. Leur notice indique aussi qu’ils peuvent rendre plus difficile le début d’une grossesse. Demandez à votre médecin ou à votre pharmacien quel antidouleur vous convient.
 
-**Lévothyroxine.** Si vous en prenez pour votre thyroïde, prévenez votre médecin dès votre projet de bébé, puis dès que le test est positif : selon les recommandations 2026 de l’ATA, la dose est en général augmentée d’environ un quart dès le test positif, avec une prise de sang toutes les 4 semaines jusqu’à la mi-grossesse. Notre [page sur la thyroïde](/fr/sante/thyroide) en dit plus.
+**Lévothyroxine.** Si vous en prenez pour votre thyroïde, prévenez votre médecin dès votre projet de grossesse, puis dès que le test est positif : selon les recommandations 2026 de l’ATA, la dose est en général augmentée d’environ un quart dès le test positif, avec une prise de sang toutes les 4 semaines jusqu’à la mi-grossesse. Notre [page sur la thyroïde](/fr/sante/thyroide) en dit plus.
 
 **Pilule et contraception.** Quand vous préparez une grossesse, demandez à votre médecin quand arrêter, et parlez-lui de l’acide folique.
 
@@ -94,7 +94,7 @@ Pour un médicament que vous prenez déjà, ne l’arrêtez pas et ne le modifie
 Avec la grossesse dans votre profil, les ingrédients qui méritent une pause, comme les rétinoïdes des soins, pèsent plus dans vos scores :
 
 - **La vitamine A** passe de « Rien à signaler » à « Bon à savoir », avec le conseil de mettre les rétinoïdes en pause et d’éviter les compléments fortement dosés.
-- **La benzophénone-3** passe à « Mieux vaut remplacer », et l’homosalate, l’octocrylène et l’octinoxate reçoivent la même note : une crème solaire minérale est un échange facile, et il faut continuer à protéger sa peau.
+- **La benzophénone-3** passe à « Mieux vaut remplacer », et l’homosalate, l’octocrylène et l’[octinoxate](/fr/ingredients/octinoxate) reçoivent la même note : une crème solaire minérale est un échange facile, et il faut continuer à protéger sa peau.
 - **Le propylparabène et le butylparabène** reçoivent une note : autorisés, mais faciles à éviter si vous le préférez.
 - **La caféine et la réglisse** dans les aliments passent à « Bon à savoir », et les aliments sucrés ou faits surtout de féculents raffinés reçoivent une note sur la glycémie.
 - **Les fiches médicaments** ajoutent une note pour la grossesse sur les anti-inflammatoires comme l’ibuprofène, la lévothyroxine et la pilule combinée.

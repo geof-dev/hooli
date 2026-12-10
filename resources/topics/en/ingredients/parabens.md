@@ -19,7 +19,7 @@ labels:
   propylparaben: "Propylparaben"
   butylparaben: "Butylparaben"
   banned-parabens: "Isopropyl-, isobutyl-, phenyl-, benzyl- and pentylparaben (banned)"
-related: [ingredients/phthalates, ingredients/triclosan, ingredients/sunscreen-filters, conditions/pregnancy]
+related: [ingredients/phthalates, ingredients/triclosan, ingredients/bha, ingredients/sunscreen-filters, conditions/pregnancy]
 faq:
   - q: "Are parabens banned in the EU?"
     a: "Five are: isopropylparaben, isobutylparaben, phenylparaben, benzylparaben and pentylparaben, since 2014. Methylparaben, ethylparaben, propylparaben and butylparaben are allowed within limits."

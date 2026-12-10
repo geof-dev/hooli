@@ -27,7 +27,7 @@ faq:
   - q: "Is the levonorgestrel pill linked to meningioma?"
     a: "No extra risk was found. Two large French studies, published in The BMJ in 2024 and 2025, found none with levonorgestrel, whether in a hormonal IUD, a pill on its own or a combined pill."
   - q: "Do I need a brain MRI if I take one of these?"
-    a: "It depends on the medicine and how long you've taken it. In France, MRIs are planned for the higher-risk progestins: from the start for cyproterone, and after a year of treatment for the others. For desogestrel, no routine MRI is advised. Whatever you take, symptoms such as persistent headaches or changes in vision call for a visit to your doctor."
+    a: "It depends on the medicine and how long you've taken it. In France, MRIs are planned for the higher-risk progestins: from the start for cyproterone, and after a year of treatment for the others. For desogestrel and etonogestrel, no routine MRI is advised. Whatever you take, symptoms such as persistent headaches or changes in vision call for a visit to your doctor."
   - q: "Does the risk go away when you stop?"
     a: "It goes down. With desogestrel, the extra risk was no longer seen a year after stopping, and most meningiomas linked to cyproterone shrink or stop growing once it's stopped. Stopping is decided with your doctor, never on your own."
 ---
@@ -38,7 +38,7 @@ Progestins, also called progestogens, are medicines that act like the hormone pr
 
 | Medicine | Brand names | What regulators found | A question to ask |
 |---|---|---|---|
-| Cyproterone acetate | Androcur and generics; at a low dose with an oestrogen, Diane 35 and generics (acne pills) | 2020, EU: doses of 10 mg a day or more only once other treatments, lower doses included, have failed | Could a lower dose, or another treatment, work for me? |
+| Cyproterone acetate | Androcur and generics; at a low dose with an oestrogen, Diane 35 and generics (acne pills: no risk shown) | 2020, EU: doses of 10 mg a day or more only once other treatments, lower doses included, have failed | Could a lower dose, or another treatment, work for me? |
 | Nomegestrol acetate | Lutényl and generics; also in the Zoely pill and Naemis | 2022, EU: high doses (3.75 to 5 mg) only when other options aren't suitable, at the lowest dose for the shortest time | Do I still need it, at this dose? |
 | Chlormadinone acetate | Lutéran and generics; also in the Belara pill | 2022, EU: the same rules for high doses (5 to 10 mg) | How long have I taken it in total? |
 | Medroxyprogesterone acetate | Depo-Provera, Sayana Press, Depo-SubQ Provera 104 | 2024, EU: meningioma added for the injection and tablets of 100 mg or more; 2025, US: a warning on the label | Is the injection still the best method for me? |
@@ -47,7 +47,7 @@ Progestins, also called progestogens, are medicines that act like the hormone pr
 | Desogestrel | Cerazette, Optimizette, Antigone, Elfasette; in combined pills, Mercilon, Desobel, Varnoline | 2026, EU: a very small risk, about one more meningioma for every 67,300 women using it | Is it still right for me, at my age? |
 | Etonogestrel | Nexplanon (implant); NuvaRing, Etoring (ring) | 2026, EU: the same decision as for desogestrel | Should we review my method at my next visit? |
 
-In Europe, none of these is to be used by anyone who has or has had a meningioma. For medroxyprogesterone, an exception is made to treat cancer.
+None of these is to be used by anyone who has or has had a meningioma: for those still sold, it's a European rule, or a French one for medrogestone. For medroxyprogesterone, an exception is made to treat cancer.
 
 ## How big is the risk?
 
@@ -73,7 +73,7 @@ For dienogest (Visanne), the large study had too few users to conclude, and Fran
 
 ## In France: stricter checks
 
-For cyproterone, nomegestrol, chlormadinone, medrogestone and the medroxyprogesterone injection, France asks for more. You and your doctor sign an information form each year, which the pharmacy asks for: from the start for cyproterone, and once treatment passes a year for the others. Brain MRIs are planned: for cyproterone, at the start, a second within five years, then every two years; for the others, after a year of treatment, five years later, then every two years. An MRI is done at any time if symptoms appear. For desogestrel, no routine MRI is advised.
+For cyproterone, nomegestrol, chlormadinone, medrogestone and the medroxyprogesterone injection, France asks for more. You and your doctor sign an information form each year, which the pharmacy asks for: from the start for cyproterone, and once treatment passes a year for the others. Brain MRIs are planned, for as long as the treatment continues and the MRI is normal: for cyproterone, at the start, a second within five years, then every two years; for the others, after a year of treatment, five years later, then every two years. An MRI is done at any time if symptoms appear. For desogestrel and etonogestrel, no routine MRI is advised.
 
 ## If you take one of these medicines
 
@@ -98,7 +98,7 @@ The medicines on this list are not to be used. France's medicines agency also ad
 
 Hooli has notes on cyproterone, nomegestrol, chlormadinone, medroxyprogesterone and dienogest: scan the box, and the app shows the note, as on this page, with the questions for your doctor. With meningioma in your profile, the notes on the first three add: "It is not to be used by anyone who has or has had a meningioma. Talk to your doctor soon, and don't stop on your own." The note on medroxyprogesterone says the same of high doses, except to treat cancer.
 
-Hooli has no notes yet on desogestrel, etonogestrel or medrogestone, so it doesn't flag them, even with meningioma in your profile. Ask your doctor or pharmacist. Your health profile stays on your phone.
+Hooli has no notes yet on desogestrel, etonogestrel or medrogestone, so it doesn't flag them, even with meningioma in your profile. If you take one of them, talk to your doctor. Your health profile stays on your phone.
 
 ## Sources
 

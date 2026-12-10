@@ -16,7 +16,7 @@ points:
 kb: [levothyroxine]
 labels:
   levothyroxine: "Levothyroxine"
-related: [conditions/thyroid, conditions/pregnancy]
+related: [conditions/thyroid, conditions/pregnancy, ingredients/triclosan]
 faq:
   - q: "What if I miss a dose of levothyroxine?"
     a: "Take it when you remember, unless your next dose is nearly due. Don't take two doses at once to make up for a missed one."

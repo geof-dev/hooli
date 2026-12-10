@@ -21,7 +21,7 @@ facts:
   d4:
     role: "Silicone"
     why: "Un silicone classé dans l’UE comme susceptible de nuire à la fertilité, et restreint dans les cosmétiques."
-related: [ingredients/phthalates, ingredients/parabens, ingredients/pfas]
+related: [ingredients/lilial, ingredients/phthalates, ingredients/parabens, ingredients/pfas]
 faq:
   - q: "Qu’est-ce que le D4 dans les cosmétiques ?"
     a: "Le D4 est le cyclotétrasiloxane, un silicone cyclique. Sur l’étiquette, il apparaît sous le nom Cyclotetrasiloxane, ou dans la Cyclomethicone, un mélange de silicones cycliques. L’UE le classe comme susceptible de nuire à la fertilité, et le restreint dans les cosmétiques."

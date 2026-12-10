@@ -40,7 +40,7 @@ facts:
   biotin:
     role: "Vitamine B7"
     why: "Une vitamine B, souvent présente dans les compléments pour les cheveux et les ongles."
-related: [medicines/levothyroxine, conditions/pregnancy, conditions/menopause, conditions/pcos]
+related: [medicines/levothyroxine, ingredients/triclosan, ingredients/resorcinol, conditions/pregnancy, conditions/menopause, conditions/pcos]
 faq:
   - q: "Peut-on boire un café avec le Levothyrox ?"
     a: "Pas en même temps. Le café diminue l’absorption de la lévothyroxine. Prenez votre comprimé à jeun avec de l’eau, une demi-heure avant le petit-déjeuner, et attendez avant votre premier café."
@@ -89,15 +89,15 @@ La solution est simple : dites à votre médecin et au laboratoire que vous en 
 
 ## Thyroïde et perturbateurs endocriniens : vos produits
 
-Certaines substances ont été étudiées pour leurs effets sur les hormones thyroïdiennes. Le triclosan, un antibactérien, en fait partie : il a été étudié pour ses effets sur la thyroïde chez l’animal. Depuis 2014, les règles européennes ne l’autorisent que dans quelques cosmétiques, comme le dentifrice, le savon pour les mains, le gel douche et certains déodorants, jusqu’à 0,3 %. Avec un trouble thyroïdien, c’est un ingrédient facile à éviter.
+Certaines substances ont été étudiées pour leurs effets sur les hormones thyroïdiennes. Le [triclosan](/fr/ingredients/triclosan), un antibactérien, en fait partie : il a été étudié pour ses effets sur la thyroïde chez l’animal. Depuis 2014, les règles européennes ne l’autorisent que dans quelques cosmétiques, comme le dentifrice, le savon pour les mains, le gel douche et certains déodorants, jusqu’à 0,3 %. Avec un trouble thyroïdien, c’est un ingrédient facile à éviter.
 
-Le résorcinol, présent dans certaines colorations pour cheveux, a lui aussi été étudié pour ses effets sur la thyroïde, et figure sur la liste européenne de 2019 des ingrédients cosmétiques à évaluer pour leurs effets hormonaux. Si vous vous colorez les cheveux, vous pouvez préférer une coloration sans résorcinol.
+Le [résorcinol](/fr/ingredients/resorcinol), présent dans certaines colorations pour cheveux, a lui aussi été étudié pour ses effets sur la thyroïde, et figure sur la liste européenne de 2019 des ingrédients cosmétiques à évaluer pour leurs effets hormonaux. Si vous vous colorez les cheveux, vous pouvez préférer une coloration sans résorcinol.
 
 Inutile de tout jeter : remplacez au fur et à mesure, en commençant par ce qui reste sur la peau. Notre [guide des perturbateurs endocriniens](/fr/guides/perturbateurs-endocriniens) montre où ils se trouvent.
 
 ## Thyroïde et grossesse
 
-Si vous prenez de la lévothyroxine, prévenez votre médecin dès votre projet de bébé, puis dès que votre test de grossesse est positif. Le traitement doit être poursuivi pendant toute la grossesse. Les recommandations 2026 de l’Association américaine de la thyroïde (ATA) indiquent :
+Si vous prenez de la lévothyroxine, prévenez votre médecin dès votre projet de grossesse, puis dès que votre test de grossesse est positif. Le traitement doit être poursuivi pendant toute la grossesse. Les recommandations 2026 de l’Association américaine de la thyroïde (ATA) indiquent :
 
 - **avant la grossesse**, une TSH entre 0,5 et 2,5 peut être visée, avec une prise de sang tous les 3 à 6 mois pendant les essais ;
 - **dès le test positif**, la dose est en général augmentée d’environ un quart : la plupart des femmes ont besoin d’environ 25 % de plus à 12 semaines et de 50 % de plus à 20 semaines. Pour une hypothyroïdie légère (fruste), elle peut être plus faible ;

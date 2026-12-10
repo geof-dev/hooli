@@ -14,7 +14,7 @@ points:
   - "L’UE interdit désormais le BPA dans les matériaux au contact des aliments : la plupart des produits avaient jusqu’en juillet 2026, certaines conserves jusqu’en janvier 2028. La France l’avait déjà interdit dans les contenants alimentaires en 2015."
   - "Le BPA ne figure jamais sur une liste d’ingrédients : Hooli ne peut pas le noter. Réchauffer dans du verre ou de la céramique et manger moins de conserves sont les gestes les plus simples."
 kb: []
-related: [ingredients/phthalates, ingredients/pfas, conditions/pregnancy]
+related: [ingredients/phthalates, ingredients/pfas, ingredients/nonylphenol, conditions/pregnancy]
 faq:
   - q: "Le bisphénol A est-il interdit ?"
     a: "Dans tout ce qui touche les aliments, oui. Le règlement (UE) 2024/3190 interdit le BPA dans les matériaux au contact des aliments. La plupart des produits devaient s’y conformer au 20 juillet 2026, et certaines conserves, de poisson, de fruits ou de légumes, au 20 janvier 2028. En France, les contenants alimentaires avec du BPA ne peuvent plus être vendus depuis 2015, et le BPA est limité dans les tickets de caisse depuis 2020."

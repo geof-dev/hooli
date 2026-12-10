@@ -4,7 +4,7 @@ title: "Perturbateurs endocriniens : ce que c’est, où ils se cachent, et com
 short: Perturbateurs endocriniens
 description: "Un guide calme et sourcé sur les perturbateurs endocriniens : ce qu’ils sont, les produits du quotidien qui en contiennent, ce que font déjà les règles européennes, et des gestes simples pour en limiter l’exposition."
 published: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-10'
 points:
   - "Les perturbateurs endocriniens sont des substances qui peuvent dérégler le fonctionnement des hormones. On en trouve dans des cosmétiques, des emballages alimentaires et des produits ménagers."
   - "Le moment et la répétition comptent plus qu’un produit isolé. La grossesse, la petite enfance et la puberté sont les périodes les plus sensibles."
@@ -34,19 +34,19 @@ La recherche a associé certains perturbateurs endocriniens à des troubles de l
 
 | Où | Substances à connaître | À quoi elles servent |
 |---|---|---|
-| Cosmétiques et hygiène | Certains parabènes (propylparaben, butylparaben), certains filtres UV (benzophénone-3, homosalate), triclosan | Conserver, protéger du soleil, tuer les bactéries |
-| Parfums | Phtalate de diéthyle | Faire tenir le parfum. Le parfum n’apparaît que sous le mot « parfum » |
-| Emballages et ustensiles de cuisine | Bisphénols, phtalates, PFAS | Plastiques rigides, revêtements des boîtes de conserve, papiers anti-graisse, revêtements antiadhésifs |
+| Cosmétiques et hygiène | Certains [parabènes](/fr/ingredients/parabenes) (propylparaben, butylparaben), certains [filtres UV](/fr/ingredients/filtres-solaires) ([benzophénone-3](/fr/ingredients/oxybenzone), [homosalate](/fr/ingredients/homosalate)), [triclosan](/fr/ingredients/triclosan) | Conserver, protéger du soleil, tuer les bactéries |
+| Parfums | [Phtalate de diéthyle](/fr/ingredients/phtalates) | Faire tenir le parfum. Le parfum n’apparaît que sous le mot « parfum » |
+| Emballages et ustensiles de cuisine | [Bisphénols](/fr/ingredients/bisphenol-a), [phtalates](/fr/ingredients/phtalates), [PFAS](/fr/ingredients/pfas) | Plastiques rigides, revêtements des boîtes de conserve, papiers anti-graisse, revêtements antiadhésifs |
 | Tickets de caisse | Bisphénols | Papier thermique |
 | Maison | Certains retardateurs de flamme, PFAS | Mousses de meubles, électronique, traitements anti-taches et imperméabilisants |
 
-Pour savoir quels noms chercher sur l’étiquette d’un cosmétique, et comment la lire, consultez notre guide des [ingrédients cosmétiques qui peuvent agir sur les hormones](/fr/guides/ingredients-cosmetiques-hormones).
+Pour savoir quels noms chercher sur l’étiquette d’un cosmétique, et comment la lire, consultez notre guide des [ingrédients cosmétiques qui peuvent agir sur les hormones](/fr/guides/ingredients-cosmetiques-hormones). Plusieurs de ces substances font partie des [ingrédients que Hooli vérifie](/fr/ingredients) quand vous scannez un produit.
 
 ## Ce que font déjà les règles
 
 Les règles européennes sur les produits chimiques comptent parmi les plus strictes au monde, et elles se renforcent sans cesse :
 
-- **Cosmétiques.** Cinq parabènes sont interdits depuis 2014. Le propylparaben et le butylparaben sont plafonnés, et interdits dans les produits sans rinçage destinés au siège des enfants de moins de trois ans. Depuis 2022, la benzophénone-3 et l’homosalate ne sont autorisés qu’en plus faibles quantités.
+- **Cosmétiques.** Cinq parabènes sont interdits depuis 2014. Le propylparaben et le butylparaben sont plafonnés, et interdits dans les produits sans rinçage destinés au siège des enfants de moins de trois ans. La benzophénone-3 n’est autorisée qu’en plus faibles quantités depuis 2022, et l’homosalate depuis 2025.
 - **Contact alimentaire.** L’Union européenne a interdit le bisphénol A dans les matériaux au contact des aliments, comme le revêtement des boîtes de conserve ou les gourdes. L’interdiction a été adoptée en 2024, et la plupart des produits devaient s’y conformer en juillet 2026.
 - **Tickets de caisse.** Le bisphénol A est restreint dans le papier thermique depuis 2020.
 - **Eau du robinet.** Les règles européennes fixent désormais des limites pour le bisphénol A et les PFAS dans l’eau potable.

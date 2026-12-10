@@ -22,7 +22,7 @@ labels:
 facts:
   vitamin-a:
     why: "Vitamin A, used against wrinkles. The EU set its first limits for it in cosmetics in 2024, lower in body lotions."
-related: [conditions/thyroid, medicines/levothyroxine, conditions/pcos, conditions/endometriosis]
+related: [ingredients/retinol, ingredients/sunscreen-filters, conditions/thyroid, medicines/levothyroxine, conditions/pcos, conditions/endometriosis]
 faq:
   - q: "Can I use retinol while pregnant?"
     a: "Doctors often suggest pausing retinoids while you try for a baby and during pregnancy, as a precaution. Retinoid medicines for acne need your doctor's advice. If you used a retinol cream before you knew, don't panic: mention it to your midwife or doctor."
@@ -50,7 +50,7 @@ If you used a retinol cream before you knew you were pregnant, don't panic: ment
 
 ## Sunscreen in pregnancy
 
-Keep protecting your skin: sun protection matters in pregnancy as at any time. A few chemical UV filters have been reviewed for hormonal effects. Benzophenone-3, also called oxybenzone, is one. The EU's scientific committee couldn't conclude whether it's an endocrine disruptor, and since 2022 the EU allows it only in lower amounts. Homosalate and octocrylene have been limited too.
+Keep protecting your skin: sun protection matters in pregnancy as at any time. A few chemical UV filters have been reviewed for hormonal effects. Benzophenone-3, also called [oxybenzone](/ingredients/oxybenzone), is one. The EU's scientific committee couldn't conclude whether it's an endocrine disruptor, and since 2022 the EU allows it only in lower amounts. [Homosalate](/ingredients/homosalate) and [octocrylene](/ingredients/octocrylene) have been limited too.
 
 While you're pregnant or planning to be, a mineral sunscreen, with zinc oxide or titanium dioxide, is an easy swap. Our page on [sunscreen filters](/ingredients/sunscreen-filters) lists them.
 
@@ -81,7 +81,7 @@ For any medicine you already take, don't stop or change it on your own: some con
 With pregnancy in your profile, ingredients worth pausing, like retinoids in skincare, weigh more in your scores:
 
 - **Vitamin A** in skincare or supplements goes from "No concern" to "Worth knowing": "Doctors often suggest pausing retinoids, and avoiding high-dose vitamin A supplements, while you try for a baby and during pregnancy."
-- **Benzophenone-3** goes to "Better to swap", and homosalate, octocrylene and octinoxate get the same note: "While you're pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
+- **Benzophenone-3** goes to "Better to swap", and homosalate, octocrylene and [octinoxate](/ingredients/octinoxate) get the same note: "While you're pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
 - **Propylparaben and butylparaben** get a note: allowed, but easy to avoid if you'd rather.
 - **Caffeine and liquorice** in food go to "Worth knowing", and food that is sugary or mostly refined starch gets a note on steadier blood sugar.
 - **Medicine checks** show a note for pregnancy on anti-inflammatory painkillers like ibuprofen, on levothyroxine and on the combined pill.

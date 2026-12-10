@@ -12,7 +12,7 @@ points:
   - "Depo Provera est une injection contraceptive de médroxyprogestérone, un progestatif, faite environ tous les trois mois."
   - "Utilisée un an ou plus, elle est associée à un risque plus élevé de méningiome, une tumeur le plus souvent bénigne des enveloppes du cerveau. Pour chaque femme, ce risque reste très faible."
   - "En France, elle est réservée aux cas où les autres contraceptions ne sont pas possibles. Elle ne doit pas être utilisée après un méningiome."
-  - "Aux États-Unis, des milliers de femmes ont attaqué ses fabricants en justice. Quelle que soit votre décision, n’arrêtez pas de vous-même : parlez-en à votre médecin."
+  - "Aux États-Unis, des milliers de femmes ont attaqué ses fabricants en justice. N’arrêtez pas de vous-même : parlez-en à votre médecin."
 kb: [medroxyprogesterone]
 labels:
   medroxyprogesterone: "Médroxyprogestérone (Depo Provera)"
@@ -43,7 +43,7 @@ Depo Provera est une injection contraceptive du laboratoire Pfizer. Elle contien
 
 La médroxyprogestérone existe aussi en comprimés. Ceux de 100 mg ou plus, utilisés dans certains cancers, font partie de ses fortes doses, comme l’injection.
 
-Aux États-Unis, sa notice porte aussi un avertissement encadré sur les os : l’injection peut faire baisser la densité osseuse, d’autant plus que l’utilisation est longue, et cette perte peut ne pas être entièrement réversible. Elle n’y est donc pas recommandée plus de deux ans, sauf si les autres méthodes ne conviennent pas.
+L’étiquetage américain porte aussi un avertissement encadré sur les os : l’injection peut faire baisser la densité osseuse, d’autant plus que l’utilisation est longue, et cette perte peut ne pas être entièrement réversible. Aux États-Unis, l’injection n’est donc pas recommandée plus de deux ans, sauf si les autres méthodes ne conviennent pas.
 
 ## Depo Provera et méningiome : ce qu’ont trouvé les études
 
@@ -57,7 +57,7 @@ C’est beaucoup en apparence, mais les méningiomes sont rares au départ : en
 
 - **En Europe, en 2024.** Le comité de sécurité de l’Agence européenne des médicaments a ajouté le méningiome aux effets indésirables possibles des fortes doses de médroxyprogestérone : l’injection et les comprimés de 100 mg ou plus. Pour la contraception et les autres usages hors cancer, elles sont contre-indiquées en cas de méningiome actuel ou passé. Les patientes sont surveillées, et le traitement est arrêté si un méningiome est découvert.
 - **En France.** L’ANSM rappelle que Depo Provera doit être utilisé lorsqu’il n’est pas possible d’utiliser d’autres méthodes contraceptives. Au-delà d’un an de traitement, une attestation annuelle d’information est prévue, et une fiche d’information est remise quelle que soit la durée. Une surveillance par IRM cérébrale est recommandée, selon les mêmes règles que pour Lutéran, et à tout moment en cas de signes évocateurs.
-- **Aux États-Unis, en décembre 2025.** La FDA a approuvé un avertissement sur le méningiome dans la notice de Depo-Provera CI et de Depo-SubQ Provera 104, après avoir refusé une première demande de Pfizer en 2024. La notice indique que des cas ont été rapportés après des injections répétées, surtout lors d’une utilisation prolongée, qu’il faut surveiller les signes, et arrêter l’injection si un méningiome est diagnostiqué.
+- **Aux États-Unis, en décembre 2025.** La FDA a approuvé un avertissement sur le méningiome dans l’étiquetage de Depo-Provera CI et de Depo-SubQ Provera 104, après avoir refusé une première demande de Pfizer en 2024. L’étiquetage indique que des cas ont été rapportés après des injections répétées, surtout lors d’une utilisation prolongée, qu’il faut surveiller les signes, et arrêter l’injection si un méningiome est diagnostiqué.
 
 ## Les procès aux États-Unis
 
@@ -93,7 +93,7 @@ Comme tout médicament, elle est vérifiée, jamais remplacée : Hooli ne propo
 ## Sources
 
 - European Medicines Agency, PRAC recommendations on signals: medroxyprogesterone acetate and meningioma (2024).
-- US Food and Drug Administration, notice de Depo-Provera CI, révisée en décembre 2025.
+- US Food and Drug Administration, étiquetage de Depo-Provera CI, révisé en décembre 2025.
 - NBC News, *FDA approves label change for Depo-Provera, adding brain tumor warning* (décembre 2025).
 - Sayana Press, résumé des caractéristiques du produit (Royaume-Uni).
 - Roland N. et al., *Use of progestogens and the risk of intracranial meningioma: national case-control study*, The BMJ (2024).

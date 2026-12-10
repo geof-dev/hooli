@@ -23,7 +23,7 @@ faq:
   - q: "Le méningiome régresse-t-il à l’arrêt du traitement ?"
     a: "Souvent. Selon l’ANSM, la majorité des méningiomes associés à l’acétate de cyprotérone régressent ou se stabilisent à l’arrêt, si bien qu’une approche sans chirurgie est souvent possible, à discuter avec le neurochirurgien."
   - q: "Faut-il passer une IRM quand on prend la pilule ?"
-    a: "Pas de façon systématique pour le désogestrel, selon l’ANSM. Une IRM est prévue pour certains progestatifs à risque pris longtemps, et à tout moment en cas de signes évocateurs d’un méningiome. Votre médecin vous dira ce qui s’applique à vous."
+    a: "Pas de façon systématique pour le désogestrel ni l’étonogestrel, selon l’ANSM. Pour les progestatifs à risque, elle est prévue dès le début pour la cyprotérone, et après un an de traitement pour les autres. Dans tous les cas, une IRM est faite en cas de signes évocateurs d’un méningiome. Votre médecin vous dira ce qui s’applique à vous."
 ---
 
 ## Qu’est-ce qu’un méningiome ?
@@ -60,7 +60,7 @@ Les progestatifs agissent comme la progestérone. La plupart ne présentent aucu
 
 Pour le désogestrel, une pilule progestative (Cerazette, Optimizette, Antigone, Elfasette et génériques), l’ANSM décrit un risque très faible : environ un cas supplémentaire pour un peu plus de 67 000 utilisatrices, un peu plus élevé après 45 ans ou après de longues années, et qui disparaît un an après l’arrêt. Une grande étude française, publiée dans *The BMJ* en 2024, n’a trouvé aucun surrisque avec la progestérone (Utrogestan), la dydrogestérone (Duphaston) ni les stérilets hormonaux au lévonorgestrel.
 
-Notre [liste des pilules et progestatifs liés au méningiome](/fr/medicaments/liste-pilules-meningiome) détaille chaque médicament, ce qu’ont décidé les autorités et les questions à poser. Si vous prenez l’un d’eux, ne l’arrêtez pas de vous-même : parlez-en d’abord à votre médecin.
+Notre [liste des pilules et progestatifs liés au méningiome](/fr/medicaments/liste-pilules-meningiome) donne, pour chaque médicament, ses noms commerciaux, ce qu’ont décidé les autorités et une question à poser. Si vous prenez l’un d’eux, ne l’arrêtez pas de vous-même : parlez-en d’abord à votre médecin.
 
 ## Après un méningiome : les médicaments à éviter
 

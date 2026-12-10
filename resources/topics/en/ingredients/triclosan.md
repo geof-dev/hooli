@@ -18,7 +18,7 @@ kb: [triclosan, triclocarban]
 labels:
   triclosan: "Triclosan"
   triclocarban: "Triclocarban"
-related: [conditions/thyroid, medicines/levothyroxine, ingredients/parabens]
+related: [conditions/thyroid, medicines/levothyroxine, ingredients/resorcinol, ingredients/parabens]
 faq:
   - q: "Is triclosan banned in the EU?"
     a: "Not completely. Since 2014, EU rules allow it only in a few cosmetics, such as toothpaste, hand soap, shower gel and non-spray deodorant, up to 0.3%. Since 2025 it can't be used in mouthwash, or in toothpaste for children under three."

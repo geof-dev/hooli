@@ -20,7 +20,7 @@ labels:
 facts:
   vitamin-a:
     why: "Vitamin A, used against wrinkles. The EU set its first limits for it in cosmetics in 2024, lower in body lotions."
-related: [conditions/pregnancy, ingredients/sunscreen-filters, ingredients/parabens]
+related: [conditions/pregnancy, ingredients/sunscreen-filters, ingredients/parabens, ingredients/bha]
 faq:
   - q: "Has the EU banned retinol?"
     a: "No. Until 2024 the EU had no specific limits for vitamin A in cosmetics. Regulation (EU) 2024/996 set the first ones: 0.3% retinol equivalent in face, hand and most other products, and 0.05% in body lotion. All products on sale must follow them from 1 May 2027."

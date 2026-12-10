@@ -19,7 +19,7 @@ labels:
   triclosan: "Triclosan"
   iodine: "Iodine"
   biotin: "Biotin"
-related: [medicines/levothyroxine, conditions/pregnancy, conditions/menopause, conditions/pcos]
+related: [medicines/levothyroxine, ingredients/triclosan, ingredients/resorcinol, conditions/pregnancy, conditions/menopause, conditions/pcos]
 faq:
   - q: "Can I drink coffee with levothyroxine?"
     a: "Not at the same time. Coffee lowers how much levothyroxine you absorb. Take your tablet with water on an empty stomach, 30 to 60 minutes before breakfast and before any drink with caffeine."
@@ -67,9 +67,9 @@ The fix is simple: tell your doctor and the lab that you take biotin. Your docto
 
 ## Thyroid and endocrine disruptors: what matters in your products
 
-Some chemicals have been studied for effects on thyroid hormones. Triclosan, an antibacterial, is one: it was studied for effects on thyroid hormones in animals. Since 2014, EU rules allow it only in a few cosmetics, such as toothpaste, hand soap, shower gel and some deodorants, at no more than 0.3%. With a thyroid condition, it's an easy one to swap out.
+Some chemicals have been studied for effects on thyroid hormones. [Triclosan](/ingredients/triclosan), an antibacterial, is one: it was studied for effects on thyroid hormones in animals. Since 2014, EU rules allow it only in a few cosmetics, such as toothpaste, hand soap, shower gel and some deodorants, at no more than 0.3%. With a thyroid condition, it's an easy one to swap out.
 
-A few hair dye ingredients, such as resorcinol, have been studied for effects on the thyroid too, and the EU listed it among the cosmetic ingredients to assess for hormonal effects. If you dye your hair, you may prefer a dye without it.
+A few hair dye ingredients, such as [resorcinol](/ingredients/resorcinol), have been studied for effects on the thyroid too, and the EU listed it among the cosmetic ingredients to assess for hormonal effects. If you dye your hair, you may prefer a dye without it.
 
 None of this calls for emptying your bathroom. Start with what you use every day and leave on your skin, and replace things as they run out. Our [guide to endocrine disruptors](/guides/endocrine-disruptors) shows where else they're found.
 

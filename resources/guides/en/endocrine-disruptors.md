@@ -4,7 +4,7 @@ title: "Endocrine disruptors: what they are, where they hide, and what you can d
 short: Endocrine disruptors
 description: "A calm, sourced guide to endocrine disruptors: what they are, the everyday products they're found in, what EU rules already do, and simple ways to lower your exposure."
 published: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-10'
 points:
   - "Endocrine disruptors are substances that can interfere with how hormones work. Some are found in cosmetics, food packaging and household products."
   - "Timing and repetition matter more than any single product. Pregnancy, early childhood and puberty are the most sensitive moments."
@@ -34,19 +34,19 @@ Research has linked some endocrine disruptors to fertility problems, thyroid dis
 
 | Where | Substances worth knowing | What they're there for |
 |---|---|---|
-| Cosmetics and personal care | Some parabens (propylparaben, butylparaben), some UV filters (benzophenone-3, homosalate), triclosan | Preserving, protecting from the sun, killing bacteria |
-| Fragrance | Diethyl phthalate | Making scent last. Fragrance is listed only as "parfum" |
-| Food packaging and kitchenware | Bisphenols, phthalates, PFAS | Hard plastics, can linings, grease-proof paper, non-stick coatings |
+| Cosmetics and personal care | Some [parabens](/ingredients/parabens) (propylparaben, butylparaben), some [UV filters](/ingredients/sunscreen-filters) ([benzophenone-3](/ingredients/oxybenzone), [homosalate](/ingredients/homosalate)), [triclosan](/ingredients/triclosan) | Preserving, protecting from the sun, killing bacteria |
+| Fragrance | [Diethyl phthalate](/ingredients/phthalates) | Making scent last. Fragrance is listed only as "parfum" |
+| Food packaging and kitchenware | [Bisphenols](/ingredients/bpa), [phthalates](/ingredients/phthalates), [PFAS](/ingredients/pfas) | Hard plastics, can linings, grease-proof paper, non-stick coatings |
 | Till receipts | Bisphenols | Thermal paper |
 | Home | Some flame retardants, PFAS | Furniture foam, electronics, stain-proof and waterproof treatments |
 
-For the names to look for on a cosmetic label, and how to read one, see our guide to [cosmetic ingredients that may affect hormones](/guides/cosmetic-ingredients-hormones).
+For the names to look for on a cosmetic label, and how to read one, see our guide to [cosmetic ingredients that may affect hormones](/guides/cosmetic-ingredients-hormones). Several of these substances are among the [ingredients Hooli checks](/ingredients) when you scan a product.
 
 ## What the rules already do
 
 EU rules on chemicals are among the strictest in the world, and they keep tightening:
 
-- **Cosmetics.** Five parabens have been banned since 2014. Propylparaben and butylparaben are capped, and banned in leave-on products made for the nappy area of children under three. Since 2022, benzophenone-3 and homosalate are allowed only in lower amounts.
+- **Cosmetics.** Five parabens have been banned since 2014. Propylparaben and butylparaben are capped, and banned in leave-on products made for the nappy area of children under three. Benzophenone-3 has been allowed only in lower amounts since 2022, and homosalate since 2025.
 - **Food contact.** The EU has banned bisphenol A in materials that touch food, such as can linings and reusable bottles. The ban was adopted in 2024, and most products had to comply by July 2026.
 - **Receipts.** Bisphenol A has been restricted in thermal paper since 2020.
 - **Drinking water.** EU rules now set limits for bisphenol A and PFAS in tap water.

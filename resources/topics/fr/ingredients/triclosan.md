@@ -25,7 +25,7 @@ facts:
   triclocarban:
     role: "Antibactérien"
     why: "Un antibactérien étudié pour ses effets hormonaux. L’UE a resserré ses limites en 2024."
-related: [conditions/thyroid, medicines/levothyroxine, ingredients/parabens]
+related: [conditions/thyroid, medicines/levothyroxine, ingredients/resorcinol, ingredients/parabens]
 faq:
   - q: "Le triclosan est-il interdit dans l’UE ?"
     a: "Pas complètement. Depuis 2014, l’UE ne l’autorise que dans quelques cosmétiques, comme le dentifrice, le savon pour les mains, le gel douche et le déodorant hors spray, jusqu’à 0,3 %. Depuis 2025, il ne peut plus être utilisé dans les bains de bouche, ni dans les dentifrices pour les enfants de moins de trois ans."

@@ -19,7 +19,7 @@ facts:
   pfas:
     role: "PFAS"
     why: "Un « polluant éternel » : il se dégrade extrêmement lentement et s’accumule dans l’organisme. Certains PFAS sont associés à des effets sur les hormones, notamment thyroïdiennes. La France interdit les PFAS dans les cosmétiques depuis 2026."
-related: [ingredients/phthalates, ingredients/bpa, conditions/thyroid, conditions/pregnancy]
+related: [ingredients/phthalates, ingredients/bpa, ingredients/siloxanes, ingredients/nonylphenol, conditions/thyroid, conditions/pregnancy]
 faq:
   - q: "Que veut dire PFAS ?"
     a: "Substances per- et polyfluoroalkylées : un groupe de milliers de substances fabriquées par l’homme, construites autour de liaisons très solides entre carbone et fluor. Ces liaisons leur permettent de repousser l’eau et la graisse, et les rendent aussi extrêmement lentes à se dégrader."

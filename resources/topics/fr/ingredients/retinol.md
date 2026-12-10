@@ -21,7 +21,7 @@ facts:
   vitamin-a:
     role: "Vitamine A"
     why: "La vitamine A, utilisée contre les rides. L’UE a fixé ses premières limites dans les cosmétiques en 2024, plus basses dans les laits corporels."
-related: [conditions/pregnancy, ingredients/sunscreen-filters, ingredients/parabens]
+related: [conditions/pregnancy, ingredients/sunscreen-filters, ingredients/parabens, ingredients/bha]
 faq:
   - q: "Le rétinol est-il interdit dans l’UE ?"
     a: "Non. Jusqu’en 2024, l’UE n’avait pas de limite propre à la vitamine A dans les cosmétiques. Le règlement (UE) 2024/996 a fixé les premières : 0,3 % d’équivalent rétinol dans les produits pour le visage, les mains et la plupart des autres, et 0,05 % dans les laits corporels. Tous les produits en vente doivent les respecter à partir du 1er mai 2027."

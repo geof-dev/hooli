@@ -12,7 +12,7 @@ points:
   - "Depo-Provera is a contraceptive injection of medroxyprogesterone acetate, a progestin, given about every three months."
   - "Used for a year or more, it's linked to a higher risk of meningioma, a usually benign tumour of the membranes around the brain. For any one person, the risk stays very small."
   - "Since 2024, European rules say it's not to be used after a meningioma. Since December 2025, the US label carries a meningioma warning."
-  - "In the US, thousands of women have sued its makers. Whatever you decide, don't stop on your own: talk to your doctor."
+  - "In the US, thousands of women have sued its makers. Don't stop on your own: talk to your doctor."
 kb: [medroxyprogesterone]
 labels:
   medroxyprogesterone: "Medroxyprogesterone (Depo-Provera)"

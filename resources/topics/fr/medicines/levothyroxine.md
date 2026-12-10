@@ -12,7 +12,7 @@ points:
   - "La lévothyroxine remplace l’hormone que votre thyroïde ne fabrique pas assez. La façon de la prendre change son efficacité."
   - "Prenez-la avec de l’eau, à jeun, 30 à 60 minutes avant le petit-déjeuner et avant toute boisson caféinée, à heure fixe."
   - "Gardez le calcium, le fer et les antiacides à plusieurs heures de votre comprimé. Le soja et le café diminuent aussi l’absorption."
-  - "En cas de projet de grossesse ou de grossesse, prévenez votre médecin : la dose augmente souvent. Ne l’arrêtez pas et ne la modifiez pas de vous-même : parlez-en à votre médecin."
+  - "En cas de projet de grossesse ou de grossesse, prévenez votre médecin : la dose augmente souvent. N’arrêtez pas le traitement et ne le modifiez pas de vous-même : parlez-en à votre médecin."
 kb: [levothyroxine]
 labels:
   levothyroxine: "Lévothyroxine"
@@ -28,7 +28,7 @@ facts:
       - "À quel rythme dois-je contrôler ma TSH ?"
       - "Ma dose doit-elle changer si je tombe enceinte ?"
       - "Mes compléments sont-ils assez espacés de mon comprimé ?"
-related: [conditions/thyroid, conditions/pregnancy]
+related: [conditions/thyroid, conditions/pregnancy, ingredients/triclosan]
 faq:
   - q: "Que faire en cas d’oubli d’un comprimé de lévothyroxine ?"
     a: "Prenez-le dès que vous y pensez, sauf si la prise suivante est proche. Ne prenez jamais deux doses à la fois pour compenser un oubli."
@@ -79,7 +79,7 @@ La lévothyroxine peut être prise pendant la grossesse, et il est important de 
 - **pendant la grossesse**, une prise de sang toutes les 4 semaines jusqu’à la moitié de la grossesse, puis une vers 30 semaines
 - **après l’accouchement**, la dose revient en général à celle d’avant, avec une prise de sang six semaines plus tard
 
-C’est votre médecin qui ajuste la dose : ne la modifiez pas vous-même. Notre [page sur la grossesse](/fr/sante/grossesse) parle de ce qui compte d’autre pendant cette période.
+C’est votre médecin qui ajuste la dose. N’arrêtez pas le traitement et ne le modifiez pas de vous-même. Notre [page sur la grossesse](/fr/sante/grossesse) parle de ce qui compte d’autre pendant cette période.
 
 ## Les questions à poser à votre médecin
 
