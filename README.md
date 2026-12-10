@@ -1,19 +1,22 @@
 # Hooli
 
-The pre-launch page for Hooli, a mobile app that helps women protect their hormonal health: it scans everyday
-products and medicines, and answers daily questions with calm, evidence-based advice. The app doesn't exist yet:
-the site measures interest with a waitlist, and answers the questions people search for in a few guides. It lives at
-https://gethooli.app, in English and French.
+The site of Hooli, the hormone scanner: an app that scores everyday products and medicines for your hormones, calmly
+and with its sources. It is on the App Store and Google Play; the site sells it and answers what people search for, in
+English and French, at https://gethooli.app. This repo is also the app's backend (see "The app's API").
 
-Laravel 13, Blade, Tailwind 4, no JavaScript framework. No cookies: there are no sessions, and the waitlist form is
-guarded by a honeypot and a rate limit instead of a CSRF token.
+Laravel 13, Blade, Tailwind 4, no JavaScript framework. No cookies, no trackers, no analytics, no sessions.
 
 ## The pages
 
-The home page, `resources/views/landing.blade.php`, and the guides (`resources/views/guides/`), all in the frame of
-`layouts/site.blade.php`: what search engines read, the header with its language menu, the footer. The phone in the
-hero (`partials/phone-scan.blade.php`) plays its scan once, when it comes into view; the animation lives in
-`resources/css/app.css` under `.phone`. The waitlist's situations are listed in `config/hooli.php`.
+All in the frame of `layouts/site.blade.php`: what search engines read, the header with its menus, the footer.
+
+- The home page, `resources/views/landing.blade.php` and its sections in `resources/views/home/`.
+- The topics, a page per ingredient, medicine or condition, and a hub that lists each kind: `resources/views/topics/`.
+- The guides, long reads on the bigger questions: `resources/views/guides/`.
+- The privacy policy, whose English address the app links to.
+
+The store links are in `config/hooli.php` (`stores`). The app's screens on the home page come from its marketing folder,
+`~/MobileApps/hooli/marketing`; after new ones, run `python3 scripts/app-screens.py` (needs Pillow).
 
 ## Languages
 
@@ -31,13 +34,49 @@ redirects, for good, to the English page (`routes/web.php`; the old guides' slug
 except the privacy policy: `/et/privaatsus` stays in Estonian for the app's Estonian users, as a plain page of its own
 (`resources/views/privacy-et.blade.php`) with no site menu, no hreflang and no place in the sitemap.
 
+## The topics
+
+Each topic is a Markdown file per language, `resources/topics/{locale}/{kind}/{key}.md`, where the kind is
+`ingredients`, `medicines` or `conditions`. The keys and their order are in `config/hooli.php` (`topics`); a hub's own
+words are in `resources/topics/{locale}/{kind}.md`. To add a topic, write it in both languages and add its key there:
+`ContentTest` then checks it. The front matter:
+
+- `slug`, `title` (the heading, phrased as the search), `seo_title` (60 characters at most), `description` (110 to 160),
+  `short` (its name in lists), `points` (what is shown first), `faq` (`q` and `a` pairs), `aliases` (other words the
+  site's search finds it by), `related` (other topics, as `kind/key`), `published` and `updated`.
+- `kb`: the app's ids of what the page covers, for its facts card, and `level`, the app's level shown in lists. With
+  several ids, `labels` names each. A French page gives the app's words in French under `facts`.
+- `live`, and once a health professional has checked the page, `reviewed_by` (`name`, `title`, and the `date`): the page
+  then says so. Never fill it for a check that didn't happen.
+
+### Putting a page live
+
+Health pages are read by a qualified person before they go out. Until its front matter says `live: true`, a page is a
+draft: it answers 404, and nothing links to it, neither the hubs, the home page, the search, other pages nor the
+sitemap. A hub opens with its first live page. Drafts show where `HOOLI_SHOW_DRAFTS` is true, and on a local machine
+unless it is false, with a banner that says so.
+
+To put a page live once it is checked: set `live: true` in its file, in each language checked, bump `updated`, run
+`php artisan test`, and deploy. When the meningioma pill list goes live in a language, it takes the place of the
+progestins guide there, whose address then redirects to it (`config/hooli.php`, `replaced_guides`).
+
+### What the app says
+
+A page's level, evidence and sources are the app's own, from `resources/data/kb.json`. Re-run the export whenever the
+app's knowledge base (`~/MobileApps/hooli/src/kb`) changes, then `php artisan test`, which names the pages that no
+longer agree with it:
+
+```sh
+node scripts/export-kb.mjs
+```
+
 ## The guides
 
-Long reads written for search: endocrine disruptors, progestins and meningioma, cosmetic ingredients. Each is a
-Markdown file per language, `resources/guides/{locale}/{key}.md`; its front matter gives the address (`slug`), the
-titles, the description search engines show and the key points shown first. The list and its order are in
-`config/hooli.php` (`guides`). To add one, write it in both languages and add its key there. Every guide ends with
-its sources: keep them, and update `updated` when the facts change.
+Long reads written for search: what endocrine disruptors are, progestins and meningioma, how Hooli rates cosmetic
+ingredients. Each is a Markdown file per language, `resources/guides/{locale}/{key}.md`; its front matter gives the
+address (`slug`), the titles, the description search engines show and the key points shown first. The list and its order
+are in `config/hooli.php` (`guides`). To add one, write it in both languages and add its key there. Every guide ends
+with its sources: keep them, and update `updated` when the facts change.
 
 ## Working on it
 
@@ -63,15 +102,15 @@ python3 scripts/pictures.py
 
 ## The waitlist
 
+The site took addresses before the app was out. The form is gone; what it collected stays:
+
 ```sh
 php artisan waitlist:stats             # how many joined, their situations and campaigns
 php artisan waitlist:export            # storage/app/waitlist.csv, for the launch email
 php artisan waitlist:forget a@b.com    # delete someone who asks
 ```
 
-Add `?utm_source=instagram&utm_campaign=...` to links you share: the campaign is stored with each address.
-
-The situation people may give is health data under the GDPR. It is optional, and the form says what it's for.
+The situation some people gave is health data under the GDPR: the export stays on your machine.
 
 ## The app's API
 
@@ -172,5 +211,7 @@ requests a minute, and its documentation sends anyone wanting more than a few hu
 The site's address is https://gethooli.app: set `APP_URL` to it in production (`.env.example` does), so canonical
 links, hreflang and the sitemap point there. Mail goes to hello@gethooli.app (`HOOLI_CONTACT` changes it). Run the
 migrations and `npm run build`. On Apache hosting whose document root is the project folder, the root `.htaccess`
-serves everything from `public/`. The `www` host redirects to the bare domain. Once live, add the site to Google
-Search Console and submit https://gethooli.app/sitemap.xml.
+serves everything from `public/`. The `www` host redirects to the bare domain.
+
+Leave `HOOLI_SHOW_DRAFTS` out of production, or set it to false. After deploying, submit
+https://gethooli.app/sitemap.xml in Google Search Console, and again each time pages go live.

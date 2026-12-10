@@ -50,7 +50,8 @@ Google Trends, past 12 months to 2026-12-09, relative interest (the numbers only
    - The hub from direction C: a search box, then three columns, Ingredients / Conditions / Medicines, each linking its
      pages, then two lead guides (the meningioma pill list, the endocrine disruptors list).
    - "Why I built Hooli": the founder's story, kept from today's page, shortened.
-   - A trust strip: every answer sourced (EFSA, ECHA, EMA, WHO, SCCS), no health data leaves the phone.
+   - A trust strip: every answer sourced (EU law, SCCS, EFSA, EMA, WHO: the sources the app
+     cites), no health data leaves the phone.
    - The FAQ stays (with its FAQPage data), shorter.
 2. **Topic pages** in the calm magazine style of direction C, three kinds, plus their hubs:
    - **Ingredients**: one page per searchable ingredient or family. The ingredients hub is the
