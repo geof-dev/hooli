@@ -38,7 +38,7 @@ BPA acts a little like oestrogen in the body. In 2017 the EU identified it as a 
 
 In 2023 the European Food Safety Authority (EFSA) finished a long re-evaluation of BPA. It set a new tolerable daily intake of 0.2 nanograms per kilo of body weight a day, 20,000 times lower than the temporary limit it had set in 2015.
 
-EFSA considered the immune system the most sensitive to BPA, from animal studies. At similar doses, it also saw effects on metabolism, reproduction and development. Compared with estimates of how much BPA people take in from food, exposure in every age group was above the new limit, so EFSA concluded there was a health concern.
+EFSA considered the immune system the most sensitive to BPA, from animal studies. At similar doses, it also saw effects on metabolism, reproduction and development. From estimates of how much BPA people take in from food, EFSA found exposure above the new limit in every age group, and concluded there was a health concern.
 
 That conclusion is why the EU decided to take BPA out of everything that touches food. It's a reason to lower your exposure, calmly, not to panic about the cans in your cupboard.
 
@@ -62,7 +62,7 @@ Step by step, yes:
 
 ## BPA-free: what it means
 
-A BPA-free bottle or box is made without bisphenol A. But some makers replaced it with a close cousin, such as bisphenol S (BPS). The EU now classes BPS as a substance that may harm reproduction, and its 2024 rules cover such bisphenols too: they're banned in food contact materials unless EFSA assesses and authorises a use. Uses already on the market can continue while an application for them is assessed.
+A BPA-free bottle or box is made without bisphenol A. But some makers replaced it with a close cousin, such as bisphenol S (BPS). The EU now classes BPS as a substance that may harm reproduction, and its 2024 rules cover such bisphenols too: they're banned in food contact materials unless EFSA assesses a use and the Commission authorises it. Uses already on the market can continue while an application for them is assessed.
 
 So BPA-free is a good sign, not a guarantee of no bisphenols at all. Glass, stainless steel and ceramic avoid the question entirely.
 

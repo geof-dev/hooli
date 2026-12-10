@@ -24,7 +24,7 @@ faq:
   - q: "Are parabens banned in the EU?"
     a: "Five are: isopropylparaben, isobutylparaben, phenylparaben, benzylparaben and pentylparaben, since 2014. Methylparaben, ethylparaben, propylparaben and butylparaben are allowed within limits."
   - q: "Are parabens bad for you?"
-    a: "The EU's scientific committee has found the parabens still allowed safe at their limits, though for butylparaben it asked for more data on young children. Propylparaben and butylparaben were studied for weak oestrogen-like effects, which is why they're capped at 0.14% together and kept out of leave-on products for a baby's nappy area."
+    a: "The EU's scientific committee has found the parabens still allowed safe at their limits. For children, it said in 2025 that butylparaben needs lower limits in some products, mostly those left on the skin, and the EU is preparing them."
   - q: "Do parabens cause breast cancer?"
     a: "Cancer Research UK says there's no reliable evidence that parabens cause breast cancer in people. The worry came from studies in rats in which parabens acted a little like oestrogen."
   - q: "Should I avoid parabens while pregnant?"
@@ -65,7 +65,9 @@ Methylparaben and ethylparaben stay allowed, up to 0.4% each. The EU's Scientifi
 
 Parabens have been studied for weak oestrogen-like effects. In Hooli's facts card, propylparaben's effect comes from lab studies, in cells, and butylparaben's from animal studies. Neither proves an effect on you at the amounts in a product.
 
-The SCCS has looked at both again. In 2021 it concluded that propylparaben is safe up to 0.14%. In 2023 it reached the same conclusion for butylparaben in adults, but said it couldn't rule out concerns for young children, for lack of data on how much they're exposed to.
+The SCCS has looked at both again. In 2021 it concluded that propylparaben is safe up to 0.14%. In 2023 it reached the same conclusion for butylparaben in adults, but couldn't rule out concerns for children, for lack of data. With that data, it concluded in 2025 that lower amounts would be safe for children: 0.002% in leave-on products and 0.092% in oral care. The EU is preparing those limits for products made for children under ten.
+
+In 2020 the EU also identified butylparaben as a substance of very high concern for its endocrine-disrupting properties.
 
 What about breast cancer? Cancer Research UK says there's no reliable evidence that parabens cause it. The worry came from studies in rats in which parabens acted a little like oestrogen.
 
@@ -90,7 +92,7 @@ When you scan a product, Hooli reads its ingredient list:
 - **A banned paraben** is tagged "Better to swap": "Banned in EU cosmetics since 2014, because its safety could not be shown. A product sold in the EU today shouldn't contain it."
 - **Methylparaben and ethylparaben** are shown simply as preservatives: Hooli's own notes don't point them out.
 
-In the scan's Hormones tab, Hooli shows which hormones each ingredient was studied for, and how: lab studies, animal studies or studies in people. As the app puts it: "Lab studies show an effect on cells, animal studies on animals: neither proves an effect on you at the amounts in a product. Legal limits are set so a product is safe as sold."
+In a scan's Ingredients tab, under "Hormones studied", Hooli shows which hormones each ingredient was studied for, and how: lab studies, animal studies or studies in people. As the app puts it: "Lab studies show an effect on cells, animal studies on animals: neither proves an effect on you at the amounts in a product. Legal limits are set so a product is safe as sold."
 
 ## Sources
 
@@ -98,5 +100,8 @@ In the scan's Hormones tab, Hooli shows which hormones each ingredient was studi
 - Commission Regulation (EU) No 1004/2014, on propylparaben, butylparaben, methylparaben and ethylparaben.
 - SCCS opinion on propylparaben (2021).
 - SCCS opinion on butylparaben (2023).
+- SCCS opinion on butylparaben, children's exposure (2025).
+- European Commission, draft regulation with limits for butylparaben in children's cosmetics (2026).
+- ECHA, butylparaben identified as a substance of very high concern for its endocrine disrupting properties (2020).
 - SCCS opinion on methylparaben (2023).
 - Cancer Research UK, *Cosmetics, toiletries and cancer* (reviewed 2024).

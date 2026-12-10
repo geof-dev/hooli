@@ -21,10 +21,13 @@ labels:
   octocrylene: "Octocrylene"
   octinoxate: "Octinoxate (ethylhexyl methoxycinnamate)"
   4-mbc: "4-MBC (4-methylbenzylidene camphor)"
+facts:
+  homosalate:
+    why: "A UV filter reviewed for hormonal effects. Since 2025 the EU allows it only in face products, in a lower amount."
 related: [conditions/pregnancy, ingredients/retinol, ingredients/parabens]
 faq:
   - q: "Which sunscreen ingredients are endocrine disruptors?"
-    a: "Several were reviewed in the EU for hormonal effects. 4-MBC is now banned, because the EU's scientific committee found sufficient evidence that it may act on the thyroid and oestrogen. Benzophenone-3, homosalate and octocrylene are allowed in lower amounts, and octinoxate is still allowed."
+    a: "Several were reviewed in the EU for hormonal effects. 4-MBC is now banned, because the EU's scientific committee found sufficient evidence that it may act on the thyroid and oestrogen. The others are still allowed, some only in lower amounts."
   - q: "Should I stop wearing sunscreen?"
     a: "No. Sun protection matters. If you'd rather avoid the filters studied for hormonal effects, choose a mineral sunscreen with zinc oxide or titanium dioxide, and keep using it."
   - q: "Is mineral sunscreen better?"

@@ -38,7 +38,7 @@ Le BPA agit un peu comme un œstrogène dans l’organisme. En 2017, l’UE l’
 
 En 2023, l’Autorité européenne de sécurité des aliments (EFSA) a terminé une longue réévaluation du BPA. Elle a fixé une nouvelle dose journalière tolérable de 0,2 nanogramme par kilo de poids corporel, 20 000 fois plus basse que la limite provisoire qu’elle avait fixée en 2015.
 
-L’EFSA a jugé le système immunitaire le plus sensible au BPA, d’après des études sur l’animal. À des doses proches, elle a aussi observé des effets sur le métabolisme, la reproduction et le développement. Comparée aux estimations de ce que l’on absorbe par l’alimentation, l’exposition dépassait cette nouvelle limite dans toutes les tranches d’âge : l’EFSA a donc conclu à un problème de santé.
+L’EFSA a jugé le système immunitaire le plus sensible au BPA, d’après des études sur l’animal. À des doses proches, elle a aussi observé des effets sur le métabolisme, la reproduction et le développement. En estimant ce que l’on absorbe par l’alimentation, l’EFSA a constaté que l’exposition dépassait cette nouvelle limite dans toutes les tranches d’âge, et a conclu à un problème de santé.
 
 En France, l’Anses était arrivée dès 2013 à une conclusion proche pour la femme enceinte : elle avait relevé un risque potentiel pour l’enfant à naître, concernant le développement de la glande mammaire, et désigné l’alimentation comme principale source d’exposition.
 
@@ -65,9 +65,9 @@ Vous ne trouverez pas le BPA sur une étiquette. Ce n’est pas un ingrédient d
 
 ## « Sans BPA » : ce que ça veut dire
 
-Une gourde ou une boîte « sans BPA » est fabriquée sans bisphénol A. Mais certains fabricants l’ont remplacé par un proche cousin, comme le bisphénol S (BPS). L’UE classe désormais le BPS parmi les substances qui peuvent nuire à la reproduction, et ses règles de 2024 couvrent aussi ces bisphénols : ils sont interdits dans les matériaux au contact des aliments, sauf si l’EFSA évalue et autorise un usage. Les usages déjà sur le marché peuvent continuer pendant l’examen d’une demande.
+Une gourde ou une boîte « sans BPA » est fabriquée sans bisphénol A. Mais certains fabricants l’ont remplacé par un proche cousin, comme le bisphénol S (BPS). L’UE classe désormais le BPS parmi les substances qui peuvent nuire à la reproduction, et ses règles de 2024 couvrent aussi ces bisphénols : ils sont interdits dans les matériaux au contact des aliments, sauf si la Commission autorise un usage après évaluation de l’EFSA. Les usages déjà sur le marché peuvent continuer pendant l’examen d’une demande.
 
-« Sans BPA » est donc un bon signe, pas la garantie d’aucun bisphénol. Le verre, l’inox et la céramique évitent la question.
+« Sans BPA » est donc un bon signe, pas la garantie qu’il n’y a aucun autre bisphénol. Le verre, l’inox et la céramique évitent la question.
 
 ## Comment réduire son exposition
 

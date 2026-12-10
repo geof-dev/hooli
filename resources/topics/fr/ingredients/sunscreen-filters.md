@@ -27,7 +27,7 @@ facts:
     why: "Un filtre UV examiné pour ses effets hormonaux. Depuis 2022, l’UE ne l’autorise qu’en plus petite quantité, et au-delà de 0,5 % l’étiquette doit le mentionner."
   homosalate:
     role: "Filtre UV"
-    why: "Un filtre UV examiné pour ses effets hormonaux. Depuis 2022, l’UE ne l’autorise que dans les produits pour le visage, en plus petite quantité."
+    why: "Un filtre UV examiné pour ses effets hormonaux. Depuis 2025, l’UE ne l’autorise que dans les produits pour le visage, en plus petite quantité."
   octocrylene:
     role: "Filtre UV"
     why: "Un filtre UV qui peut contenir des traces de benzophénone, une substance étudiée pour ses effets hormonaux. L’UE l’a limité en 2022."
@@ -40,7 +40,7 @@ facts:
 related: [conditions/pregnancy, ingredients/retinol, ingredients/parabens]
 faq:
   - q: "Quels filtres solaires sont des perturbateurs endocriniens ?"
-    a: "Plusieurs ont été examinés dans l’UE pour leurs effets hormonaux. Le 4-MBC est désormais interdit, car le comité scientifique européen a trouvé des preuves suffisantes qu’il peut agir sur la thyroïde et les œstrogènes. La benzophénone-3, l’homosalate et l’octocrylène sont autorisés en plus petite quantité, et l’octinoxate reste autorisé."
+    a: "Plusieurs ont été examinés dans l’UE pour leurs effets hormonaux. Le 4-MBC est désormais interdit, car le comité scientifique européen a trouvé des preuves suffisantes qu’il peut agir sur la thyroïde et les œstrogènes. Les autres restent autorisés, certains seulement en plus petite quantité."
   - q: "Faut-il arrêter la crème solaire ?"
     a: "Non. La protection solaire compte. Si vous préférez éviter les filtres étudiés pour leurs effets hormonaux, choisissez une crème solaire minérale, à l’oxyde de zinc ou au dioxyde de titane, et continuez à l’utiliser."
   - q: "La crème solaire minérale est-elle meilleure ?"

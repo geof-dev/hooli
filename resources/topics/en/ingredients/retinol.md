@@ -17,6 +17,9 @@ points:
 kb: [vitamin-a]
 labels:
   vitamin-a: "Vitamin A (retinol)"
+facts:
+  vitamin-a:
+    why: "Vitamin A, used against wrinkles. The EU set its first limits for it in cosmetics in 2024, lower in body lotions."
 related: [conditions/pregnancy, ingredients/sunscreen-filters, ingredients/parabens]
 faq:
   - q: "Has the EU banned retinol?"
@@ -26,7 +29,7 @@ faq:
   - q: "What does 'Contains Vitamin A. Consider your daily intake before use' mean?"
     a: "It's the warning the EU now requires on cosmetics with retinol, retinyl acetate or retinyl palmitate. It's meant for people who already get a lot of vitamin A, from food like liver or from supplements, so they keep their total in mind."
   - q: "Is retinol an endocrine disruptor?"
-    a: "No. Vitamin A isn't on the EU's list of cosmetic ingredients to assess for hormonal effects, and Hooli shows no hormone for it. Its limits are about the total amount of vitamin A people take in."
+    a: "The EU doesn't class it as one. Vitamin A isn't on its list of cosmetic ingredients to assess for hormonal effects, and Hooli shows no hormone for it. Its limits are about the total amount of vitamin A people take in."
 ---
 
 ## What is retinol?
@@ -58,7 +61,7 @@ The rules apply in two steps. Since 1 November 2025, no new product that breaks 
 
 Vitamin A is essential, but there's an upper limit to how much is good for you. We get it from food, liver above all, from supplements, and, in small amounts, through the skin from creams.
 
-In 2016, the EU's Scientific Committee on Consumer Safety (SCCS) found vitamin A safe in cosmetics, but noted that people's total intake could go over the upper limit set by the European Food Safety Authority. It revised its opinion in 2022: vitamin A is safe up to 0.05% retinol equivalent in body lotion and 0.3% in other products. Creams add only a little to the total, it said, but that little may matter for the 5% of people who already get the most vitamin A from food and supplements.
+In 2016, the EU's Scientific Committee on Consumer Safety (SCCS) found vitamin A safe in cosmetics, but noted that people's total intake could go over the upper limit set by the European Food Safety Authority. In its revised opinion of 2022, it found vitamin A safe at the amounts the EU then set as its limits. Creams add only a little to the total, it said, but that little may matter for the 5% of people who already get the most vitamin A from food and supplements.
 
 So the limits aren't about hormones: they keep the total amount of vitamin A people take in within safe bounds.
 

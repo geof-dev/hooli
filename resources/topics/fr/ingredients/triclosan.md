@@ -88,7 +88,7 @@ Quand vous scannez un produit, Hooli lit sa liste d’ingrédients :
 - **Le triclocarban** est classé « Bon à savoir » : un antibactérien étudié pour ses effets hormonaux, dont l’UE a resserré les limites en 2024.
 - **Si votre profil indique une maladie de la thyroïde**, les deux passent à « Mieux vaut remplacer », et le triclosan reçoit une note affichée en premier : c’est un ingrédient facile à remplacer.
 
-Hooli propose ensuite de meilleures alternatives dans la même catégorie, scannées par d’autres utilisateurs et notées pour vous. L’application est en anglais, en estonien et en russe.
+Hooli propose ensuite de meilleures alternatives dans la même catégorie, trouvées dans les bases ouvertes Open Beauty Facts et Open Food Facts et notées pour vous. L’application est en anglais, en estonien et en russe.
 
 ## Sources
 

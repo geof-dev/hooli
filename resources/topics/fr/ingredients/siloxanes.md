@@ -12,7 +12,7 @@ aliases: [siloxane, siloxanes, d4, d5, d6, cyclotétrasiloxane, cyclotetrasiloxa
 points:
   - "Les siloxanes sont des silicones. Trois d’entre eux, cycliques, le D4, le D5 et le D6, sont restreints dans l’UE, surtout parce qu’ils persistent et s’accumulent dans l’environnement."
   - "Le D4, ou cyclotétrasiloxane, est aussi classé dans l’UE comme susceptible de nuire à la fertilité. C’est celui que Hooli signale : « Mieux vaut remplacer »."
-  - "Depuis 2020, ils sont limités dans les cosmétiques rincés. À partir du 6 juin 2027, les cosmétiques sans rinçage ne pourront plus en contenir 0,1 % ou plus non plus."
+  - "Depuis 2020, le D4 et le D5 sont limités dans les cosmétiques rincés. À partir du 6 juin 2027, aucun cosmétique ne pourra contenir 0,1 % ou plus de D4, de D5 ou de D6."
   - "La diméthicone, le silicone le plus courant, est une autre molécule, et elle n’est pas restreinte."
 kb: [d4]
 labels:
@@ -28,7 +28,7 @@ faq:
   - q: "Le cyclopentasiloxane est-il interdit ?"
     a: "Il est en cours de retrait. Le cyclopentasiloxane (D5) est limité à moins de 0,1 % dans les cosmétiques rincés depuis 2020, et la même limite s’applique aux cosmétiques sans rinçage à partir du 6 juin 2027, parce qu’il persiste dans l’environnement."
   - q: "Les silicones sont-ils mauvais pour la santé ?"
-    a: "Hooli ne considère pas la plupart des silicones comme une préoccupation hormonale. Le D4 est l’exception qu’il signale. La diméthicone et les autres silicones linéaires ne sont pas restreints, et Hooli les présente simplement comme des silicones."
+    a: "Pour la plupart des silicones, Hooli ne voit pas de souci hormonal. Le D4 est l’exception qu’il signale. La diméthicone et les autres silicones linéaires ne sont pas restreints, et Hooli les présente simplement comme des silicones."
   - q: "Qu’est-ce que la cyclométhicone ?"
     a: "Un mélange de silicones cycliques, souvent du D4, du D5 et du D6. Comme l’UE limite chacun d’eux à 0,1 % dans tous les cosmétiques à partir du 6 juin 2027, la cyclométhicone est en train de disparaître des produits vendus dans l’UE."
 ---
@@ -52,7 +52,7 @@ Sur l’étiquette, ils apparaissent sous leur nom INCI :
 
 Tous trois persistent dans l’environnement et s’accumulent dans les êtres vivants. En 2018, l’UE a identifié le D4, le D5 et le D6 comme substances extrêmement préoccupantes pour cette raison.
 
-Le D4 pose une seconde question. Il est classé dans l’UE comme susceptible de nuire à la fertilité. Dans des études sur le rat, il a aussi montré un faible effet semblable à celui des œstrogènes : environ 600 000 fois plus faible que l’éthinylestradiol, l’œstrogène de la plupart des pilules combinées. C’est pourquoi la fiche de Hooli indique les œstrogènes, dans des études sur l’animal.
+Le D4 pose une seconde question. Il est classé dans l’UE comme susceptible de nuire à la fertilité. Dans des études sur le rat, il a aussi montré un faible effet semblable à celui des œstrogènes : au moins 600 000 fois plus faible que l’éthinylestradiol, l’œstrogène de la plupart des pilules combinées. C’est pourquoi la fiche de Hooli indique les œstrogènes, dans des études sur l’animal.
 
 Le D5 et le D6 ne sont pas classés ainsi. Leurs restrictions concernent l’environnement, pas vos hormones.
 
@@ -70,7 +70,7 @@ Ils sont restreints par étapes, dans le cadre du règlement européen REACH sur
 
 - **Depuis le 31 janvier 2020**, les cosmétiques rincés, comme le shampooing et le gel douche, ne peuvent plus contenir 0,1 % ou plus de D4 ou de D5.
 - **Depuis le 6 juin 2026**, le D4, le D5 et le D6 ne peuvent plus représenter 0,1 % ou plus de la plupart des autres produits grand public et professionnels.
-- **À partir du 6 juin 2027**, la même limite s’applique à tous les autres cosmétiques, dont les produits sans rinçage comme les crèmes, les antitranspirants et le maquillage.
+- **À partir du 6 juin 2027**, aucun cosmétique ne pourra contenir 0,1 % ou plus de l’un des trois : la limite s’étend aux produits sans rinçage, comme les crèmes, les antitranspirants et le maquillage, et au D6 dans les produits rincés.
 - **À partir de 2031**, elle s’applique aux dispositifs médicaux et aux médicaments, qui ont besoin de plus de temps pour changer.
 
 La limite compte le D4, le D5 et le D6 quelle que soit leur origine dans le produit, y compris sous forme de résidus dans d’autres silicones. Un produit vendu dans l’UE à partir de juin 2027 ne devrait donc pas en contenir au-delà, quoi que dise son étiquette.
@@ -86,16 +86,16 @@ La limite compte le D4, le D5 et le D6 quelle que soit leur origine dans le prod
 
 La diméthicone, le diméthiconol et l’amodiméthicone sont des silicones à longue chaîne. Ces règles ne les restreignent pas, seulement le D4, le D5 ou le D6 qu’ils contiendraient au-delà de la limite. Ils ne figurent pas parmi les ingrédients que Hooli signale.
 
-Si vous préférez éviter les silicones pour d’autres raisons, comme l’effet sur vos cheveux ou votre peau, c’est une affaire de goût : Hooli ne les considère pas comme une préoccupation hormonale.
+Si vous préférez éviter les silicones pour d’autres raisons, comme l’effet sur vos cheveux ou votre peau, c’est une affaire de goût : Hooli n’y voit pas de souci hormonal.
 
 ## Ce que Hooli affiche quand vous scannez
 
 Quand vous scannez un produit, Hooli lit sa liste d’ingrédients :
 
 - **Le cyclotétrasiloxane (D4)** est classé « Mieux vaut remplacer », avec une note : un silicone classé dans l’UE comme susceptible de nuire à la fertilité, et restreint dans les cosmétiques.
-- **Le cyclopentasiloxane, la cyclométhicone, la diméthicone** et les autres silicones courants apparaissent comme des silicones qui lissent, sans préoccupation hormonale.
+- **Le cyclopentasiloxane, la cyclométhicone, la diméthicone** et les autres silicones courants apparaissent comme des silicones qui lissent, sans souci hormonal.
 
-Hooli propose ensuite de meilleures alternatives dans la même catégorie, scannées par d’autres utilisateurs et notées pour vous. L’application est en anglais, en estonien et en russe. Notre [liste des ingrédients](/fr/ingredients) présente les autres ingrédients que Hooli signale.
+Hooli propose ensuite de meilleures alternatives dans la même catégorie, trouvées dans les bases ouvertes Open Beauty Facts et Open Food Facts et notées pour vous. L’application est en anglais, en estonien et en russe. Notre [liste des ingrédients](/fr/ingredients) présente les autres ingrédients que Hooli signale.
 
 ## Sources
 

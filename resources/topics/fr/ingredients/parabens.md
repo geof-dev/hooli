@@ -34,7 +34,7 @@ faq:
   - q: "Les parabènes sont-ils interdits dans l’UE ?"
     a: "Cinq le sont, depuis 2014 : l’isopropylparabène, l’isobutylparabène, le phénylparabène, le benzylparabène et le pentylparabène. Le méthylparabène, l’éthylparabène, le propylparabène et le butylparabène sont autorisés, dans certaines limites."
   - q: "Les parabènes sont-ils mauvais pour la santé ?"
-    a: "Le comité scientifique européen a jugé sûrs, à leurs limites, les parabènes encore autorisés, même s’il a demandé plus de données sur les jeunes enfants pour le butylparabène. Le propylparabène et le butylparabène ont été étudiés pour de faibles effets semblables à ceux des œstrogènes : c’est pourquoi ils sont limités à 0,14 % à eux deux, et exclus des produits sans rinçage pour le siège des bébés."
+    a: "Le comité scientifique européen a jugé sûrs, à leurs limites, les parabènes encore autorisés. Pour les enfants, il a estimé en 2025 que le butylparabène devait être davantage limité dans certains produits, surtout sans rinçage, et l’UE prépare ces limites."
   - q: "Les parabènes causent-ils le cancer du sein ?"
     a: "Cancer Research UK, l’organisme britannique de recherche sur le cancer, indique qu’aucune preuve fiable ne montre que les parabènes causent le cancer du sein. L’inquiétude venait d’études sur le rat, où les parabènes agissaient un peu comme des œstrogènes."
   - q: "Faut-il éviter les parabènes pendant la grossesse ?"
@@ -75,7 +75,9 @@ Le méthylparabène et l’éthylparabène restent autorisés, jusqu’à 0,4 %
 
 Les parabènes ont été étudiés pour de faibles effets semblables à ceux des œstrogènes. Dans la fiche de Hooli, l’effet du propylparabène vient d’études en laboratoire, sur des cellules, et celui du butylparabène d’études sur l’animal. Ni l’un ni l’autre ne prouve un effet sur vous aux doses présentes dans un produit.
 
-Le CSSC les a réexaminés tous les deux. En 2021, il a conclu que le propylparabène est sûr jusqu’à 0,14 %. En 2023, il a conclu de même pour le butylparabène chez l’adulte, mais a indiqué ne pas pouvoir exclure un risque chez les jeunes enfants, faute de données sur leur exposition.
+Le CSSC les a réexaminés tous les deux. En 2021, il a conclu que le propylparabène est sûr jusqu’à 0,14 %. En 2023, il a conclu de même pour le butylparabène chez l’adulte, mais a indiqué ne pas pouvoir exclure un risque chez l’enfant, faute de données. Une fois ces données fournies, il a conclu en 2025 que des quantités plus faibles seraient sûres pour les enfants : 0,002 % dans les produits sans rinçage et 0,092 % dans les produits d’hygiène bucco-dentaire. L’UE prépare ces limites pour les produits destinés aux enfants de moins de dix ans.
+
+En 2020, l’UE a aussi identifié le butylparabène comme substance extrêmement préoccupante pour ses propriétés de perturbateur endocrinien.
 
 Et le cancer du sein ? Cancer Research UK, l’organisme britannique de recherche sur le cancer, indique qu’aucune preuve fiable ne montre que les parabènes le causent. L’inquiétude venait d’études sur le rat, où les parabènes agissaient un peu comme des œstrogènes.
 
@@ -100,7 +102,7 @@ Quand vous scannez un produit, Hooli lit sa liste d’ingrédients :
 - **Un parabène interdit** est classé « Mieux vaut remplacer » : un produit vendu aujourd’hui dans l’UE ne devrait pas en contenir.
 - **Le méthylparabène et l’éthylparabène** apparaissent simplement comme des conservateurs : les notes de Hooli ne les signalent pas.
 
-Dans l’onglet Hormones d’un scan, Hooli montre pour quelles hormones chaque ingrédient a été étudié, et comment : études en laboratoire, sur l’animal ou chez l’humain. Comme le dit l’application, un effet sur des cellules ou sur des animaux ne prouve pas un effet sur vous aux doses présentes dans un produit, et les limites légales sont fixées pour qu’un produit soit sûr tel qu’il est vendu. L’application est en anglais, en estonien et en russe.
+Dans l’onglet Ingredients d’un scan, sous « Hormones studied », Hooli montre pour quelles hormones chaque ingrédient a été étudié, et comment : études en laboratoire, sur l’animal ou chez l’humain. Comme le dit l’application, un effet sur des cellules ou sur des animaux ne prouve pas un effet sur vous aux doses présentes dans un produit, et les limites légales sont fixées pour qu’un produit soit sûr tel qu’il est vendu. L’application est en anglais, en estonien et en russe.
 
 ## Sources
 
@@ -108,5 +110,8 @@ Dans l’onglet Hormones d’un scan, Hooli montre pour quelles hormones chaque 
 - Commission Regulation (EU) No 1004/2014 : règlement (UE) n° 1004/2014 de la Commission, sur le propylparabène, le butylparabène, le méthylparabène et l’éthylparabène.
 - SCCS opinion on propylparaben (2021) : avis du CSSC sur le propylparabène.
 - Avis du CSSC sur le butylparabène (2023).
+- Avis du CSSC sur le butylparabène, exposition des enfants (2025).
+- Commission européenne, projet de règlement limitant le butylparabène dans les cosmétiques pour enfants (2026).
+- ECHA, identification du butylparabène comme substance extrêmement préoccupante pour ses propriétés de perturbation endocrinienne (2020).
 - Avis du CSSC sur le méthylparabène (2023).
 - Cancer Research UK, *Cosmetics, toiletries and cancer* (mis à jour en 2024).

@@ -12,7 +12,7 @@ aliases: [siloxane, siloxanes, d4, d5, d6, cyclotetrasiloxane, octamethylcyclote
 points:
   - "Siloxanes are silicones. Three cyclic ones, D4, D5 and D6, are restricted in the EU, mostly because they persist and build up in the environment."
   - "D4, cyclotetrasiloxane, is also classed in the EU as suspected of harming fertility. It's the one Hooli points out, as better to swap."
-  - "Since 2020 they've been limited in rinse-off cosmetics. From 6 June 2027, leave-on cosmetics can't contain 0.1% or more of any of them either."
+  - "Since 2020, D4 and D5 have been limited in rinse-off cosmetics. From 6 June 2027, no cosmetic can contain 0.1% or more of D4, D5 or D6."
   - "Dimethicone, the most common silicone, is a different molecule and isn't restricted."
 kb: [d4]
 labels:
@@ -48,7 +48,7 @@ On a label, they appear under their INCI names:
 
 All three persist in the environment and build up in living things. In 2018 the EU identified D4, D5 and D6 as substances of very high concern for that reason.
 
-D4 has a second concern. It's classed in the EU as suspected of harming fertility. In studies in rats, D4 also had a weak oestrogen-like effect: about 600,000 times weaker than ethinylestradiol, the oestrogen in most combined pills. That's why Hooli's facts card shows oestrogen, in animal studies.
+D4 has a second concern. It's classed in the EU as suspected of harming fertility. In studies in rats, D4 also had a weak oestrogen-like effect: at least 600,000 times weaker than ethinylestradiol, the oestrogen in most combined pills. That's why Hooli's facts card shows oestrogen, in animal studies.
 
 D5 and D6 aren't classed that way. Their restrictions are about the environment, not your hormones.
 
@@ -66,7 +66,7 @@ They're being restricted in steps, under the EU's REACH rules on chemicals:
 
 - **Since 31 January 2020**, rinse-off cosmetics, like shampoo and shower gel, can't contain 0.1% or more of D4 or D5.
 - **Since 6 June 2026**, D4, D5 and D6 can't make up 0.1% or more of most other consumer and professional products.
-- **From 6 June 2027**, the same limit applies to all other cosmetics, including leave-on products like creams, antiperspirants and make-up.
+- **From 6 June 2027**, no cosmetic can contain 0.1% or more of any of the three: the limit extends to leave-on products, like creams, antiperspirants and make-up, and to D6 in rinse-off ones.
 - **From 2031**, it applies to medical devices and medicines, which need longer to change.
 
 The limit counts D4, D5 and D6 however they got into a product, including as leftovers in other silicones. So a product sold in the EU from June 2027 shouldn't contain them above that level, whatever its label says.
@@ -91,7 +91,7 @@ When you scan a product, Hooli reads its ingredient list:
 - **Cyclotetrasiloxane (D4)** is tagged "Better to swap": "A silicone classed in the EU as suspected of harming fertility, and restricted in cosmetics."
 - **Cyclopentasiloxane, cyclomethicone, dimethicone** and the other common silicones are shown as "Silicone, smooths", with no hormonal concern.
 
-Hooli then suggests better swaps in the same category, scanned by other people and scored for you. Our [ingredients list](/ingredients) covers the other ingredients Hooli points out.
+Hooli then suggests better swaps in the same category, found in the open databases Open Beauty Facts and Open Food Facts and scored for you. Our [ingredients list](/ingredients) covers the other ingredients Hooli points out.
 
 ## Sources
 

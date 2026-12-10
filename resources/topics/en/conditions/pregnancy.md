@@ -19,6 +19,9 @@ labels:
   benzophenone-3: "Benzophenone-3 (oxybenzone)"
   caffeine: "Caffeine"
   nsaid: "Ibuprofen and other NSAIDs"
+facts:
+  vitamin-a:
+    why: "Vitamin A, used against wrinkles. The EU set its first limits for it in cosmetics in 2024, lower in body lotions."
 related: [conditions/thyroid, medicines/levothyroxine, conditions/pcos, conditions/endometriosis]
 faq:
   - q: "Can I use retinol while pregnant?"
