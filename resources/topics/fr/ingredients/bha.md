@@ -22,18 +22,18 @@ facts:
 related: [ingredients/parabens, ingredients/retinol, ingredients/sunscreen-filters]
 faq:
   - q: "Le BHA de mon exfoliant est-il le même que celui des aliments ?"
-    a: "Non. Le BHA d’un exfoliant est un acide bêta-hydroxylé, presque toujours l’acide salicylique, noté Salicylic Acid sur l’étiquette. Celui des aliments est le butylhydroxyanisole, l’E 320, un antioxydant. Ils n’ont que trois lettres en commun."
+    a: "Non. Le BHA d’un exfoliant est un acide bêta-hydroxylé, presque toujours l’acide salicylique, noté Salicylic Acid sur l’étiquette. Celui des aliments est le butylhydroxyanisole, l’E 320, un antioxydant. Ce sont deux substances différentes."
   - q: "Le BHA est-il interdit en Europe ?"
     a: "Non. L’E 320 est un additif alimentaire autorisé dans l’UE, avec une limite pour chaque type d’aliment. Il est aussi autorisé dans les cosmétiques, où un projet de règlement européen le limiterait à 0,07 %."
   - q: "Le BHA est-il un perturbateur endocrinien ?"
     a: "Il a été étudié pour cela, et la question n’est pas tranchée. En mars 2026, le comité scientifique européen a estimé que les données n’étaient pas assez solides pour indiquer clairement que le BHA agit sur les hormones."
   - q: "Le BHA est-il cancérogène ?"
-    a: "À fortes doses, il a provoqué des tumeurs chez des rongeurs, dans une partie de l’estomac que l’être humain n’a pas : dans les années 1980, l’agence de l’OMS sur le cancer l’a donc classé cancérogène possible. En 2003, elle a jugé que cela nous concernait sans doute peu. Une grande étude néerlandaise n’a pas trouvé de lien entre les quantités habituelles dans l’alimentation et le cancer de l’estomac, et en 2026 le comité scientifique européen n’y a pas vu de problème dans les cosmétiques."
+    a: "À fortes doses, il a provoqué des tumeurs chez des rongeurs, dans une partie de l’estomac que l’être humain n’a pas. L’agence de l’OMS sur le cancer le classe donc depuis les années 1980 parmi les cancérogènes possibles, et les États-Unis parmi les substances « raisonnablement suspectées » de l’être. En 2003, l’agence a estimé que ces tumeurs avaient sans doute peu de portée pour l’être humain. Une grande étude néerlandaise n’a pas trouvé de lien entre les quantités habituelles dans l’alimentation et le cancer de l’estomac, et en 2026 le comité scientifique européen n’y a pas vu de problème dans les cosmétiques."
 ---
 
 ## BHA : de quel ingrédient parle-t-on ?
 
-Deux ingrédients portent les mêmes trois lettres, et n’ont rien à voir :
+Deux ingrédients portent les mêmes trois lettres, mais ce n’est pas la même chose :
 
 | | Le BHA antioxydant | Le BHA exfoliant |
 |---|---|---|
@@ -42,7 +42,7 @@ Deux ingrédients portent les mêmes trois lettres, et n’ont rien à voir :
 | À quoi il sert | Empêche les graisses de rancir | Lisse la peau et désobstrue les pores |
 | Dans Hooli | Bon à savoir | Absent des notes de Hooli |
 
-Si un sérum ou une lotion affiche « 2 % BHA » ou « AHA + BHA », il s’agit de l’exfoliant. L’acide salicylique a ses propres limites dans l’UE, jusqu’à 2 % dans la plupart des cosmétiques. Le comité scientifique européen pour la sécurité des consommateurs (CSSC) l’étudie à part : en 2023 pour les adultes, en 2025 pour les enfants.
+Si un sérum ou une lotion affiche « 2 % BHA » ou « AHA + BHA », il s’agit de l’exfoliant. L’acide salicylique figurait lui aussi sur la liste européenne de 2019 des ingrédients à évaluer pour leurs effets sur les hormones, et le comité scientifique européen pour la sécurité des consommateurs (CSSC) l’a étudié à part. En 2023, il l’a jugé sûr pour les adultes dans les limites de l’UE, jusqu’à 2 % dans la plupart des cosmétiques, sans effet nocif démontré par voie hormonale, tout en demandant d’autres études. En 2025, il a jugé ces doses trop élevées pour les enfants qui utilisent plusieurs produits qui en contiennent.
 
 Le reste de cette page parle de l’antioxydant.
 
@@ -57,12 +57,12 @@ En mars 2026, le CSSC a tout repassé en revue. Sa conclusion : les données ne
 
 C’est pourquoi la fiche de Hooli indique les œstrogènes, dans des études en laboratoire : le premier de ses trois niveaux de preuve. Un effet sur des cellules ne prouve pas un effet sur vous aux doses présentes dans un produit.
 
-## Le BHA dans les cosmétiques : la nouvelle limite européenne
+## Le BHA dans les cosmétiques : la limite que l’UE prépare
 
-Jusqu’ici, le règlement européen sur les cosmétiques n’avait aucune règle propre au BHA. Cela va changer :
+Le règlement européen sur les cosmétiques n’a pas encore de règle propre au BHA. L’UE en prépare une :
 
 - **Mars 2026** : le CSSC juge le BHA sûr jusqu’à 0,07 % dans les produits appliqués sur la peau, rincés ou non. Son avis ne porte ni sur les dentifrices et bains de bouche, ni sur les produits qu’on peut inhaler, comme les sprays.
-- **Septembre 2026** : la Commission transmet au Conseil un projet de règlement qui fait de 0,07 % la limite légale, et exclut le BHA des produits pour la bouche et de ceux qui peuvent être inhalés. Les nouveaux produits auraient un an pour s’y conformer après son entrée en vigueur, et ceux déjà en rayon deux ans.
+- **Septembre 2026** : la Commission transmet au Conseil un projet de règlement qui ferait de 0,07 % la limite légale, et exclurait le BHA des produits pour la bouche et de ceux qui peuvent être inhalés. Les nouveaux produits auraient un an pour s’y conformer après son entrée en vigueur, et ceux déjà en rayon deux ans.
 
 Au moment où nous écrivons cette page, en décembre 2026, ce règlement n’est pas encore adopté.
 
@@ -78,22 +78,22 @@ Dans les aliments, le BHA empêche les graisses de rancir. L’UE ne l’autoris
 - fruits à coque et pâtes à tartiner aux fruits à coque, viande séchée
 - chewing-gums et compléments alimentaires
 
-Pour la plupart, la limite est de 200 milligrammes par kilo, parfois calculée sur la matière grasse seule. En 2011, l’Autorité européenne de sécurité des aliments (EFSA) a fixé une dose journalière acceptable de 1 milligramme par kilo de poids corporel, le double de la précédente, et constaté que nous en consommons en général moins.
+Pour la plupart, la limite est de 200 milligrammes par kilo, parfois calculée sur la matière grasse seule. En 2011, l’Autorité européenne de sécurité des aliments (EFSA) a fixé une dose journalière acceptable de 1 milligramme par kilo de poids corporel, le double de la précédente, et constaté que les additifs alimentaires nous en apportent en général moins. En 2012, en comptant aussi les emballages, son estimation, très prudente, dépassait cette dose pour la plupart des groupes de population.
 
 ## BHA et BHT : quelle différence ?
 
-Le BHT (butylhydroxytoluène, E 321) est un proche parent, utilisé de la même façon. Dans les cosmétiques, l’UE lui a fixé ses propres limites depuis 2023 : 0,8 % dans la plupart des produits, moins dans les dentifrices et les bains de bouche. Hooli le présente simplement comme un antioxydant.
+Le BHT (butylhydroxytoluène, E 321) est un proche parent, utilisé de la même façon. Dans les cosmétiques, l’UE lui a fixé ses propres limites depuis 2023 : 0,8 % dans la plupart des produits, moins dans les dentifrices et les bains de bouche. Les notes de Hooli le présentent simplement comme un antioxydant.
 
 ## Comment éviter le BHA, si vous préférez
 
 1. **Dans les aliments**, cherchez « BHA » ou « E 320 » dans la liste d’ingrédients des produits qui se gardent longtemps : soupes en sachet, biscuits apéritifs, chewing-gums.
 2. **Dans les cosmétiques**, cherchez « BHA » dans la liste d’ingrédients, et non sur le devant du flacon.
-3. **Gardez votre exfoliant.** L’acide salicylique n’est pas l’ingrédient dont parle cette page.
+3. **Votre exfoliant, c’est autre chose.** Son acide salicylique n’est pas l’ingrédient dont parle cette page.
 4. **Remplacez au fur et à mesure.** Rien ne presse.
 
 ## Ce que Hooli affiche quand vous scannez
 
-Hooli cherche le BHA dans les aliments comme dans les cosmétiques, et le classe « Bon à savoir » : un antioxydant inscrit en 2019 sur la liste européenne des ingrédients à évaluer pour leurs effets hormonaux. L’onglet des ingrédients le montre aussi à côté des œstrogènes, avec le niveau de preuve. L’application est en anglais, en estonien et en russe.
+Hooli cherche le BHA dans les aliments comme dans les cosmétiques, et le classe « Bon à savoir » : un antioxydant inscrit en 2019 sur la liste européenne des ingrédients à évaluer pour leurs effets hormonaux. L’onglet « Ingredients », sous « Hormones studied », le montre aussi à côté des œstrogènes, avec le niveau de preuve. L’application est en anglais, en estonien et en russe.
 
 ## Sources
 
@@ -102,6 +102,6 @@ Hooli cherche le BHA dans les aliments comme dans les cosmétiques, et le classe
 - Projet de règlement de la Commission modifiant le règlement (CE) n° 1223/2009, document du Conseil 13462/26 (septembre 2026).
 - Règlement (UE) 2018/1481 de la Commission, sur l’E 320 et d’autres antioxydants alimentaires.
 - EFSA, réévaluation du butylhydroxyanisole, BHA (E 320), comme additif alimentaire (2011).
+- EFSA, déclaration sur l’exposition au BHA (E 320) (2012).
 - Règlement (UE) 2022/2195 de la Commission, sur le butylhydroxytoluène (BHT).
 - Avis du CSSC sur l’acide salicylique (2023, 2025).
-- FDA, réexamen du BHA (2026).

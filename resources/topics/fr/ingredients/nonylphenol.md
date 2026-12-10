@@ -24,7 +24,7 @@ faq:
   - q: "Le nonylphénol est-il interdit ?"
     a: "En grande partie. Depuis 2005, l’UE l’exclut des produits ménagers, des cosmétiques et de la fabrication des textiles, à partir de 0,1 %. Depuis février 2021, les vêtements neufs et autres textiles lavables ne peuvent pas contenir 0,01 % ou plus d’éthoxylates de nonylphénol."
   - q: "Y a-t-il du nonylphénol dans les vêtements ?"
-    a: "Il peut y rester des traces de ses éthoxylates, utilisés pour laver et teindre le tissu dans des usines hors de l’UE. L’UE les limite dans tout ce qui se vend neuf. Les vêtements d’occasion ont en général été lavés assez souvent pour n’en plus contenir."
+    a: "Il peut y rester des traces de ses éthoxylates, utilisés pour laver et teindre le tissu dans des usines hors de l’UE. L’UE les limite dans tout ce qui se vend neuf. Les vêtements d’occasion ont en général été lavés plusieurs fois : il n’en reste que très peu, ou plus du tout."
   - q: "Y a-t-il du nonylphénol dans l’eau du robinet ?"
     a: "En 2022, l’UE l’a inscrit sur sa première liste de vigilance pour l’eau potable, avec une valeur indicative de 300 nanogrammes par litre. Cette liste vise les substances préoccupantes que les pays doivent rechercher."
   - q: "Le nonoxynol-9 est-il un nonylphénol ?"
@@ -39,7 +39,7 @@ Les NPE partent avec les eaux usées, où ils se transforment en nonylphénol. L
 
 ## Pourquoi parle-t-on de perturbateur endocrinien ?
 
-Parce que le nonylphénol peut agir comme les œstrogènes. En 2012, les experts des pays de l’UE, réunis à l’Agence européenne des produits chimiques (ECHA), ont reconnu l’une de ses formes, le 4-nonylphénol, comme perturbateur endocrinien pour l’environnement, surtout d’après des études sur les poissons. Il est devenu ce jour-là une « substance extrêmement préoccupante ».
+Parce que le nonylphénol peut agir comme les œstrogènes. En 2012, les experts des pays de l’UE, réunis à l’Agence européenne des produits chimiques (ECHA), ont reconnu l’une de ses formes, le 4-nonylphénol, comme perturbateur endocrinien pour l’environnement, surtout d’après des études sur les poissons. Il est ainsi devenu une « substance extrêmement préoccupante ».
 
 Chez l’humain, on en sait moins. La fiche de Hooli indique les œstrogènes, dans des études sur l’animal : c’est une preuve de ce que le nonylphénol peut faire, pas d’un effet sur vous.
 
@@ -64,7 +64,7 @@ Une seule exception, voulue : les spermicides, dont certains agissent grâce au
 Presque partout où vous pourriez le croiser :
 
 - **Depuis janvier 2005**, le nonylphénol et les NPE ne peuvent pas atteindre 0,1 % dans les produits ménagers, les cosmétiques et les autres produits d’hygiène, ni servir à fabriquer des textiles, du cuir ou du papier, à quelques exceptions près.
-- **Depuis le 3 février 2021**, les NPE ne peuvent pas atteindre 0,01 % dans un textile lavable, importé ou non : vêtements, draps, serviettes, rideaux. Les textiles d’occasion, et les neufs faits uniquement de fibres recyclées, en sont dispensés.
+- **Depuis le 3 février 2021**, les NPE ne peuvent pas atteindre 0,01 % dans un textile lavable, importé ou non : vêtements, draps, serviettes, rideaux. Les textiles d’occasion, et les neufs faits uniquement de textiles recyclés, sans NPE, en sont dispensés.
 - **Dans l’industrie**, les NPE font partie des substances qui demandent une autorisation européenne.
 
 La règle de 2021 compte surtout pour les importations. Les usines textiles de l’UE étaient déjà soumises à celle de 2005, mais laver des vêtements importés continuait d’envoyer des NPE dans les rivières d’Europe.
@@ -73,12 +73,12 @@ La règle de 2021 compte surtout pour les importations. Les usines textiles de l
 
 1. **Achetez des produits ménagers destinés à l’Europe.** Méfiez-vous de ceux qu’on vous expédie directement d’ailleurs : ils ne suivent pas toujours les règles de l’UE.
 2. **De même pour les vêtements.** Une marque ou une boutique établie dans l’UE doit respecter la limite.
-3. **Achetez d’occasion.** C’est le plus simple : ces vêtements ont en général été lavés de nombreuses fois, et c’est pour cela que l’UE les a dispensés de la règle.
+3. **Achetez d’occasion.** C’est le plus simple : ces vêtements ont en général été lavés plusieurs fois, et c’est pour cela que l’UE les a dispensés de la règle.
 4. **Ne vous inquiétez pas pour le shampooing ou la crème achetés dans l’UE** : les règles en écartent le nonylphénol.
 
 ## Ce que Hooli affiche quand vous scannez
 
-Hooli cherche le nonylphénol et ses éthoxylates dans les produits de la maison, comme les lessives et les nettoyants, et les classe « Mieux vaut remplacer » : un perturbateur endocrinien, restreint dans l’UE dans les détergents et les textiles. Dans un produit européen, vous ne devriez pas le voir apparaître. L’application est en anglais, en estonien et en russe.
+Hooli cherche le mot « nonylphenol » dans les produits de la maison, comme les lessives et les nettoyants, et le classe « Mieux vaut remplacer » : un perturbateur endocrinien, restreint dans l’UE dans les détergents et les textiles. Ses notes ne couvrent ni le nom Nonoxynol, ni les cosmétiques : pour un cosmétique acheté hors de l’UE, lisez vous-même l’étiquette. L’application est en anglais, en estonien et en russe.
 
 Un vêtement n’a pas de liste d’ingrédients : rien à scanner, donc. Pour savoir quoi d’autre regarder chez vous, lisez notre [guide des perturbateurs endocriniens](/fr/guides/perturbateurs-endocriniens).
 

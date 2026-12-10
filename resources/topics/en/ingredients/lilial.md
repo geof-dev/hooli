@@ -13,7 +13,7 @@ points:
   - "Lilial is a synthetic floral fragrance. On a label, it's called Butylphenyl Methylpropional."
   - "It has been banned in EU cosmetics since 1 March 2022, because it may harm fertility. Great Britain followed in December 2022."
   - "It can still turn up in older perfumes, creams and shampoos, and in some products sold today against the rules."
-  - "The ban is about fertility, not hormones. If you find it, Hooli's tag is better to swap."
+  - "The ban is about fertility. For hormones it's less clear: the EU's scientific committee couldn't rule out an effect. Hooli's tag is Better to swap."
 kb: [lilial]
 related: [ingredients/phthalates, conditions/pregnancy, ingredients/siloxanes]
 faq:
@@ -35,7 +35,7 @@ Lilial was its trade name. On a cosmetic, it's written **Butylphenyl Methylpropi
 
 ## Why was lilial banned?
 
-Because of fertility. In several animal studies, lilial affected the male reproductive system, in rats more than in mice or dogs. That was enough for the EU to class it as a substance that may harm fertility.
+Because of fertility. In several animal studies, lilial affected the male reproductive system, in rats more than in mice or dogs, at doses far higher than cosmetics give you. That was enough for the EU to class it as a substance that may harm fertility.
 
 EU law then does the rest: a substance in that class is banned from cosmetics, unless a company asks for an exception and proves it's safe and can't be replaced. For lilial, none did. The ban took effect on **1 March 2022**, with no extra time to sell what was on shelves. In Great Britain, shops had until **15 December 2022**.
 
@@ -50,7 +50,7 @@ In cells, it showed some oestrogen-like activity, weaker than the natural hormon
 ## Where you can still find it
 
 - **At the back of a cupboard.** Perfumes last for years, and so do body lotions and hand creams. Anything bought before March 2022 may contain it.
-- **In products that shouldn't be on sale.** In 2025, the EU's alert system for unsafe products, Safety Gate, logged 1,278 alerts about lilial: more than one alert in four, for all products together. Old stock and online sellers outside the EU are the ones to check.
+- **In products that shouldn't be on sale.** In 2025, the EU's alert system for unsafe products, Safety Gate, logged 1,278 alerts about lilial: more than one alert in four, for all products together. Check the label before you buy.
 - **In cleaning products.** The cosmetics ban doesn't cover them. Another EU law, REACH, does: since March 2022, products sold to the public can only contain lilial below a set limit.
 
 ## How to spot it on a label
@@ -61,10 +61,9 @@ You can trust the list here. Well before the ban, lilial was one of the fragranc
 
 ## What to do if you find it
 
-1. **Stop using it.** The UK's product safety office gives the simple advice: check labels, and throw away cosmetics that contain lilial.
+1. **Replace it.** The UK's product safety office gives the simple advice: check labels, and throw away cosmetics that contain lilial.
 2. **If you bought it recently**, tell the shop. It shouldn't have been sold to you.
-3. **Start with what stays on your skin**: perfume, deodorant, cream.
-4. **If you're pregnant or trying for a baby** and you're worried about a product you've used, ask your doctor or midwife. Our [pregnancy page](/conditions/pregnancy) covers the ingredients worth pausing.
+3. **If you're pregnant or trying for a baby** and you're worried about a product you've used, ask your doctor or midwife. Our [pregnancy page](/conditions/pregnancy) covers the ingredients worth pausing.
 
 ## Lilial, linalool, limonene: don't mix them up
 

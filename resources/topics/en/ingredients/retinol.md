@@ -61,7 +61,7 @@ The rules apply in two steps. Since 1 November 2025, no new product that breaks 
 
 Vitamin A is essential, but there's an upper limit to how much is good for you. We get it from food, liver above all, from supplements, and, in small amounts, through the skin from creams.
 
-In 2016, the EU's Scientific Committee on Consumer Safety (SCCS) found vitamin A safe in cosmetics, but noted that people's total intake could go over the upper limit set by the European Food Safety Authority. In its revised opinion of 2022, it found vitamin A safe at the amounts the EU then set as its limits. Creams add only a little to the total, it said, but that little may matter for the 5% of people who already get the most vitamin A from food and supplements.
+In 2016, the EU's Scientific Committee on Consumer Safety (SCCS) found vitamin A safe in cosmetics, but noted that people's total intake could go over the upper limit set by the European Food Safety Authority. In its revised opinion of 2022, it found vitamin A safe at the amounts the EU later set as its limits. Creams add only a little to the total, it said, but that little may matter for the 5% of people who already get the most vitamin A from food and supplements.
 
 So the limits aren't about hormones: they keep the total amount of vitamin A people take in within safe bounds.
 

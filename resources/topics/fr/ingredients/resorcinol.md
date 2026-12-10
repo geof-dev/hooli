@@ -39,7 +39,7 @@ On en trouve aussi dans :
 
 - les teintures pour cils, réservées aux professionnels
 - quelques lotions et shampooings
-- d’anciens traitements de la peau, contre l’acné, l’eczéma, le psoriasis ou les verrues. Si l’on vous en a prescrit un, ne changez rien sans en parler à votre médecin ou à votre pharmacien.
+- quelques médicaments pour la peau, contre l’acné, l’eczéma, le psoriasis ou les verrues, devenus rares au Royaume-Uni. Si l’on vous en a prescrit un, ne changez rien sans en parler à votre médecin ou à votre pharmacien.
 
 Sur l’étiquette, il est écrit **Resorcinol**. Les noms qui lui ressemblent, comme 2-Methylresorcinol ou 4-Chlororesorcinol, désignent d’autres ingrédients.
 
@@ -56,11 +56,11 @@ La fiche de Hooli indique les hormones thyroïdiennes, dans des études sur l’
 
 ## Est-ce un perturbateur endocrinien ? Les experts ne sont pas d’accord
 
-Vous avez lu que oui, puis que non ? Les deux sont vrais. Tout dépend de qui parle, et de la question posée :
+Vous avez lu que oui, puis que non ? Tout dépend de qui parle, et de la question posée :
 
 - **L’Anses**, l’agence sanitaire française, demande depuis 2020 que le résorcinol soit reconnu comme perturbateur endocrinien, à cause de la thyroïde.
 - **En juin 2026**, le comité d’évaluation des risques de l’Agence européenne des produits chimiques (ECHA) lui a donné raison, et recommandé la catégorie la plus forte : « peut provoquer une perturbation endocrinienne chez l’être humain ». La Commission européenne n’a pas encore tranché.
-- **Les experts britanniques** ont conclu l’inverse en janvier 2026 : une activité hormonale en laboratoire, mais pas un perturbateur endocrinien dans l’état des connaissances.
+- **Les experts britanniques** ont conclu l’inverse en janvier 2026 : une activité hormonale en laboratoire, mais pas un perturbateur endocrinien dans l’état des connaissances. Ils pourraient y revenir après l’avis de l’ECHA.
 - **Le CSSC**, en 2021, a examiné les données hormonales et jugé les colorations sûres aux limites européennes.
 
 L’Anses et l’ECHA se demandent ce que le résorcinol est capable de faire. Le CSSC se demande ce qu’il fait aux doses d’un produit. Voilà pourquoi un ingrédient peut être qualifié de perturbateur endocrinien et rester en vente.

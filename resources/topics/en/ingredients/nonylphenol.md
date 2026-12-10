@@ -20,7 +20,7 @@ faq:
   - q: "Is nonylphenol banned in the EU?"
     a: "Mostly. Since 2005, EU rules have kept it out of cleaning products, cosmetics and textile making, at 0.1% or more. Since February 2021, new clothes and other washable textiles can't contain 0.01% or more of nonylphenol ethoxylates."
   - q: "Is there nonylphenol in clothes?"
-    a: "There can be traces of its ethoxylates, left over from washing and dyeing the fabric in factories outside the EU. The EU limits them in anything sold new. Second-hand clothes have usually been washed enough times to have lost them."
+    a: "There can be traces of its ethoxylates, left over from washing and dyeing the fabric in factories outside the EU. The EU limits them in anything sold new. Second-hand clothes have usually been washed several times, so little or none is left."
   - q: "Is there nonylphenol in tap water?"
     a: "The EU put nonylphenol on its first watch list for drinking water in 2022, with a guidance value of 300 nanograms per litre. The list is for substances of concern, which countries should look for."
   - q: "Is nonoxynol-9 a nonylphenol?"
@@ -60,7 +60,7 @@ One product is left out on purpose: spermicides, some of which work thanks to no
 Almost everywhere you'd meet it:
 
 - **Since January 2005**, nonylphenol and NPEs can't make up 0.1% or more of household cleaning products, cosmetics and other personal care products, nor be used to make textiles, leather or paper, with a few exceptions.
-- **Since 3 February 2021**, NPEs can't make up 0.01% or more of any textile that can be washed, imported ones included: clothes, sheets, towels, curtains. Second-hand textiles, and new ones made only from recycled fibres, are exempt.
+- **Since 3 February 2021**, NPEs can't make up 0.01% or more of any textile that can be washed, imported ones included: clothes, sheets, towels, curtains. Second-hand textiles, and new ones made only from recycled textiles, without NPEs, are exempt.
 - **In industry**, NPEs are on the list of substances that need the EU's permission.
 
 The 2021 rule matters most for imports. Textile factories in the EU were covered by the 2005 rule, but washing imported clothes kept sending NPEs into European rivers.
@@ -69,12 +69,12 @@ The 2021 rule matters most for imports. Textile factories in the EU were covered
 
 1. **Buy cleaning products made for Europe.** Be careful with ones shipped to you directly from elsewhere: they may not follow EU rules.
 2. **The same goes for clothes.** A shop or brand established in the EU has to meet the textile limit.
-3. **Buy second-hand.** It's the simplest way round: those clothes have usually been washed many times, which is why the EU exempted them.
+3. **Buy second-hand.** It's the simplest way round: those clothes have usually been washed several times, which is why the EU exempted them.
 4. **Don't worry about the shampoo and cream you bought in the EU.** The rules keep nonylphenol out of them.
 
 ## What Hooli shows when you scan
 
-Hooli looks for nonylphenol and its ethoxylates in household products, such as detergents and cleaners, and tags them "Better to swap": "A hormone-disrupting substance, restricted in the EU in detergents and textiles." With an EU product, you're unlikely ever to see it.
+Hooli looks for the word nonylphenol in household products, such as detergents and cleaners, and tags it "Better to swap": "A hormone-disrupting substance, restricted in the EU in detergents and textiles." Its own notes don't cover the name Nonoxynol, or cosmetics: for one bought outside the EU, read the label yourself.
 
 Clothes have no ingredient list, so there's nothing to scan. For what else in your home is worth a look, see our [guide to endocrine disruptors](/guides/endocrine-disruptors).
 

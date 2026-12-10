@@ -52,11 +52,11 @@ Hooli's card says thyroid hormones, in animal studies.
 
 ## Is resorcinol an endocrine disruptor? The experts disagree
 
-If you've read that it is, and that it isn't, both are true. It depends who you ask, and what:
+You may have read that it is, and that it isn't. It depends who you ask, and what:
 
 - **France's agency, Anses,** has argued since 2020 that resorcinol should be recognised as an endocrine disruptor, because of the thyroid.
 - **In June 2026,** the risk assessment committee of the European Chemicals Agency (ECHA) agreed, and recommended the strongest category: "may cause endocrine disruption in humans". The European Commission has yet to decide.
-- **The UK's advisers** concluded the opposite in January 2026: active on hormones in the lab, but not an endocrine disruptor on the evidence so far.
+- **The UK's advisers** concluded the opposite in January 2026: active on hormones in lab tests, but not an endocrine disruptor on the evidence so far. They said they might look again after ECHA's opinion.
 - **The SCCS,** in 2021, looked at the hormonal evidence and still found hair dye safe at the EU's limits.
 
 Anses and ECHA ask what resorcinol is able to do. The SCCS asks what it does at the amounts in a product. That's why an ingredient can be called an endocrine disruptor and stay on sale.
