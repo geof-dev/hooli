@@ -1,8 +1,8 @@
 # Hooli
 
-The site of Hooli, the hormone scanner: an app that scores everyday products and medicines for your hormones, calmly
-and with its sources. It is on the App Store and Google Play; the site sells it and answers what people search for, in
-English and French, at https://gethooli.app. This repo is also the app's backend (see "The app's API").
+The site of Hooli, the hormone scanner: an app that scores everyday products for your hormones and checks medicines,
+calmly and with its sources. It is on the App Store and Google Play; the site sells it and answers what people search
+for, in English and French, at https://gethooli.app. This repo is also the app's backend (see "The app's API").
 
 Laravel 13, Blade, Tailwind 4, no JavaScript framework. No cookies, no trackers, no analytics, no sessions.
 
@@ -51,14 +51,29 @@ words are in `resources/topics/{locale}/{kind}.md`. To add a topic, write it in 
 
 ### Putting a page live
 
-Health pages are read by a qualified person before they go out. Until its front matter says `live: true`, a page is a
-draft: it answers 404, and nothing links to it, neither the hubs, the home page, the search, other pages nor the
-sitemap. A hub opens with its first live page. Drafts show where `HOOLI_SHOW_DRAFTS` is true, and on a local machine
-unless it is false, with a banner that says so.
+Health pages are read by a qualified person before they go out. What is still to check at the source, page by page, is
+in [docs/before-going-live.md](docs/before-going-live.md). Until its front matter says `live: true`, a page is a draft:
+it answers 404, and nothing links to it, neither the hubs, the home page, the search, other pages nor the sitemap.
+Drafts show, with a banner that says so, only where `HOOLI_SHOW_DRAFTS` is true: to read them, add
+`HOOLI_SHOW_DRAFTS=true` to the `.env` of your own machine.
 
-To put a page live once it is checked: set `live: true` in its file, in each language checked, bump `updated`, run
-`php artisan test`, and deploy. When the meningioma pill list goes live in a language, it takes the place of the
-progestins guide there, whose address then redirects to it (`config/hooli.php`, `replaced_guides`).
+To put a page live once it is checked, set these lines in its file, `resources/topics/en/ingredients/pfas.md` say, and
+in the French one once that is checked too, with the dates in quotes:
+
+```yaml
+published: '2026-12-20'
+updated: '2026-12-20'
+live: true
+reviewed_by: {name: "Dr Jane Doe", title: "Gynaecologist", date: '2026-12-18'}
+```
+
+`published` is the day the page goes out, which search engines are given, and `updated` the day it last changed. Leave
+the `reviewed_by` line out if no health professional checked the page.
+
+Put a hub's pages live together: a hub opens with its first page, and "Endocrine disruptors list: every ingredient Hooli
+checks" over a single line reads badly. Then run `php artisan test`, which opens every page, and deploy. When the
+meningioma pill list goes live in a language, it takes the place of the progestins guide there, whose address then
+redirects to it (`config/hooli.php`, `replaced_guides`).
 
 ### What the app says
 
@@ -74,7 +89,8 @@ node scripts/export-kb.mjs
 
 Long reads written for search: what endocrine disruptors are, progestins and meningioma, how Hooli rates cosmetic
 ingredients. Each is a Markdown file per language, `resources/guides/{locale}/{key}.md`; its front matter gives the
-address (`slug`), the titles, the description search engines show and the key points shown first. The list and its order
+address (`slug`), the titles, the description search engines show and the key points shown first. Where the title is
+longer than the 60 characters search results have room for, `seo_title` is the one they show. The list and its order
 are in `config/hooli.php` (`guides`). To add one, write it in both languages and add its key there. Every guide ends
 with its sources: keep them, and update `updated` when the facts change.
 
@@ -209,9 +225,12 @@ requests a minute, and its documentation sends anyone wanting more than a few hu
 ## Deploying
 
 The site's address is https://gethooli.app: set `APP_URL` to it in production (`.env.example` does), so canonical
-links, hreflang and the sitemap point there. Mail goes to hello@gethooli.app (`HOOLI_CONTACT` changes it). Run the
-migrations and `npm run build`. On Apache hosting whose document root is the project folder, the root `.htaccess`
-serves everything from `public/`. The `www` host redirects to the bare domain.
+links, hreflang and the sitemap point there, with `APP_ENV=production` and `APP_DEBUG=false` (`.env.example` is for a
+local machine). Mail goes to hello@gethooli.app (`HOOLI_CONTACT` changes it). Run the migrations, `npm run build`, then
+`php artisan optimize:clear`: settings or routes cached before the deploy would break the pages. On Apache hosting
+whose document root is the project folder, the root `.htaccess` serves everything from `public/`. The `www` host
+redirects to the bare domain.
 
-Leave `HOOLI_SHOW_DRAFTS` out of production, or set it to false. After deploying, submit
-https://gethooli.app/sitemap.xml in Google Search Console, and again each time pages go live.
+Leave `HOOLI_SHOW_DRAFTS` out of production. After a deploy, while every health page is still a draft, check that
+https://gethooli.app/ingredients and https://gethooli.app/fr/sante answer 404: if they open, the drafts are out. Then
+submit https://gethooli.app/sitemap.xml in Google Search Console, and again each time pages go live.
