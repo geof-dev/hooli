@@ -161,12 +161,13 @@ it('shows the facts card after the text when it holds more than two items, and o
     // After the text and before the FAQ, which comes after the text in any case.
     expect(inOrder($html, ['class="prose"', 'id="facts-title"', 'id="faq-title"']))->toBeTrue();
 
-    // Each medicine keeps its label, tag, family and sources.
+    // Each medicine keeps its label, tag, family and sources. Its own questions and the shared ones go by two names.
     expect($card)->toContain('>Cyproterone acetate</h3>')->toContain('>Nomegestrol acetate</h3>')->toContain('>Dienogest</h3>')
         ->and(substr_count($card, 'Talk to your doctor'))->toBe(2)->and(substr_count($card, 'Good to know'))->toBe(1)
         ->and(substr_count($card, '>Progestin</span>'))->toBe(3)
         ->and(substr_count($card, '>Sources</p>'))->toBe(3)
-        ->and(substr_count($card, 'Questions for your next appointment'))->toBe(2);
+        ->and(substr_count($card, 'Questions for your next appointment'))->toBe(1)
+        ->and(substr_count($card, 'Questions for several of these medicines'))->toBe(1);
 
     // Dienogest's two questions stay under it. The four that cyproterone and nomegestrol share come once, in the order
     // first met, after the last medicine and before the line on not stopping one.
@@ -176,7 +177,8 @@ it('shows the facts card after the text when it holds more than two items, and o
     foreach ([...$own, ...$shared] as $question) {
         expect(substr_count($card, $question))->toBe(1, $question);
     }
-    expect(inOrder($card, ['>Dienogest</h3>', ...$own, '>Sources</p>', ...$shared, 'on your own']))->toBeTrue();
+    expect(inOrder($card, ['>Dienogest</h3>', 'Questions for your next appointment', ...$own, '>Sources</p>',
+        'Questions for several of these medicines', ...$shared, 'on your own']))->toBeTrue();
 });
 
 it('keeps under its medicine, in a long facts card, the questions only that one has', function () {
@@ -186,6 +188,7 @@ it('keeps under its medicine, in a long facts card, the questions only that one 
 
     expect(inOrder($html, ['class="prose"', 'id="facts-title"']))->toBeTrue()
         ->and(substr_count($card, 'Questions for your next appointment'))->toBe(1)
+        ->and($card)->not->toContain('Questions for several of these medicines')
         ->and(inOrder($card, ['>Levothyroxine</h3>', 'Questions for your next appointment', 'How often should I check my TSH?',
             'Should my dose change if I get pregnant?', 'Are my supplements spaced well enough from my tablet?', '>Triclosan</h3>', '>Biotin</h3>']))->toBeTrue();
 });

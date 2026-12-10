@@ -12,7 +12,6 @@
     --color-shell: #F6F0E8;
     --color-cream: #FCF8F2;
     --color-mist: #E3EADD;
-    --color-mist-deep: #D5DFCE;
     --color-sage: #7E9A80;
     --color-sage-deep: #3D5A46;
     --color-pine: #2A4033;
@@ -96,34 +95,6 @@
     .wrap {
         max-width: 1180px;
         margin-inline: auto;
-    }
-
-    /* The one button: deep sage on light grounds, cream on pine. */
-    .btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 999px;
-        background: var(--color-sage-deep);
-        color: var(--color-cream);
-        font-weight: 600;
-        line-height: 1.2;
-        padding: .9em 1.5em;
-        transition: background-color .15s;
-        white-space: nowrap;
-    }
-
-    .btn:hover {
-        background: var(--color-pine);
-    }
-
-    .on-pine .btn {
-        background: var(--color-cream);
-        color: var(--color-pine);
-    }
-
-    .on-pine .btn:hover {
-        background: var(--color-blush-pale);
     }
 
     .link {

@@ -70,7 +70,7 @@
                 @endif
 
                 @if ($own->isNotEmpty())
-                    @include('topics.questions', ['questions' => $own])
+                    @include('topics.questions', ['questions' => $own, 'heading' => __('Questions for your next appointment')])
                 @endif
 
                 <div class="grid gap-0.5 text-[14px] leading-snug text-ink-2">
@@ -85,9 +85,10 @@
         @endforeach
     </ul>
 
-    {{-- With many medicines, the questions for the doctor are mostly the same: those come once, after the last one. --}}
+    {{-- With many medicines, the questions for the doctor are mostly the same: those come once, after the last one, under
+         a heading that says whose they are. --}}
     @if ($shared->isNotEmpty())
-        <div class="mt-6">@include('topics.questions', ['questions' => $shared])</div>
+        <div class="mt-6">@include('topics.questions', ['questions' => $shared, 'heading' => __('Questions for several of these medicines')])</div>
     @endif
 
     {{-- A medicine is never stopped on a page's word. --}}

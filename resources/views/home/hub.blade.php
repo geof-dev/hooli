@@ -2,19 +2,19 @@
     Everything to look up: a search box and a column per hub ($hubs, the open ones) with each of its pages, then the
     two lead pages ($leads) once they are out, and the guides ($guides) until both are. A column shows its first six
     pages and folds the rest under "N more", so the columns stay even and every page stays a click from home. With no
-    page out, there is nothing to search: the guides alone.
+    page out, there is nothing to look up: the guides alone, under their own heading.
 --}}
 @php
     $shown = 6;
 @endphp
 <section class="gutter bg-cream pt-16 sm:pt-24" aria-labelledby="look-title">
     <div class="wrap">
-        <div class="grid gap-3 lg:flex lg:items-end lg:justify-between lg:gap-10">
-            <h2 id="look-title" class="max-w-[13em] text-[clamp(34px,4.2vw,48px)]">{{ __('Look anything up, in plain words') }}</h2>
-            <p class="max-w-[26em] text-[17px] text-ink-2">{{ __('What Hooli knows about ingredients, medicines and conditions, with the EU rules and the science behind it.') }}</p>
-        </div>
-
         @if ($hubs->isNotEmpty())
+            <div class="grid gap-3 lg:flex lg:items-end lg:justify-between lg:gap-10">
+                <h2 id="look-title" class="max-w-[13em] text-[clamp(34px,4.2vw,48px)]">{{ __('Look anything up, in plain words') }}</h2>
+                <p class="max-w-[26em] text-[17px] text-ink-2">{{ __('What Hooli knows about ingredients, medicines and conditions, with the EU rules and the science behind it.') }}</p>
+            </div>
+
             <div class="mt-7">
                 @include('topics.search', ['id' => 'home-search-results'])
             </div>
@@ -23,9 +23,9 @@
                 @foreach ($hubs as $hub)
                     @php($topics = $hub->topics())
                     <div class="border-line pt-5 pb-6 not-first:border-t md:pr-6 md:not-first:border-t-0 md:not-first:border-l md:not-first:pl-6">
-                        <a href="{{ $hub->url() }}" class="group flex items-baseline justify-between gap-4">
+                        <a href="{{ $hub->url() }}" class="group flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                             <h3 class="text-[30px] decoration-1 underline-offset-[.18em] group-hover:underline">{{ $hub->name }}</h3>
-                            <span class="shrink-0 text-[14px] font-semibold text-sage-deep">{{ __('All :count', ['count' => $topics->count()]) }} <span aria-hidden="true">→</span></span>
+                            <span class="shrink-0 text-[14px] font-semibold text-sage-deep">{{ __('See all (:count)', ['count' => $topics->count()]) }} <span aria-hidden="true">→</span></span>
                         </a>
                         <ul class="mt-2">
                             @foreach ($topics->take($shown) as $topic)
@@ -63,9 +63,13 @@
         @endif
 
         @if (count($leads) < 2)
-            <div class="mt-14 grid gap-8 lg:grid-cols-[1fr_1.35fr] lg:gap-20">
+            <div @class(['grid gap-8 lg:grid-cols-[1fr_1.35fr] lg:gap-20', 'mt-14' => $hubs->isNotEmpty()])>
                 <div class="grid content-start justify-items-start gap-4">
-                    <h3 class="max-w-[12em] text-[clamp(28px,3vw,36px)]">{{ __('Guides for the bigger questions') }}</h3>
+                    @if ($hubs->isNotEmpty())
+                        <h3 class="max-w-[12em] text-[clamp(28px,3vw,36px)]">{{ __('Guides for the bigger questions') }}</h3>
+                    @else
+                        <h2 id="look-title" class="max-w-[12em] text-[clamp(34px,4.2vw,48px)]">{{ __('Guides for the bigger questions') }}</h2>
+                    @endif
                     <p class="max-w-[30em] text-ink-2">{{ __('Longer reads on what we’re asked most, in plain words, with every source listed.') }}</p>
                     <a class="link font-semibold" href="{{ localized_route('guides') }}">{{ __('All guides') }}</a>
                 </div>

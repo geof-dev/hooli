@@ -10,7 +10,7 @@
             <h1 id="hero-title" class="text-[clamp(46px,6.6vw,84px)] leading-[.98]">
                 {{ __('Your home, scored for') }} <span class="text-blush italic">{{ __('your hormones.') }}</span>
             </h1>
-            <p class="max-w-[27em] text-[clamp(18px,1.6vw,19px)] text-on-pine/85">{{ __('Point your phone at any label: shampoo, sun cream, chocolate, the pill. Hooli tells you in plain words what matters for your hormones, and what to swap.') }}</p>
+            <p class="max-w-[27em] text-[clamp(18px,1.6vw,19px)] text-on-pine/85">{{ __('Point your phone at any label: shampoo, sun cream, chocolate, the pill. Hooli tells you in plain words what matters for your hormones, and which products to swap.') }}</p>
             <div class="mt-2">
                 @include('partials.store-badges')
             </div>

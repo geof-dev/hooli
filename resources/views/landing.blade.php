@@ -1,18 +1,19 @@
 @php
     $locale = app()->getLocale();
     $title = __('Hooli: the hormone scanner for products and medicines');
-    $description = __('Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows the source of every answer.');
+    $description = __('Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows where its notes come from.');
     $contact = config('hooli.contact');
     $stores = config('hooli.stores');
     // The header lies on the hero's pine.
     $onPine = true;
 
-    // [the screen, the product, its score, its level, what the result shows, the screen described]. The home's 85 is in
-    // the app's top band (80 and up), so its level is the same as a product's: fine.
+    // [the screen, the product, its score, its level, what the result shows, the screen described]. A medicine has no
+    // score: the app checks medicines and never scores them. The home's 85 is in the app's top band (80 and up), so its
+    // level is the same as a product's: fine.
     $scans = [
         ['sun', __('Sun cream SPF 50'), 40, 'swap', __('3 ingredients worth a look'), __('Hooli’s result for a sun cream: 40, better to swap. Homosalate and octocrylene, two UV filters, are worth knowing.')],
         ['chocolate', __('Milk chocolate'), 68, 'know', __('Advice that adapts to PCOS'), __('Hooli’s result for a milk chocolate: 68, worth knowing, with advice on sugar for someone with PCOS.')],
-        ['ibuprofen', __('Ibuprofen 400 mg'), 100, 'fine', __('Plus questions for your doctor'), __('Hooli’s result for ibuprofen 400 mg: 100, no concern, with questions for your next appointment.')],
+        ['ibuprofen', __('Ibuprofen 400 mg'), null, 'fine', __('Plus questions for your doctor'), __('Hooli’s result for ibuprofen 400 mg: no concern, with questions for your next appointment.')],
         ['home', __('Your whole home'), 85, 'fine', __('Every product, one score'), __('The home screen of the Hooli app: 85 out of 100, your home is calm for your hormones.')],
     ];
 
@@ -27,9 +28,10 @@
         $ingredients ? ['kind' => 'ingredients', 'title' => $ingredients->title, 'description' => $ingredients->description, 'url' => $ingredients->url()] : null,
     ]));
 
-    // Only what is true of the app: its sources, and the privacy policy's own words.
+    // Only what is true of the app: the sources of its own notes (those its AI writes have none), and the privacy
+    // policy's own words.
     $promises = [
-        [__('Sourced'), __('Every answer shows its sources: EU law, SCCS, EFSA, EMA, WHO.')],
+        [__('Sourced'), __('Hooli’s own notes show their sources: EU law, SCCS, EFSA, EMA, WHO.')],
         [__('On your phone'), __('Your health profile and your scans stay on your phone.')],
         [__('No ads'), __('The app shows no advertising, and this site sets no cookies.')],
     ];
@@ -38,7 +40,7 @@
         ['q' => __('Is Hooli medical advice?'), 'a' => __('No. Hooli gives you information, so you can make everyday choices and bring better questions to your doctor. It doesn’t diagnose anything, and it doesn’t replace diagnosis or treatment by a health professional. Always talk to your doctor before changing a medication.')],
         ['q' => __('What are endocrine disruptors?'), 'a' => __('Substances that can interfere with how hormones work. Some are found in everyday products: certain preservatives and UV filters in cosmetics, bisphenols in some plastics, PFAS in non-stick and waterproof coatings. EU rules ban or limit many of them, and you can lower your exposure further with a few simple habits.'), 'guide' => $guides->firstWhere('key', 'endocrine-disruptors')],
         ['q' => __('Is my data private?'), 'a' => __('Yes. Your health profile is used for one thing: adapting Hooli’s advice to you. It is never sold or used for advertising, and you can delete it whenever you like. Hooli follows the GDPR, the European data protection law that gives health data its strongest protection. This website sets no cookies and uses no trackers.')],
-        ['q' => __('Where does Hooli’s information come from?'), 'a' => __('From health agencies and scientific assessments, such as those of the European Commission’s Scientific Committee on Consumer Safety, the European Food Safety Authority and the European Medicines Agency. Every answer shows its sources, so you can check them or take them to your doctor.')],
+        ['q' => __('Where does Hooli’s information come from?'), 'a' => __('From health agencies and scientific assessments, such as those of the European Commission’s Scientific Committee on Consumer Safety, the European Food Safety Authority and the European Medicines Agency. Hooli’s notes name their sources, so you can check them or take them to your doctor.')],
         ['q' => __('Where can I use Hooli, and in which languages?'), 'a' => __('Hooli starts in Europe. The app speaks English, Estonian and Russian, and this site English and French. Safer swaps show products sold in your country.')],
     ];
 

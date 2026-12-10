@@ -1,6 +1,6 @@
 {{--
-    Four real results from the app ($scans: the screen, the product, its score, its level, a line on what it shows, the
-    screen's description), so a reader sees what Hooli does before reading about it.
+    Four real results from the app ($scans: the screen, the product, its score or null, its level, a line on what it
+    shows, the screen's description), so a reader sees what Hooli does before reading about it.
 --}}
 <section class="gutter py-16 sm:py-24" aria-labelledby="scans-title">
     <div class="wrap">
@@ -11,8 +11,10 @@
                     <div class="h-[150px] overflow-hidden rounded-[14px] bg-mist sm:h-[210px] sm:rounded-2xl">
                         <img src="{{ asset("images/app/$screen-397.webp") }}" srcset="{{ asset("images/app/$screen-397.webp") }} 397w, {{ asset("images/app/$screen-794.webp") }} 794w" sizes="(min-width: 1024px) 250px, 45vw" width="397" height="738" loading="lazy" alt="{{ $alt }}" class="w-full">
                     </div>
-                    <div class="mt-3 flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5 px-1 text-[15px] sm:mt-3.5 sm:px-0 sm:text-[16px]">
-                        <span class="font-display text-[34px] leading-none sm:text-[40px]">{{ $score }}</span>
+                    <div class="mt-3 flex min-h-[34px] flex-wrap items-center justify-between gap-x-2 gap-y-1.5 px-1 text-[15px] sm:mt-3.5 sm:min-h-[40px] sm:px-0 sm:text-[16px]">
+                        @if ($score !== null)
+                            <span class="font-display text-[34px] leading-none sm:text-[40px]">{{ $score }}</span>
+                        @endif
                         @include('topics.level')
                     </div>
                     <h3 class="mt-2 px-1 font-sans text-[15px] leading-snug font-semibold tracking-normal sm:px-0 sm:text-[16px]">{{ $product }}</h3>

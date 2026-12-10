@@ -3,6 +3,8 @@
 use Illuminate\Support\Str;
 
 it('shows the new home page, section by section', function () {
+    config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
+        'hooli.topics' => ['ingredients' => ['parabens'], 'medicines' => [], 'conditions' => []]]);
     $this->get('/')->assertOk()
         ->assertSee('The hormone scanner')
         // The headline's last words are set apart, so its text is read without the tags.
@@ -79,6 +81,20 @@ it('leads to the pill list and the ingredients list once they are out, and to th
         ->assertDontSee('Guides for the bigger questions');
 });
 
+it('speaks of looking anything up only where there is something to look through', function () {
+    config(['hooli.topics' => ['ingredients' => [], 'medicines' => [], 'conditions' => []]]);
+    $this->get('/')->assertOk()->assertDontSee('Look anything up')->assertDontSee('What Hooli knows about ingredients, medicines and conditions');
+
+    // The guides take the section's heading, and name the section.
+    expect($this->get('/')->getContent())->toMatch('/<h2 id="look-title"[^>]*>Guides for the bigger questions<\/h2>/')
+        ->not->toMatch('/<h3[^>]*>Guides for the bigger questions/');
+
+    config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
+        'hooli.topics' => ['ingredients' => ['parabens'], 'medicines' => [], 'conditions' => []]]);
+    expect($this->get('/')->getContent())->toMatch('/<h2 id="look-title"[^>]*>Look anything up, in plain words<\/h2>/')
+        ->toMatch('/<h3[^>]*>Guides for the bigger questions<\/h3>/');
+});
+
 it('gives each search box of a page its own id', function () {
     config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
         'hooli.topics' => ['ingredients' => ['parabens', 'phthalates'], 'medicines' => ['androcur'], 'conditions' => []]]);
@@ -87,9 +103,12 @@ it('gives each search box of a page its own id', function () {
     $this->get('/ingredients')->assertSee('aria-controls="hub-search-results"', false)->assertSee('id="hub-search-results"', false);
 });
 
-it('names as its sources only those the app shows', function () {
+it('names as its sources only those the app shows, and claims them for Hooli\'s own notes alone', function () {
     $this->get('/')->assertOk()
-        ->assertSee('Every answer shows its sources: EU law, SCCS, EFSA, EMA, WHO.')
+        ->assertSee('Hooli’s own notes show their sources: EU law, SCCS, EFSA, EMA, WHO.')
+        ->assertSee('Hooli’s notes name their sources, so you can check them or take them to your doctor.')
+        // The notes the app's AI writes have none.
+        ->assertDontSee('Every answer')->assertDontSee('every answer')
         ->assertSee('Scientific Committee on Consumer Safety')
         ->assertDontSee('ECHA')
         ->assertDontSee('European Chemicals Agency');
@@ -118,6 +137,15 @@ it('tags each scan with one of the app\'s three levels', function () {
     ]);
 });
 
+it('scores no medicine, on the home or in what it says of the picture, since the app doesn\'t', function () {
+    foreach (['/' => 'Hooli’s result for ibuprofen 400 mg: no concern, with', '/fr' => "Le résultat de Hooli pour l’ibuprofène 400 mg\u{a0}: rien à signaler, avec"] as $page => $alt) {
+        $scans = Str::betweenFirst($this->get($page)->getContent(), 'aria-labelledby="scans-title"', '</section>');
+        preg_match_all('/<span class="font-display[^"]*">([^<]*)<\/span>/', $scans, $scores);
+
+        expect($scores[1])->toBe(['40', '68', '85'])->and($scans)->toContain($alt);
+    }
+});
+
 it('carries the required disclaimer, word for word', function () {
     $this->get('/')->assertSeeText('Hooli provides information, not medical advice. It does not replace diagnosis or treatment by a health professional. Always talk to your doctor before changing a medication.');
 });
@@ -130,7 +158,7 @@ it('describes itself to search engines and link previews', function () {
     $html = $this->get('/')->getContent();
 
     expect($html)->toContain('<title>Hooli: the hormone scanner for products and medicines</title>')
-        ->toContain('<meta name="description" content="Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows the source of every answer.">')
+        ->toContain('<meta name="description" content="Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows where its notes come from.">')
         ->toContain('<link rel="canonical" href="'.url('/').'">')
         ->toContain('<meta property="og:image" content="'.asset('images/og.jpg').'">')
         ->toContain('"@type":"FAQPage"')

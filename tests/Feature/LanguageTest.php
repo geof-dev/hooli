@@ -12,6 +12,9 @@ it('speaks French at /fr', function () {
 
 it('names in French, too, only the sources the app shows', function () {
     $this->get('/fr')->assertOk()
+        ->assertSee('Les fiches de Hooli montrent leurs sources')
+        ->assertSee('Les fiches de Hooli citent leurs sources')
+        ->assertDontSee('Chaque réponse')
         ->assertSee('Comité scientifique pour la sécurité des consommateurs')
         ->assertDontSee('ECHA')
         ->assertDontSee('Agence européenne des produits chimiques');
