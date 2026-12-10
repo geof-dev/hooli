@@ -67,8 +67,9 @@ live: true
 reviewed_by: {name: "Dr Jane Doe", title: "Gynaecologist", date: '2026-12-18'}
 ```
 
-`published` is the day the page goes out, which search engines are given, and `updated` the day it last changed. Leave
-the `reviewed_by` line out if no health professional checked the page.
+`published` is the day the page goes out, which search engines are given, and `updated` the day it last changed. The
+page shows `reviewed_by` as written, so give the `title` in the page's language, and leave the line out if whoever
+checked it would rather not be named.
 
 Put a hub's pages live together: a hub opens with its first page, and "Endocrine disruptors list: every ingredient Hooli
 checks" over a single line reads badly. Then run `php artisan test`, which opens every page, and deploy. When the

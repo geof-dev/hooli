@@ -58,7 +58,7 @@ return [
         ],
     ],
     'topics_path' => resource_path('topics'),
-    'show_drafts' => (bool) env('HOOLI_SHOW_DRAFTS', false),
+    'show_drafts' => filter_var(env('HOOLI_SHOW_DRAFTS', false), FILTER_VALIDATE_BOOL),
 
     // Whether the app's API may ask Claude to read the photo of a product. Off, the photos are refused, and the app
     // reads labels on the phone and sends us their text.

@@ -20,7 +20,8 @@ final class Markdown
      * The page in a file. Every page of the site lists others, so each reads them all, and parsing them all takes
      * longer than everything else it does: so each is parsed once, and kept in the file cache, which needs no
      * database. It is kept under a key made of its own words: a file that changes is parsed afresh, with nothing to
-     * clear. To change how pages are parsed, raise the number in the key.
+     * clear. To change how pages are parsed, raise the number in the key. When nothing can be kept there, the page is
+     * parsed all the same, and the log says why.
      *
      * @return array{meta: array<string, mixed>, html: string, contents: array<string, string>, minutes: int}
      */
@@ -28,7 +29,10 @@ final class Markdown
     {
         $source = file_get_contents($path);
 
-        return Cache::store('file')->rememberForever('markdown:1:'.md5($source), fn () => self::parse($source));
+        return rescue(
+            fn () => Cache::store('file')->rememberForever('markdown:1:'.md5($source), fn () => self::parse($source)),
+            fn () => self::parse($source),
+        );
     }
 
     /** @return array{meta: array<string, mixed>, html: string, contents: array<string, string>, minutes: int} */
