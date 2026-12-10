@@ -20,7 +20,7 @@ labels:
   chlormadinone: "Chlormadinone (Lutéran)"
   medroxyprogesterone: "Medroxyprogesterone (Depo-Provera)"
   dienogest: "Dienogest (Visanne)"
-related: [medicines/desogestrel, medicines/depo-provera, medicines/androcur, conditions/meningioma]
+related: [medicines/desogestrel, medicines/depo-provera, medicines/androcur, medicines/lutenyl, conditions/meningioma]
 faq:
   - q: "Which pills are linked to meningioma?"
     a: "The progestins linked to a higher risk are cyproterone, nomegestrol, chlormadinone, medroxyprogesterone, medrogestone and promegestone, and, with a much smaller risk, desogestrel and etonogestrel. The risk grows with the dose and the years of use, and most people who take these medicines never have a meningioma."
@@ -47,7 +47,7 @@ Progestins, also called progestogens, are medicines that act like the hormone pr
 | Desogestrel | Cerazette, Optimizette, Antigone, Elfasette; in combined pills, Mercilon, Desobel, Varnoline | 2026, EU: a very small risk, about one more meningioma for every 67,300 women using it | Is it still right for me, at my age? |
 | Etonogestrel | Nexplanon (implant); NuvaRing, Etoring (ring) | 2026, EU: the same decision as for desogestrel | Should we review my method at my next visit? |
 
-None of these is to be used by anyone who has or has had a meningioma: for those still sold, it's a European rule, or a French one for medrogestone. For medroxyprogesterone, an exception is made to treat cancer.
+With a meningioma, now or in the past, none of these is to be used: it's a European rule, and for medrogestone, a French one. For medroxyprogesterone, an exception is made to treat cancer.
 
 ## How big is the risk?
 

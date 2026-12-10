@@ -24,7 +24,7 @@ faq:
   - q: "Does sunscreen with octocrylene go off?"
     a: "It changes slowly. A 2021 study found that the benzophenone in octocrylene sunscreens increases as they age. Use yours within the time on the label, and start the summer with a fresh one."
   - q: "Can I use octocrylene with ketoprofen gel?"
-    a: "Ask your pharmacist which sunscreen to choose. Ketoprofen can make the skin react to light, and some people who've reacted to it also react to octocrylene. If you've ever reacted to it, talk to your doctor before using it again."
+    a: "Ask your pharmacist which sunscreen to choose. Ketoprofen can make the skin react to light, and some people who've reacted to it also react to octocrylene. If the gel has ever made you react, talk to your doctor before using it again."
 ---
 
 ## What is octocrylene?
@@ -66,7 +66,7 @@ So you don't need to act today, and many sunscreens already do without it.
 
 Ketoprofen is an anti-inflammatory gel for sprains and sore joints. It can make the skin react to sunlight, and some people become allergic. Among people with that allergy, between a quarter and four in five also reacted to octocrylene.
 
-If you use a ketoprofen gel, keep the treated skin out of the sun, during the treatment and for two weeks after, and ask your pharmacist which sunscreen to choose. If you've ever reacted to one, talk to your doctor before using it again.
+If you use a ketoprofen gel, keep the treated skin out of the sun, during the treatment and for two weeks after, and ask your pharmacist which sunscreen to choose. If the gel has ever made you react, talk to your doctor before using it again.
 
 ## Octocrylene in pregnancy
 
@@ -96,4 +96,3 @@ Hooli reads the ingredients, not the date: how old your bottle is, only you can 
 - Anses, France's proposal to restrict octocrylene in cosmetics (2025).
 - Norwegian Environment Agency, on the proposal sent to the European Commission (November 2026).
 - European Medicines Agency, review of ketoprofen gels (2010), and De Groot and Roberts, *Contact and photocontact allergy to octocrylene: a review* (2014).
-- ANSM, France's medicines agency, letter to health professionals on ketoprofen gels (2016).

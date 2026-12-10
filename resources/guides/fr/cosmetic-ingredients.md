@@ -6,43 +6,41 @@ description: "Comment Hooli décide du niveau d’un ingrédient, ce que veut di
 published: '2026-10-27'
 updated: '2026-12-10'
 points:
-  - "Hooli donne à chaque ingrédient l’un de trois niveaux : rien à signaler, bon à savoir ou mieux vaut remplacer. Il s’appuie sur les règles européennes, les avis scientifiques et votre situation."
+  - "Hooli donne à chaque ingrédient l’un de ces trois niveaux : rien à signaler, bon à savoir ou mieux vaut remplacer. Il s’appuie sur les règles européennes, les avis scientifiques et votre situation."
   - "Hooli précise comment un effet sur une hormone a été observé : en laboratoire, sur l’animal ou chez l’humain. Dans les deux premiers cas, cela ne prouve pas un effet sur vous."
   - "Quelques ingrédients cosmétiques sont bons à connaître : deux parabènes, certains filtres UV, le triclosan, les PFAS, et les phtalates qui peuvent se cacher dans le « parfum »."
-  - "Les règles européennes en interdisent ou en limitent déjà la plupart. Pour aller plus loin, commencez par les crèmes, le maquillage et la crème solaire, qui restent des heures sur la peau."
+  - "Les règles européennes en interdisent ou en limitent déjà la plupart. Pour aller plus loin, commencez par lire l’étiquette de ce qui reste des heures sur la peau, comme les crèmes et le maquillage."
 ---
 
 ## Comment Hooli décide d’un niveau
 
-Hooli lit les ingrédients d’un produit un par un, et donne à chacun un niveau :
+Hooli est une application qui scanne l’étiquette des produits. Elle lit les ingrédients un par un, et donne un niveau à chacun :
 
 | Niveau | Ce que ça veut dire |
 |---|---|
 | Mieux vaut remplacer | L’UE l’a interdit dans les cosmétiques, comme le lilial, ou l’élimine peu à peu, comme le silicone D4 |
-| Bon à savoir | Il est autorisé, souvent avec des limites, mais il a été étudié pour ses effets sur les hormones, ou l’UE l’a inscrit sur la liste de ceux à évaluer |
+| Bon à savoir | Il est autorisé, souvent avec des limites, mais il a été étudié pour ses effets sur les hormones, l’UE l’a inscrit sur la liste de ceux à évaluer, ou il compte dans votre situation, comme le rétinol pendant la grossesse |
 | Rien à signaler | Aucun effet préoccupant connu sur les hormones. C’est le cas de la plupart des ingrédients |
 
-Derrière chaque niveau, il y a les règles européennes et les avis des comités scientifiques européens. Les notes de Hooli citent leurs sources, pour que vous puissiez les vérifier.
+Derrière chaque niveau, il y a les règles européennes et les avis des comités scientifiques européens. Les fiches de Hooli citent leurs sources, pour que vous puissiez les vérifier.
 
-**Votre situation peut faire monter un niveau.** La benzophénone-3, un filtre UV, passe de « Bon à savoir » à « Mieux vaut remplacer » pendant la grossesse. Le triclosan aussi, avec un trouble de la thyroïde.
+**Votre situation peut faire monter un niveau.** La benzophénone-3, un filtre UV, passe de « Bon à savoir » à « Mieux vaut remplacer » pendant la grossesse. Le triclosan aussi, avec un trouble de la thyroïde. C’est une précaution de Hooli : les règles européennes ne la demandent pas.
 
-**Quand Hooli n’a pas de note sur un ingrédient**, il le compte comme « Rien à signaler ». Pour certains produits, des notes rédigées par une IA comblent ce manque, et comptent dans le score. L’application précise qu’elles n’ont pas encore été vérifiées.
+**Quand Hooli n’a pas de fiche sur un ingrédient**, il le compte comme « Rien à signaler ». Pour certains produits, des fiches rédigées par une IA comblent ce manque, et comptent dans le score. L’application précise qu’elles n’ont pas encore été vérifiées.
 
 ### Des ingrédients au score du produit
 
-Un produit part de 100. Chaque ingrédient « Bon à savoir » retire 20 points, et chaque ingrédient « Mieux vaut remplacer », 40. Un seul ingrédient « Bon à savoir » suffit à limiter le score à 68, et un seul « Mieux vaut remplacer », à 40.
+Le score d’un produit est sur 100. Chaque ingrédient « Bon à savoir » le fait baisser, et chaque ingrédient « Mieux vaut remplacer » le fait baisser davantage. À partir de 80, le produit est « Rien à signaler ». De 50 à 79, il est « Bon à savoir ». En dessous de 50, « Mieux vaut remplacer ». Dans un aliment, beaucoup de sucre compte aussi.
 
-À partir de 80, le produit est « Rien à signaler ». De 50 à 79, il est « Bon à savoir ». En dessous de 50, « Mieux vaut remplacer ». Dans un aliment, beaucoup de sucre compte aussi.
-
-Le score ne parle que des hormones : à vous de juger si une crème convient à votre peau. Un médicament n’est jamais classé « Mieux vaut remplacer ». Ce qu’il y a à savoir sur lui se discute avec votre médecin.
+Le score tient compte des hormones et de votre situation, pas de votre peau : à vous de juger si une crème vous convient. Un médicament n’est jamais classé « Mieux vaut remplacer ». Ce qu’il y a à savoir sur lui se discute avec votre médecin.
 
 ## En laboratoire, sur l’animal, chez l’humain : ce que ça veut dire
 
-Sous « Étudié pour ses effets sur », Hooli nomme l’hormone, et dit comment l’effet a été observé. Il y a trois réponses, de la plus faible à la plus forte :
+Dans l’onglet « Ingredients » d’un scan, sous « Hormones studied », Hooli nomme l’hormone et dit comment l’effet a été observé. Il y a trois réponses, de la plus faible à la plus forte :
 
-- **Dans des études en laboratoire** : sur des cellules. Le propylparabène y agit faiblement comme un œstrogène.
-- **Dans des études sur l’animal** : souvent à forte dose. C’est ainsi que le triclosan a été étudié, pour les hormones thyroïdiennes.
-- **Dans des études chez l’humain** : chez des personnes. Certains PFAS y sont associés à des effets sur les hormones thyroïdiennes.
+- **« Lab studies », en laboratoire** : sur des cellules. Le propylparaben y agit faiblement comme un œstrogène.
+- **« Animal studies », sur l’animal** : souvent à forte dose. C’est ainsi que le triclosan a été étudié, pour les hormones thyroïdiennes.
+- **« Studies in people », chez l’humain** : en observant des personnes. Certains PFAS sont ainsi associés à des effets sur les hormones thyroïdiennes.
 
 Comme le dit l’application, un effet sur des cellules ou sur des animaux ne prouve pas un effet sur vous aux doses présentes dans un produit, et les limites légales sont fixées pour qu’un produit soit sûr tel qu’il est vendu.
 
@@ -71,7 +69,7 @@ Le méthylparaben et l’éthylparaben, les parabènes à chaîne courte, sont c
 
 ### Benzophénone-3 et homosalate
 
-Ce sont deux des [filtres UV](/fr/ingredients/filtres-solaires) présents dans les crèmes solaires et dans certaines crèmes de jour. Le comité scientifique européen pour la sécurité des consommateurs les a réévalués pour leurs effets hormonaux, et tous deux ne sont plus autorisés qu’en plus faibles quantités : la benzophénone-3 depuis 2022, l’homosalate depuis 2025, et seulement dans les produits pour le visage. Un produit contenant plus de 0,5 % de benzophénone-3 doit l’indiquer sur son étiquette. On la trouve aussi sous le nom d’oxybenzone.
+Ce sont deux des [filtres UV](/fr/ingredients/filtres-solaires) présents dans les crèmes solaires et dans certaines crèmes de jour. Le comité scientifique européen pour la sécurité des consommateurs les a réévalués, notamment pour leurs effets hormonaux, et tous deux ne sont plus autorisés qu’en plus faibles quantités : la benzophénone-3 depuis 2022, l’homosalate depuis 2025, et seulement dans les produits pour le visage. Un produit contenant plus de 0,5 % de benzophénone-3 doit l’indiquer sur son étiquette. On la trouve aussi sous le nom d’oxybenzone.
 
 Si vous préférez les éviter, les filtres minéraux sont une option : **Zinc Oxide** et **Titanium Dioxide** sur l’étiquette. Quel que soit votre choix, continuez à protéger votre peau du soleil.
 

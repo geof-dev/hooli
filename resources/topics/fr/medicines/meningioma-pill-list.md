@@ -59,7 +59,7 @@ facts:
     questions:
       - "Combien de temps dois-je le prendre ?"
       - "Que faire si mon moral baisse ?"
-related: [medicines/desogestrel, medicines/depo-provera, medicines/androcur, conditions/meningioma]
+related: [medicines/desogestrel, medicines/depo-provera, medicines/androcur, medicines/lutenyl, conditions/meningioma]
 faq:
   - q: "Quelles pilules sont liées au méningiome ?"
     a: "Les progestatifs associés à un risque plus élevé sont la cyprotérone, le nomégestrol, la chlormadinone, la médroxyprogestérone, la médrogestone et la promégestone, et, avec un risque bien plus faible, le désogestrel et l’étonogestrel. Le risque augmente avec la dose et la durée, et la plupart des personnes qui prennent ces médicaments n’auront jamais de méningiome."
@@ -86,7 +86,7 @@ Les progestatifs sont des médicaments qui agissent comme la progestérone. On l
 | Désogestrel | Optimizette, Cerazette, Antigone, Elfasette et génériques ; pilules combinées Mercilon, Desobel, Varnoline | 2026, UE : risque très faible, environ un méningiome de plus pour 67 300 utilisatrices | Cette pilule me convient-elle toujours, à mon âge ? |
 | Étonogestrel | Nexplanon (implant) ; NuvaRing, Etoring (anneau) | 2026, UE : la même décision que pour le désogestrel | Faut-il revoir ma contraception à la prochaine visite ? |
 
-Aucun de ces médicaments ne doit être utilisé en cas de méningiome actuel ou passé : pour ceux encore vendus, c’est une règle européenne, ou française pour la médrogestone. Pour la médroxyprogestérone, une exception existe pour traiter un cancer.
+En cas de méningiome, actuel ou passé, aucun de ces médicaments ne doit être utilisé : c’est une règle européenne et, pour la médrogestone, française. Pour la médroxyprogestérone, une exception existe pour traiter un cancer.
 
 ## Quel est le niveau de risque ?
 

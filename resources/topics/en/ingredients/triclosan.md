@@ -79,7 +79,7 @@ When you scan a product, Hooli reads its ingredient list:
 
 - **Triclosan** is tagged "Worth knowing": "Studied for effects on thyroid hormones in animals. EU rules allow it only in a few products, such as toothpaste and hand soap, up to 0.3%."
 - **Triclocarban** is tagged "Worth knowing": "An antibacterial studied for hormonal effects. The EU tightened its limits in 2024."
-- **With a thyroid condition in your profile**, both go to "Better to swap", and triclosan gets a note shown first: "With a thyroid condition, it's an easy one to swap out."
+- **With a thyroid condition in your profile**, both go to "Better to swap", and triclosan gets an extra note, above the usual explanation: "With a thyroid condition, it's an easy one to swap out."
 
 Hooli then suggests better swaps in the same category, found in the open databases Open Beauty Facts and Open Food Facts and scored for you.
 

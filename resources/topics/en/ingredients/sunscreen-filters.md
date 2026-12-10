@@ -27,7 +27,7 @@ facts:
 related: [conditions/pregnancy, ingredients/retinol, ingredients/parabens]
 faq:
   - q: "Which sunscreen ingredients are endocrine disruptors?"
-    a: "Several were reviewed in the EU for hormonal effects. 4-MBC is now banned, because the EU's scientific committee found sufficient evidence that it may act on the thyroid and oestrogen. The others are still allowed, some only in lower amounts. Denmark concluded in 2025 that oxybenzone is one, and the EU hasn't decided yet. The committee calls octinoxate likely one, but safe up to 10%."
+    a: "Several were reviewed in the EU for hormonal effects. 4-MBC is now banned, because the EU's scientific committee found sufficient evidence that it may act on the thyroid and oestrogen. The others are still allowed, some only in lower amounts. Denmark concluded in 2025 that oxybenzone is an endocrine disruptor, and the EU hasn't decided yet. The EU's scientific committee calls octinoxate a likely one, but safe up to 10%."
   - q: "Should I stop wearing sunscreen?"
     a: "No. Sun protection matters. If you'd rather avoid the filters studied for hormonal effects, choose a mineral sunscreen with zinc oxide or titanium dioxide, and keep using it."
   - q: "Is mineral sunscreen better?"
@@ -87,7 +87,7 @@ When you scan a sunscreen or a day cream, Hooli reads its filters:
 
 - **Benzophenone-3, homosalate, octocrylene and octinoxate** are tagged "Worth knowing", each with its own note.
 - **4-MBC** is tagged "Better to swap": "A UV filter with hormonal effects in studies. The EU decided in 2024 to ban it in cosmetics."
-- **With pregnancy in your profile**, benzophenone-3 goes to "Better to swap", and all four get a note shown first: "While you're pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
+- **With pregnancy in your profile**, benzophenone-3 goes to "Better to swap", and all four get an extra note, above the usual explanation: "While you're pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
 
 And to the question "Should I stop wearing sunscreen?", Hooli's answer is "No, sun protection matters."
 

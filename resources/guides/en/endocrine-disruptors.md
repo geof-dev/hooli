@@ -18,7 +18,7 @@ Your endocrine system is the set of glands that make hormones: the thyroid, the 
 
 The World Health Organization defines an endocrine disruptor as a substance, or a mixture of substances, that changes how this system works and causes harm as a result. Some imitate a hormone, like oestrogen. Some block one. Others change how much of a hormone the body makes, or how quickly it's broken down.
 
-Since 2023, EU chemical rules recognise endocrine disruption as a hazard of its own, for human health and for the environment, next to hazards like toxicity or causing cancer.
+Since 2023, EU chemical rules recognise endocrine disruption as a hazard of its own, for human health and for the environment, next to hazards like causing cancer.
 
 ## Why it matters, and when it matters most
 
@@ -50,7 +50,7 @@ EU rules on chemicals are among the strictest in the world, and they keep tighte
 - **Food contact.** The EU has banned bisphenol A in materials that touch food, such as can linings and reusable bottles. The ban was adopted in 2024, and most products had to comply by July 2026.
 - **Receipts.** Bisphenol A has been restricted in thermal paper since 2020.
 - **Drinking water.** EU rules now set limits for bisphenol A and PFAS in tap water.
-- **France went further.** Since 1 January 2026, cosmetics containing PFAS can no longer be made or sold there.
+- **France went further.** Since 1 January 2026, cosmetics containing PFAS can no longer be made there, and shops have until the end of 2026 to sell older stock.
 
 Allowed doesn't always mean ideal. Limits are set for the general population; during pregnancy, or for a baby's products, choosing to avoid some ingredients is a reasonable precaution.
 

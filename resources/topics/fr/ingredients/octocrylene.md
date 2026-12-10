@@ -28,7 +28,7 @@ faq:
   - q: "Une crème solaire à l’octocrylène se périme-t-elle ?"
     a: "Elle évolue lentement. Une étude de 2021 a montré que la benzophénone y augmente avec le temps. Utilisez la vôtre dans le délai indiqué sur l’emballage, et commencez l’été avec un flacon neuf."
   - q: "Octocrylène et kétoprofène : que faut-il savoir ?"
-    a: "Le kétoprofène en gel peut faire réagir la peau à la lumière, et une partie des personnes qui y ont réagi réagissent aussi à l’octocrylène. Demandez à votre pharmacien quelle crème solaire choisir. S’il vous a déjà fait réagir, parlez-en à votre médecin avant d’en remettre."
+    a: "Le kétoprofène en gel peut faire réagir la peau à la lumière, et une partie des personnes qui y ont réagi réagissent aussi à l’octocrylène. Demandez à votre pharmacien quelle crème solaire choisir. Si ce gel vous a déjà fait réagir, parlez-en à votre médecin avant d’en remettre."
 ---
 
 ## Qu’est-ce que l’octocrylène ?
@@ -70,7 +70,7 @@ Rien ne vous oblige donc à agir aujourd’hui, et beaucoup de crèmes solaires 
 
 Le kétoprofène est un anti-inflammatoire en gel, pour les entorses et les articulations douloureuses. Il peut faire réagir la peau au soleil, et certaines personnes y deviennent allergiques. Parmi elles, entre un quart et quatre sur cinq réagissaient aussi à l’octocrylène.
 
-L’Agence du médicament (ANSM) rappelle qu’il faut garder la zone traitée à l’abri du soleil pendant le traitement et les deux semaines qui suivent. Si vous utilisez ce gel, demandez à votre pharmacien quelle crème solaire choisir. S’il vous a déjà fait réagir, parlez-en à votre médecin avant d’en remettre.
+Depuis que l’Agence européenne des médicaments a réévalué ces gels, en 2010, la consigne est de garder la zone traitée à l’abri du soleil pendant le traitement et les 15 jours qui suivent. Si vous utilisez ce gel, demandez à votre pharmacien quelle crème solaire choisir. Si ce gel vous a déjà fait réagir, parlez-en à votre médecin avant d’en remettre.
 
 ## Octocrylène et grossesse
 
@@ -100,4 +100,3 @@ Hooli lit les ingrédients, pas la date : l’âge de votre flacon, c’est à 
 - Anses, proposition de restreindre l’octocrylène dans les cosmétiques (2025).
 - Agence norvégienne de l’environnement, sur la transmission de la proposition à la Commission européenne (novembre 2026).
 - Agence européenne des médicaments, réévaluation des gels de kétoprofène (2010), et De Groot et Roberts, *Contact and photocontact allergy to octocrylene: a review* (2014).
-- ANSM, lettre aux professionnels de santé sur les gels de kétoprofène (2016).

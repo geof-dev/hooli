@@ -30,12 +30,6 @@ it('is written in English and French, and complete', function (string $kind, str
             ->and(count($topic->faq))->toBeGreaterThanOrEqual(3)
             ->and(count($topic->related))->toBeGreaterThanOrEqual(2)
             ->and(array_key_last($topic->contents))->toBe('sources');
-        // No word that frightens, anywhere a reader looks: the text, the titles, the description, the key points, the
-        // FAQ, and the facts card, in the app's words or, on a French page, the page's own.
-        $read = mb_strtolower(collect([$text, $topic->title, $topic->seoTitle, $topic->short, $topic->description, $topic->points, $topic->labels, $topic->faq, $topic->facts()])->flatten()->implode(' '));
-        foreach (['toxic', 'toxique', 'poison'] as $word) {
-            expect(str_contains($read, $word))->toBeFalse("$locale/$kind/$key says \"$word\"");
-        }
         foreach ($topic->kb as $id) {
             $fact = Kb::substance($id) ?? Kb::medicine($id);
             expect($fact)->not->toBeNull("$id isn't in the app's kb");
@@ -64,6 +58,33 @@ it('is written in English and French, and complete', function (string $kind, str
         }
     }
 })->with('topics');
+
+it('says no word that frightens, in any topic or guide', function () {
+    config(['hooli.show_drafts' => true]);
+    $frightening = [];
+
+    foreach (array_keys(config('hooli.locales')) as $locale) {
+        // Anywhere a reader looks: the titles, the description, the key points, the text, the FAQ, and the facts card,
+        // in the app's words or, on a French page, the page's own.
+        $pages = collect(config('hooli.topics'))
+            ->flatMap(fn (array $keys, string $kind) => array_map(fn (string $key) => Topic::get($kind, $key, $locale), $keys))
+            ->filter()
+            ->mapWithKeys(fn (Topic $topic) => ["$locale/$topic->kind/$topic->key" => [$topic->title, $topic->seoTitle, $topic->short,
+                $topic->description, $topic->points, $topic->html, $topic->faq, $topic->labels, $topic->facts()]])
+            ->merge(collect(config('hooli.guides'))->map(fn (string $key) => Guide::get($key, $locale))
+                ->mapWithKeys(fn (Guide $guide) => ["$locale/guides/$guide->key" => [$guide->title, $guide->short, $guide->description, $guide->points, $guide->html]]));
+        foreach ($pages as $page => $words) {
+            $read = mb_strtolower(strip_tags(collect($words)->flatten()->implode(' ')));
+            foreach (['toxic', 'toxique', 'poison'] as $word) {
+                if (str_contains($read, $word)) {
+                    $frightening[] = "$page: $word";
+                }
+            }
+        }
+    }
+
+    expect($frightening)->toBe([]);
+});
 
 it('links only to pages the site has, from every topic and every guide', function () {
     config(['hooli.show_drafts' => true]);

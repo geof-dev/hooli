@@ -40,7 +40,7 @@ facts:
 related: [conditions/pregnancy, ingredients/retinol, ingredients/parabens]
 faq:
   - q: "Quels filtres solaires sont des perturbateurs endocriniens ?"
-    a: "Plusieurs ont été examinés dans l’UE pour leurs effets hormonaux. Le 4-MBC est désormais interdit, car le comité scientifique européen a trouvé des preuves suffisantes qu’il peut agir sur la thyroïde et les œstrogènes. Les autres restent autorisés, certains seulement en plus petite quantité. Le Danemark a conclu en 2025 que l’oxybenzone en est un, et l’UE n’a pas encore décidé. Pour le comité, l’octinoxate en est probablement un, mais il reste sûr jusqu’à 10 %."
+    a: "Plusieurs ont été examinés dans l’UE pour leurs effets hormonaux. Le 4-MBC est désormais interdit, car le comité scientifique européen a trouvé des preuves suffisantes qu’il peut agir sur la thyroïde et les œstrogènes. Les autres restent autorisés, certains seulement en plus petite quantité. Le Danemark a conclu en 2025 que l’oxybenzone est un perturbateur endocrinien, et l’UE n’a pas encore décidé. Pour le comité, l’octinoxate en est probablement un, mais il reste sûr jusqu’à 10 %."
   - q: "Faut-il arrêter la crème solaire ?"
     a: "Non. La protection solaire compte. Si vous préférez éviter les filtres étudiés pour leurs effets hormonaux, choisissez une crème solaire minérale, à l’oxyde de zinc ou au dioxyde de titane, et continuez à l’utiliser."
   - q: "La crème solaire minérale est-elle meilleure ?"
@@ -100,7 +100,7 @@ Quand vous scannez une crème solaire ou une crème de jour, Hooli lit ses filtr
 
 - **La benzophénone-3, l’homosalate, l’octocrylène et l’octinoxate** sont classés « Bon à savoir », chacun avec sa note.
 - **Le 4-MBC** est classé « Mieux vaut remplacer » : un filtre UV aux effets hormonaux dans les études, que l’UE a décidé en 2024 d’interdire dans les cosmétiques.
-- **Si votre profil indique une grossesse**, la benzophénone-3 passe à « Mieux vaut remplacer », et les quatre reçoivent une note affichée en premier : pendant la grossesse ou quand vous essayez d’avoir un enfant, une crème solaire minérale est une alternative simple, et il faut continuer à protéger sa peau.
+- **Si votre profil indique une grossesse**, la benzophénone-3 passe à « Mieux vaut remplacer », et les quatre reçoivent une note en plus, affichée au-dessus de l’explication habituelle : pendant la grossesse ou quand vous essayez d’avoir un enfant, une crème solaire minérale est une alternative simple, et il faut continuer à protéger sa peau.
 
 Et à la question « Faut-il arrêter la crème solaire ? », la réponse de Hooli est non : la protection solaire compte. L’application est en anglais, en estonien et en russe.
 

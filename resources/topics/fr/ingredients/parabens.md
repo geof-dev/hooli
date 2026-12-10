@@ -98,7 +98,7 @@ On cherche souvent les parabènes avec les [phtalates](/fr/ingredients/phtalates
 Quand vous scannez un produit, Hooli lit sa liste d’ingrédients :
 
 - **Le propylparabène ou le butylparabène** est classé « Bon à savoir », avec une note : étudié pour de faibles effets semblables à ceux des œstrogènes, autorisé dans l’UE jusqu’à 0,14 %, et interdit dans les produits sans rinçage pour le siège des enfants de moins de trois ans.
-- **Si votre profil indique une grossesse**, une note s’affiche en premier pour les deux : autorisés, mais faciles à éviter pendant la grossesse ou quand vous essayez d’avoir un enfant, si vous préférez.
+- **Si votre profil indique une grossesse**, les deux reçoivent une note en plus, affichée au-dessus de l’explication habituelle : autorisés, mais faciles à éviter pendant la grossesse ou quand vous essayez d’avoir un enfant, si vous préférez.
 - **Un parabène interdit** est classé « Mieux vaut remplacer » : un produit vendu aujourd’hui dans l’UE ne devrait pas en contenir.
 - **Le méthylparabène et l’éthylparabène** apparaissent simplement comme des conservateurs : les notes de Hooli ne les signalent pas.
 

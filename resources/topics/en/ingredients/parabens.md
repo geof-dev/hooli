@@ -88,7 +88,7 @@ Parabens are often searched for alongside [phthalates](/ingredients/phthalates),
 When you scan a product, Hooli reads its ingredient list:
 
 - **Propylparaben or butylparaben** is tagged "Worth knowing": "Studied for weak oestrogen-like effects. Allowed in the EU up to 0.14%, and banned in leave-on products for the nappy area of children under three."
-- **With pregnancy in your profile**, both get a note shown first: "Allowed, but easy to avoid while you're pregnant or planning to be, if you'd rather."
+- **With pregnancy in your profile**, both get an extra note, above the usual explanation: "Allowed, but easy to avoid while you're pregnant or planning to be, if you'd rather."
 - **A banned paraben** is tagged "Better to swap": "Banned in EU cosmetics since 2014, because its safety could not be shown. A product sold in the EU today shouldn't contain it."
 - **Methylparaben and ethylparaben** are shown simply as preservatives: Hooli's own notes don't point them out.
 

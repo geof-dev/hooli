@@ -18,7 +18,7 @@ Le système endocrinien, c’est l’ensemble des glandes qui fabriquent les hor
 
 L’Organisation mondiale de la santé définit un perturbateur endocrinien comme une substance, ou un mélange de substances, qui modifie le fonctionnement de ce système et provoque de ce fait des effets néfastes. Certains imitent une hormone, comme les œstrogènes. D’autres en bloquent une. D’autres encore changent la quantité d’hormone que le corps fabrique, ou la vitesse à laquelle il l’élimine.
 
-Depuis 2023, les règles européennes sur les produits chimiques reconnaissent la perturbation endocrinienne comme un danger à part entière, pour la santé humaine et pour l’environnement, au même titre que la toxicité ou le caractère cancérogène.
+Depuis 2023, les règles européennes sur les produits chimiques reconnaissent la perturbation endocrinienne comme un danger à part entière, pour la santé humaine et pour l’environnement, au même titre que le caractère cancérogène.
 
 ## Pourquoi c’est important, et quand ça compte le plus
 
@@ -50,7 +50,7 @@ Les règles européennes sur les produits chimiques comptent parmi les plus stri
 - **Contact alimentaire.** L’Union européenne a interdit le bisphénol A dans les matériaux au contact des aliments, comme le revêtement des boîtes de conserve ou les gourdes. L’interdiction a été adoptée en 2024, et la plupart des produits devaient s’y conformer en juillet 2026.
 - **Tickets de caisse.** Le bisphénol A est restreint dans le papier thermique depuis 2020.
 - **Eau du robinet.** Les règles européennes fixent désormais des limites pour le bisphénol A et les PFAS dans l’eau potable.
-- **La France est allée plus loin.** Depuis le 1er janvier 2026, les cosmétiques contenant des PFAS ne peuvent plus y être fabriqués ni vendus.
+- **La France est allée plus loin.** Depuis le 1er janvier 2026, les cosmétiques contenant des PFAS ne peuvent plus y être fabriqués, et les magasins ont jusqu’à fin 2026 pour écouler les anciens stocks.
 
 Autorisé ne veut pas toujours dire idéal. Les limites sont fixées pour la population générale ; pendant une grossesse, ou pour les produits d’un bébé, choisir d’éviter certains ingrédients est une précaution raisonnable.
 

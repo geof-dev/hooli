@@ -86,7 +86,7 @@ Si vous avez utilisé une crème au rétinol avant de savoir que vous étiez enc
 Hooli reconnaît le rétinol, ses esters et le rétinal dans une liste d’ingrédients.
 
 - **Pour la plupart des gens**, la vitamine A est classée « Rien à signaler », avec une note : la vitamine A, utilisée contre les rides. Hooli n’indique aucune hormone pour elle : elle ne figure pas parmi les ingrédients que l’UE a inscrits pour leurs effets hormonaux possibles.
-- **Si votre profil indique une grossesse**, elle passe à « Bon à savoir », avec une note affichée en premier : les médecins conseillent souvent de mettre les rétinoïdes en pause, et d’éviter les compléments de vitamine A fortement dosés, quand vous essayez d’avoir un enfant et pendant la grossesse.
+- **Si votre profil indique une grossesse**, elle passe à « Bon à savoir », avec une note en plus, affichée au-dessus de l’explication habituelle : les médecins conseillent souvent de mettre les rétinoïdes en pause, et d’éviter les compléments de vitamine A fortement dosés, quand vous essayez d’avoir un enfant et pendant la grossesse.
 
 Hooli vous prévient aussi, sur son écran Today, quand une règle européenne change pour un produit que vous possédez, comme celle-ci. L’application est en anglais, en estonien et en russe.
 

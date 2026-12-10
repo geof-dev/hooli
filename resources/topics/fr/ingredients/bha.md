@@ -13,7 +13,7 @@ points:
   - "Ce BHA-ci est le butylhydroxyanisole, ou E 320 : un antioxydant qui empêche les graisses de rancir dans certains aliments et cosmétiques."
   - "Le BHA des exfoliants est autre chose : l’acide salicylique, un acide bêta-hydroxylé. Les notes de Hooli ne le signalent pas."
   - "En mars 2026, le comité scientifique européen a jugé le BHA sûr dans les cosmétiques jusqu’à 0,07 %, et les données sur les hormones trop fragiles pour conclure."
-  - "L’UE prépare une règle qui fera de ces 0,07 % une limite légale. Dans l’alimentation, l’E 320 est autorisé, en quantité limitée."
+  - "L’UE prépare une règle qui ferait de ces 0,07 % une limite légale. Dans l’alimentation, l’E 320 est autorisé, en quantité limitée."
 kb: [bha]
 facts:
   bha:

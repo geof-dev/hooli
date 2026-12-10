@@ -85,7 +85,7 @@ If you used a retinol cream before you knew you were pregnant, don't panic: ment
 Hooli recognises retinol, its esters and retinal on an ingredient list.
 
 - **For most people**, vitamin A is tagged "No concern", with its note: "Vitamin A, used against wrinkles." Hooli shows no hormone for it: it isn't among the ingredients the EU listed for possible hormonal effects.
-- **With pregnancy in your profile**, it goes to "Worth knowing", with a note shown first: "Doctors often suggest pausing retinoids, and avoiding high-dose vitamin A supplements, while you try for a baby and during pregnancy."
+- **With pregnancy in your profile**, it goes to "Worth knowing", with an extra note, above the usual explanation: "Doctors often suggest pausing retinoids, and avoiding high-dose vitamin A supplements, while you try for a baby and during pregnancy."
 
 Hooli also tells you on its Today screen when an EU rule changes for something you own, as this one did.
 

@@ -2,47 +2,45 @@
 slug: cosmetic-ingredients-hormones
 title: "How Hooli rates ingredients, and the cosmetic ones that may affect hormones"
 short: Cosmetic ingredients
-description: "How Hooli decides an ingredient's level, what 'in lab studies' means, and the cosmetic ingredients studied for effects on hormones, with what EU rules say."
+description: "How Hooli decides an ingredient's level, what 'lab studies' means, and the cosmetic ingredients studied for effects on hormones, with what EU rules say."
 published: '2026-10-27'
 updated: '2026-12-10'
 points:
   - "Hooli gives each ingredient one of three levels: no concern, worth knowing, or better to swap. It goes by EU rules and scientific opinions, and by your situation."
   - "The evidence words say how an effect on a hormone was seen: in lab studies, in animal studies or in studies of people. The first two don't prove an effect on you."
   - "A few cosmetic ingredients are worth knowing: two parabens, some UV filters, triclosan, PFAS, and the phthalates that can hide in 'parfum'."
-  - "EU rules already ban or limit most of them. If you'd like to go further, start with creams, make-up and sunscreen, which stay on your skin for hours."
+  - "EU rules already ban or limit most of them. If you'd like to go further, start by reading the labels of what stays on your skin for hours, like creams and make-up."
 ---
 
 ## How Hooli decides a level
 
-Hooli reads a product's ingredients one by one, and gives each a level:
+Hooli is an app that scans the labels of products. It reads the ingredients one by one, and gives each a level:
 
 | Level | What it means |
 |---|---|
 | Better to swap | The EU has banned it in cosmetics, like lilial, or is phasing it out, like the silicone D4 |
-| Worth knowing | It's allowed, often within limits, but it was studied for effects on hormones, or the EU has listed it to be checked for them |
+| Worth knowing | It's allowed, often within limits, but it was studied for effects on hormones, the EU has listed it to be checked for them, or it matters in your situation, like retinol during pregnancy |
 | No concern | No known concern for hormones. That's most ingredients |
 
 Behind each level are EU rules and the opinions of Europe's scientific committees. Hooli's notes name their sources, so you can check them.
 
-**Your situation can raise a level.** Benzophenone-3, a UV filter, goes from "Worth knowing" to "Better to swap" during pregnancy. Triclosan does the same with a thyroid condition.
+**Your situation can raise a level.** Benzophenone-3, a UV filter, goes from "Worth knowing" to "Better to swap" during pregnancy. Triclosan does the same with a thyroid condition. That's Hooli's own precaution: EU rules don't ask for it.
 
 **When Hooli has no note on an ingredient**, it counts as no concern. For some products, notes written by AI fill the gap, and count in the score. The app marks them as not yet reviewed.
 
 ### From ingredients to a score
 
-A product starts at 100. Each ingredient worth knowing takes off 20 points, and each one better to swap takes off 40. One ingredient worth knowing is enough to keep the score at 68 or below, and one better to swap at 40 or below.
+A product's score is out of 100. Each ingredient worth knowing brings it down, and each one better to swap brings it down more. From 80 up, the product is at "No concern". From 50 to 79, it's "Worth knowing". Below 50, it's "Better to swap". In food, a lot of sugar counts too.
 
-From 80 up, the product is at "No concern". From 50 to 79, it's "Worth knowing". Below 50, it's "Better to swap". In food, a lot of sugar counts too.
-
-The score is about hormones, and nothing else: whether a cream suits your skin is for you to judge. A medicine is never marked "Better to swap". What's worth knowing in it is something to talk over with your doctor.
+The score is about hormones and your situation, not your skin: whether a cream suits you is for you to judge. A medicine is never marked "Better to swap". What's worth knowing in it is something to talk over with your doctor.
 
 ## What the evidence words mean
 
-Under "Studied for", Hooli names the hormone, and how the effect was seen. There are three answers, from the weakest to the strongest:
+In a scan's Ingredients tab, under "Hormones studied", Hooli names the hormone, and how the effect was seen. There are three answers, from the weakest to the strongest:
 
-- **In lab studies**: on cells, in a dish. There, propylparaben acts weakly like oestrogen.
-- **In animal studies**: in animals, often at high doses. That's how triclosan was studied, for thyroid hormones.
-- **In studies of people**: in people themselves. Some PFAS are linked to effects on thyroid hormones that way.
+- **Lab studies**: on cells, in a dish. There, propylparaben acts weakly like oestrogen.
+- **Animal studies**: in animals, often at high doses. That's how triclosan was studied, for thyroid hormones.
+- **Studies in people**: in people themselves. Some PFAS are linked to effects on thyroid hormones that way.
 
 In the app's words: "Lab studies show an effect on cells, animal studies on animals: neither proves an effect on you at the amounts in a product. Legal limits are set so a product is safe as sold."
 
@@ -71,7 +69,7 @@ Methylparaben and ethylparaben, the shorter parabens, are considered safe at the
 
 ### Benzophenone-3 and homosalate
 
-These are two of the [UV filters](/ingredients/sunscreen-filters) found in sunscreens and in some day creams. The EU's Scientific Committee on Consumer Safety reviewed them for hormonal effects, and both are now allowed only in lower amounts: benzophenone-3 since 2022, and homosalate since 2025, only in face products. A product with more than 0.5% benzophenone-3 must say "Contains Benzophenone-3" on its label. You may also see it as oxybenzone.
+These are two of the [UV filters](/ingredients/sunscreen-filters) found in sunscreens and in some day creams. The EU's Scientific Committee on Consumer Safety reviewed them, for their effects on hormones among others, and both are now allowed only in lower amounts: benzophenone-3 since 2022, and homosalate since 2025, only in face products. A product with more than 0.5% benzophenone-3 must say "Contains Benzophenone-3" on its label. You may also see it as oxybenzone.
 
 If you'd rather avoid them, mineral filters are an option: **Zinc Oxide** and **Titanium Dioxide** on the label. Whatever you choose, keep protecting your skin from the sun.
 
