@@ -29,8 +29,13 @@ it('is written in English and French, and complete', function (string $kind, str
             ->and(mb_strlen($topic->description))->toBeGreaterThanOrEqual(110)->toBeLessThanOrEqual(160)
             ->and(count($topic->faq))->toBeGreaterThanOrEqual(3)
             ->and(count($topic->related))->toBeGreaterThanOrEqual(2)
-            ->and(array_key_last($topic->contents))->toBe('sources')
-            ->and(mb_strtolower(strip_tags($topic->html)))->not->toContain('toxic')->not->toContain('toxique')->not->toContain('poison');
+            ->and(array_key_last($topic->contents))->toBe('sources');
+        // No word that frightens, anywhere a reader looks: the text, the titles, the description, the key points, the
+        // FAQ, and the facts card, in the app's words or, on a French page, the page's own.
+        $read = mb_strtolower(collect([$text, $topic->title, $topic->seoTitle, $topic->short, $topic->description, $topic->points, $topic->labels, $topic->faq, $topic->facts()])->flatten()->implode(' '));
+        foreach (['toxic', 'toxique', 'poison'] as $word) {
+            expect(str_contains($read, $word))->toBeFalse("$locale/$kind/$key says \"$word\"");
+        }
         foreach ($topic->kb as $id) {
             $fact = Kb::substance($id) ?? Kb::medicine($id);
             expect($fact)->not->toBeNull("$id isn't in the app's kb");
@@ -60,10 +65,6 @@ it('is written in English and French, and complete', function (string $kind, str
     }
 })->with('topics');
 
-it('starts every page as a draft', function (string $kind, string $key) {
-    expect(Topic::get($kind, $key, 'en')->live)->toBeFalse();
-})->with('topics');
-
 it('links only to pages the site has, from every topic and every guide', function () {
     config(['hooli.show_drafts' => true]);
     $path = fn (string $url) => rtrim(parse_url($url, PHP_URL_PATH) ?? '', '/') ?: '/';
@@ -87,10 +88,6 @@ it('links only to pages the site has, from every topic and every guide', functio
         foreach ($pages as $page => $html) {
             preg_match_all('/href="(\/[^"]*)"/', $html, $links);
             foreach ($links[1] as $link) {
-                // The ingredient pages are written in Task 8, which removes this exemption.
-                if (preg_match('#^(/fr)?/ingredients/#', $link)) {
-                    continue;
-                }
                 if (! in_array($path($link), $known, true)) {
                     $broken[] = "$page → $link";
                 }

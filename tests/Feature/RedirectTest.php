@@ -1,6 +1,9 @@
 <?php
 
 it('sends every old Estonian address to its English page, for good', function (string $from, string $to) {
+    // The progestins guide stands until the pill list is out; HubTest has where its Estonian address leads after that.
+    config(['hooli.topics.medicines' => []]);
+
     $this->get($from)->assertStatus(301)->assertRedirect($to)->assertHeaderMissing('Set-Cookie');
     $this->get($to)->assertOk();
 })->with([

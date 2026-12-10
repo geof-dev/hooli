@@ -14,9 +14,9 @@ it('has every guide in every language', function () {
 });
 
 it('shows a guide with its key points, its sections and the structured data search engines read', function () {
-    $guide = Guide::get('progestins-meningioma', 'fr');
+    $guide = Guide::get('endocrine-disruptors', 'fr');
 
-    $html = $this->get('/fr/guides/progestatifs-meningiome')->assertOk()
+    $html = $this->get('/fr/guides/perturbateurs-endocriniens')->assertOk()
         ->assertSee('<h1 id="guide-title" class="max-w-[17em] text-[clamp(38px,5.2vw,68px)] leading-[1.04]">'.e($guide->title).'</h1>', false)
         ->assertSee($guide->points[0])
         ->assertSee('Hooli fournit des informations, pas des avis médicaux.')
@@ -30,7 +30,7 @@ it('shows a guide with its key points, its sections and the structured data sear
         ->toContain('<meta property="og:type" content="article">')
         ->toContain('"@type":"Article"')
         ->toContain('"@type":"BreadcrumbList"')
-        ->toContain('<link rel="alternate" hreflang="en" href="'.url('/guides/progestins-meningioma').'">');
+        ->toContain('<link rel="alternate" hreflang="en" href="'.url('/guides/endocrine-disruptors').'">');
 });
 
 it('leads only to pages that exist', function () {
@@ -46,6 +46,9 @@ it('leads only to pages that exist', function () {
 });
 
 it('lists the guides on the home page and on the guides page', function () {
+    // The home lists them until the pill list and the ingredients list are out (PageTest): here, no topic is.
+    config(['hooli.topics' => ['ingredients' => [], 'medicines' => [], 'conditions' => []]]);
+
     $this->get('/')->assertSee('Guides for the bigger questions')
         ->assertSee('href="'.url('/guides/endocrine-disruptors').'"', false);
     $this->get('/fr/guides')->assertOk()

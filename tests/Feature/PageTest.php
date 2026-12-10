@@ -58,10 +58,11 @@ it('leaves a hub with no visible page out of the header, the home and the footer
 });
 
 it('leads to the pill list and the ingredients list once they are out, and to the guides until then', function () {
-    $topics = fn (array $medicines) => config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
-        'hooli.topics' => ['ingredients' => ['parabens', 'phthalates'], 'medicines' => $medicines, 'conditions' => []]]);
+    $topics = fn (array $medicines, array $ingredients = ['parabens', 'phthalates']) => config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
+        'hooli.topics' => ['ingredients' => $ingredients, 'medicines' => $medicines, 'conditions' => []]]);
 
-    // Nothing out: the guides.
+    // Nothing out (phthalates is a draft): the guides.
+    $topics([], ['phthalates']);
     $this->get('/')->assertSee('Guides for the bigger questions');
 
     // The ingredients list is out, the pill list isn't: the one, and the guides.
@@ -109,7 +110,7 @@ it('keeps the home\'s title short enough for search results, in every language',
 });
 
 it('tags each scan with one of the app\'s three levels', function () {
-    $scans = Str::between($this->get('/')->getContent(), 'aria-labelledby="scans-title"', '</section>');
+    $scans = Str::betweenFirst($this->get('/')->getContent(), 'aria-labelledby="scans-title"', '</section>');
     preg_match_all('/<span class="tag tag-(\w+)">([^<]+)<\/span>/', $scans, $tags, PREG_SET_ORDER);
 
     expect(array_map(fn (array $tag) => [$tag[1], $tag[2]], $tags))->toBe([
