@@ -17,7 +17,7 @@ points:
 kb: [octinoxate]
 labels:
   octinoxate: "Octinoxate (ethylhexyl methoxycinnamate)"
-related: [ingredients/sunscreen-filters, ingredients/oxybenzone, conditions/pregnancy]
+related: [ingredients/sunscreen-filters, ingredients/oxybenzone, ingredients/4-mbc, conditions/pregnancy]
 faq:
   - q: "What is ethylhexyl methoxycinnamate?"
     a: "It's the name octinoxate takes on a European ingredient list: a chemical filter that absorbs UVB rays. You'll find it in sunscreens, day creams, foundations and lip products. The United States calls it octinoxate."

@@ -21,7 +21,7 @@ facts:
   octinoxate:
     role: "Filtre UV"
     why: "Un filtre UV que l’UE a inscrit en 2019 parmi les ingrédients cosmétiques à évaluer pour leurs effets hormonaux."
-related: [ingredients/sunscreen-filters, ingredients/oxybenzone, conditions/pregnancy]
+related: [ingredients/sunscreen-filters, ingredients/oxybenzone, ingredients/4-mbc, conditions/pregnancy]
 faq:
   - q: "Qu’est-ce que l’Ethylhexyl Methoxycinnamate ?"
     a: "C’est le nom de l’octinoxate dans une liste d’ingrédients européenne : un filtre chimique qui absorbe les rayons UVB. On le trouve dans des crèmes solaires, des crèmes de jour, des fonds de teint et des produits pour les lèvres."
