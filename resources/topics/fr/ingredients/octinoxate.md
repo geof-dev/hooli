@@ -28,9 +28,9 @@ faq:
   - q: "L’octinoxate est-il interdit ?"
     a: "Pas dans l’UE, où il est autorisé jusqu’à 10 %. À Hawaï, la vente de crèmes solaires à l’octinoxate ou à l’oxybenzone est interdite depuis 2021, pour protéger les récifs de corail."
   - q: "L’octinoxate est-il un perturbateur endocrinien ?"
-    a: "Il agit sur les hormones : le comité scientifique européen le dit « actif sur le système endocrinien », d’après des études sur des cellules et des animaux. Ce même comité juge sûre la quantité présente dans un cosmétique, jusqu’à 10 %."
+    a: "Probablement, selon le comité scientifique européen, d’après des études sur des cellules et des animaux. Ce même comité juge sûre la quantité présente dans un cosmétique, jusqu’à 10 %."
   - q: "Peut-on utiliser de l’octinoxate enceinte ?"
-    a: "Il est autorisé dans l’UE, et jugé sûr jusqu’à 10 %. Par simple précaution, Hooli suggère une crème solaire minérale, à l’oxyde de zinc ou au dioxyde de titane, pendant la grossesse ou le projet de bébé."
+    a: "Il est autorisé dans l’UE, et jugé sûr jusqu’à 10 %. Par simple précaution, Hooli suggère une crème solaire minérale, à l’oxyde de zinc ou au dioxyde de titane, pendant la grossesse ou quand vous essayez d’avoir un enfant."
 ---
 
 ## Qu’est-ce que l’octinoxate ?
@@ -58,23 +58,23 @@ Si vous voulez l’éviter, c’est donc votre trousse de maquillage qu’il fau
 
 Il peut agir sur les hormones. Savoir s’il le fait chez vous, à la dose d’une crème, est une autre question.
 
-**Sur les œstrogènes.** Chez le rat, il a eu un léger effet semblable à celui des œstrogènes, retrouvé aussi sur des cellules. Le comité scientifique européen pour la sécurité des consommateurs (CSSC) relève également un faible effet contre les hormones masculines. Il décrit l’octinoxate comme une substance « active sur le système endocrinien ».
+**Sur les œstrogènes.** Chez le rat, il a eu un effet semblable à celui des œstrogènes, retrouvé aussi sur des cellules. Le comité scientifique européen pour la sécurité des consommateurs (CSSC) relève également un faible effet contre les hormones masculines. Il décrit l’octinoxate comme une substance « active sur le système endocrinien », et « probablement un perturbateur endocrinien ».
 
 **Sur la thyroïde.** Dans plusieurs études sur le rat, l’octinoxate a fait baisser la T4, l’une des deux principales hormones thyroïdiennes. D’autres mesures, comme la TSH, ont changé dans certaines études et pas dans d’autres.
 
-**Chez l’humain.** Dans une étude de deux semaines, 32 volontaires ont appliqué sur tout le corps une crème contenant 10 % d’octinoxate et deux autres filtres. Il est passé dans leur sang, mais leurs hormones thyroïdiennes n’ont pas changé de façon notable.
+**Chez l’humain.** L’étude de deux semaines présentée sur notre [page sur l’oxybenzone](/fr/ingredients/oxybenzone) portait aussi sur l’octinoxate. Il est passé dans le sang des volontaires, mais leurs hormones thyroïdiennes n’ont pas changé de façon notable.
 
 ## Pourquoi l’UE le juge sûr
 
-Parce que la dose change tout. Les rats de ces études en avalaient beaucoup : dans l’une d’elles, au moins 500 milligrammes par kilo de poids, chaque jour. Sur la peau humaine, le CSSC compte que moins d’un demi pour cent de l’octinoxate d’une crème passe au travers.
+Parce que la dose change tout. Les rats de ces études en avalaient beaucoup : dans l’une d’elles, au moins 500 milligrammes par kilo de poids, chaque jour. Sur la peau humaine, le CSSC estime que moins d’un demi pour cent de l’octinoxate d’une crème passe au travers.
 
-Le CSSC a tout examiné entre 2024 et 2025. Sa première version laissait un doute sur un autre point, l’effet sur les gènes. Une étude fournie par les fabricants l’a levé, et l’avis final de juin 2025 est clair : l’octinoxate est sûr jusqu’à 10 % dans les crèmes solaires et les produits pour le visage, les mains et les lèvres, sprays compris, et pour les enfants aussi.
+Le CSSC a tout examiné entre 2024 et 2025. La première version de son avis laissait un doute sur un autre point, l’effet sur les gènes. Une étude fournie par les fabricants l’a levé, et l’avis final de juin 2025 est clair : l’octinoxate est sûr jusqu’à 10 % dans les crèmes solaires et les produits pour le visage, les mains et les lèvres, sprays compris, et pour les enfants aussi.
 
 C’est pourquoi sa limite n’a pas bougé, à la différence de celle de l’[oxybenzone](/fr/ingredients/oxybenzone) ou de l’[homosalate](/fr/ingredients/homosalate). En 2019, l’UE l’avait inscrit sur la liste des ingrédients cosmétiques à vérifier pour leurs effets hormonaux : voilà le résultat de la vérification.
 
 ## Pourquoi Hawaï l’a interdit
 
-Pour ses récifs de corail. Depuis le 1er janvier 2021, aucun magasin n’y vend sans ordonnance de crème solaire à l’octinoxate ou à l’oxybenzone. Le maquillage pour le visage n’est pas concerné. L’avis européen, lui, ne porte pas sur l’environnement : les deux ne se contredisent pas.
+Pour ses récifs de corail. Depuis le 1er janvier 2021, aucun magasin ne peut y vendre sans ordonnance une crème solaire à l’octinoxate ou à l’oxybenzone. Le maquillage pour le visage n’est pas concerné. L’avis européen, lui, ne porte pas sur l’environnement : les deux ne se contredisent pas.
 
 ## Octinoxate et grossesse
 

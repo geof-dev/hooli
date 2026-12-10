@@ -24,7 +24,7 @@ faq:
   - q: "Does sunscreen with octocrylene go off?"
     a: "It changes slowly. A 2021 study found that the benzophenone in octocrylene sunscreens increases as they age. Use yours within the time on the label, and start the summer with a fresh one."
   - q: "Can I use octocrylene with ketoprofen gel?"
-    a: "Ask your pharmacist. Ketoprofen makes the skin react to light, and some people who've reacted to it also react to octocrylene. The European Medicines Agency asked for a warning about using the two together."
+    a: "Ask your pharmacist which sunscreen to choose. Ketoprofen can make the skin react to light, and some people who've reacted to it also react to octocrylene. If you've ever reacted to it, talk to your doctor before using it again."
 ---
 
 ## What is octocrylene?
@@ -39,13 +39,13 @@ This is the reason Hooli points it out. Octocrylene can carry traces of another 
 
 In 2021, researchers tested sixteen sunscreens with octocrylene. New, they contained 39 milligrams of benzophenone per kilo on average: about 0.004%. After tests that imitate ageing, the average was 75. A sunscreen without octocrylene contained none they could detect.
 
-Benzophenone is studied for effects on hormones, and the World Health Organization's cancer agency lists it as possibly carcinogenic, from studies in animals. Since 2022, the EU requires it to stay at trace level in products with octocrylene.
+Benzophenone is studied for effects on hormones, and the World Health Organization's cancer agency lists it as possibly carcinogenic, from studies in animals. The EU has banned it as a cosmetic ingredient since December 2023: only the traces that come with octocrylene are allowed.
 
 For you, it comes down to one habit: **don't keep a sunscreen for years.** The small open-jar symbol, such as "12M", says how many months it lasts once opened.
 
 ## Is octocrylene an endocrine disruptor?
 
-There's little sign of it. Of the filters Hooli points out, it's the only one that isn't listed for any hormone.
+For people, there's little sign of it. Of the filters Hooli points out, it's the only one that isn't listed for any hormone.
 
 In 2021, the EU's Scientific Committee on Consumer Safety (SCCS) noted that some animal studies suggested an effect, but not conclusively. British experts reviewed the same question. In two rat tests, one for oestrogen and one for male hormones, they saw no effect, and they judged the signs from lab tests weak.
 
@@ -58,7 +58,7 @@ It might, for the environment.
 - **Today**, the EU allows up to 10%, or 9% in aerosol sprays.
 - **In July 2025**, France proposed to restrict it to less than 0.001% in any cosmetic: in practice, a ban. Octocrylene washes off in the shower and at the beach, and can harm life in the water.
 - **By November 2026**, both expert committees of the European Chemicals Agency had backed the idea, and sent it to the European Commission.
-- **Next**, the Commission decides, once the EU countries and the Parliament have had their say. Nothing is adopted yet. The proposal gives manufacturers two years to change.
+- **Next**, the Commission decides, once the EU countries and the Parliament have had their say. Nothing is adopted yet.
 
 So you don't need to act today, and many sunscreens already do without it.
 
@@ -66,7 +66,7 @@ So you don't need to act today, and many sunscreens already do without it.
 
 Ketoprofen is an anti-inflammatory gel for sprains and sore joints. It can make the skin react to sunlight, and some people become allergic. Among people with that allergy, between a quarter and four in five also reacted to octocrylene.
 
-If you use a ketoprofen gel, or have ever reacted to one, ask your pharmacist which sunscreen to choose.
+If you use a ketoprofen gel, keep the treated skin out of the sun, during the treatment and for two weeks after, and ask your pharmacist which sunscreen to choose. If you've ever reacted to one, talk to your doctor before using it again.
 
 ## Octocrylene in pregnancy
 
@@ -89,9 +89,11 @@ Hooli reads the ingredients, not the date: how old your bottle is, only you can 
 
 - Commission Regulation (EU) 2022/1176, on benzophenone-3 and octocrylene.
 - SCCS opinion on octocrylene (2021).
+- Commission Regulation (EU) 2023/1490, banning benzophenone, among others, in cosmetics.
 - UK Scientific Advisory Group on Chemical Safety (SAG-CS), opinion on octocrylene in cosmetic products (2023), also on ketoprofen.
 - Downs and others, *Benzophenone accumulates over time from the degradation of octocrylene in commercial sunscreen products* (2021).
 - International Agency for Research on Cancer, Monographs, volume 101, on benzophenone (2013).
 - Anses, France's proposal to restrict octocrylene in cosmetics (2025).
 - Norwegian Environment Agency, on the proposal sent to the European Commission (November 2026).
 - European Medicines Agency, review of ketoprofen gels (2010), and De Groot and Roberts, *Contact and photocontact allergy to octocrylene: a review* (2014).
+- ANSM, France's medicines agency, letter to health professionals on ketoprofen gels (2016).

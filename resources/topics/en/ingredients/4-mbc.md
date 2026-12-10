@@ -26,7 +26,7 @@ faq:
   - q: "I've used a sunscreen with 4-MBC. Should I worry?"
     a: "The EU banned it because its safety couldn't be shown. The effects were seen in animals, and short studies in people found no change in thyroid hormones. Replace the sunscreen, and if you have questions about your health, ask your doctor."
   - q: "Which other sunscreen filters are banned in the EU?"
-    a: "Cosmetics in the EU may only use the filters on an official list, so any filter that isn't on it is banned. 4-MBC was on that list until 2024. Others, like oxybenzone and homosalate, are still on it with lower limits."
+    a: "Cosmetics in the EU may only use the filters on an official list, so any filter that isn't on it is banned. 4-MBC was on that list until 2025. Others, like oxybenzone and homosalate, are still on it with lower limits."
 ---
 
 ## What is 4-MBC?
@@ -49,7 +49,7 @@ Without a safe amount to set, the only option left was to ban it. The EU's chemi
 
 ## What the studies found
 
-**In animals**, the thyroid is where the effects are clearest. Rats given 4-MBC by mouth had a heavier thyroid and different levels of thyroid hormones. Other studies saw changes linked to oestrogen, and to reproduction.
+**In animals**, the thyroid is where the effects are clearest. Rats given 4-MBC by mouth had a heavier thyroid and different levels of thyroid hormones. Other studies saw changes linked to oestrogen, and to reproduction. The doses were much higher than a sunscreen's: for the thyroid, mostly 50 milligrams per kilo of body weight a day, or more.
 
 **In people**, there's little, and it's reassuring as far as it goes. In two studies, volunteers used a cream with 6% or 10% 4-MBC on their skin for up to two weeks. No meaningful change in their thyroid hormones was found. They were short studies on a few dozen people, so they can't speak for years of use.
 
@@ -69,7 +69,7 @@ So the likeliest place to meet it now is a bottle bought on a trip, ordered from
 
 ## What to do if you find 4-MBC on your sunscreen
 
-1. **Don't panic.** It was legal when it was sold, and the EU gave shops a year to sell what was left.
+1. **There's no urgency.** It was legal when it was sold, and the EU gave shops a year to sell what was left.
 2. **Replace it**, rather than finish it. A bottle from before the ban is probably past its best anyway: look for the open-jar symbol, such as "12M", which gives its life in months once opened.
 3. **Don't empty it down the sink.** Follow your town's advice for leftover cosmetics.
 4. **Until you have a new one, use shade, a hat and clothes.** Keep protecting your skin from the sun.
@@ -82,7 +82,7 @@ Any sunscreen sold legally in the EU today is free of 4-MBC, so you can start wi
 
 Hooli tags 4-MBC "Better to swap", whatever your profile says. The Why tab explains: "A UV filter with hormonal effects in studies. The EU decided in 2024 to ban it in cosmetics." Under "Hormones studied", in the Ingredients tab, it's listed for oestrogen and thyroid hormones, with "Animal studies".
 
-The Swaps tab then offers sun products with a better score for you, from open databases like Open Beauty Facts.
+The Swaps tab then looks for products of the same kind that score better for you, in open databases like Open Beauty Facts.
 
 ## Sources
 
@@ -91,4 +91,4 @@ The Swaps tab then offers sun products with a better score for you, from open da
 - European Chemicals Agency, 4-MBC identified as a substance of very high concern (2021), on the Candidate List since January 2022.
 - Great Britain, Cosmetic Products Regulation (EC) No 1223/2009 (Restriction of Chemical Substances) (Amendment and Transitional Provisions) Regulations 2026.
 - UK Scientific Advisory Group on Chemical Safety (SAG-CS), opinion on 4-MBC (2025), also for the United States and Canada.
-- Australia's Therapeutic Goods Administration, safety review of 4-MBC (2026).
+- Australia's Therapeutic Goods Administration, consultation on 4-MBC (September 2026).

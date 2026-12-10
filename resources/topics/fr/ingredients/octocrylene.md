@@ -28,7 +28,7 @@ faq:
   - q: "Une crème solaire à l’octocrylène se périme-t-elle ?"
     a: "Elle évolue lentement. Une étude de 2021 a montré que la benzophénone y augmente avec le temps. Utilisez la vôtre dans le délai indiqué sur l’emballage, et commencez l’été avec un flacon neuf."
   - q: "Octocrylène et kétoprofène : que faut-il savoir ?"
-    a: "Le kétoprofène en gel rend la peau sensible à la lumière, et une partie des personnes qui y ont réagi réagissent aussi à l’octocrylène. Demandez à votre pharmacien quelle crème solaire choisir."
+    a: "Le kétoprofène en gel peut faire réagir la peau à la lumière, et une partie des personnes qui y ont réagi réagissent aussi à l’octocrylène. Demandez à votre pharmacien quelle crème solaire choisir. S’il vous a déjà fait réagir, parlez-en à votre médecin avant d’en remettre."
 ---
 
 ## Qu’est-ce que l’octocrylène ?
@@ -43,13 +43,13 @@ C’est pour cela que Hooli le signale. L’octocrylène peut apporter des trace
 
 En 2021, une équipe de chercheurs a analysé seize crèmes solaires à l’octocrylène. Neuves, elles contenaient en moyenne 39 milligrammes de benzophénone par kilo, soit environ 0,004 %. Après un vieillissement accéléré, 75. Une crème sans octocrylène n’en contenait pas de quantité détectable.
 
-La benzophénone est étudiée pour ses effets hormonaux, et l’agence de l’OMS sur le cancer la classe comme peut-être cancérogène, d’après des études sur l’animal. Depuis 2022, l’UE exige qu’elle reste à l’état de traces dans les produits à l’octocrylène.
+La benzophénone est étudiée pour ses effets hormonaux, et l’agence de l’OMS sur le cancer la classe comme peut-être cancérogène, d’après des études sur l’animal. L’UE l’interdit comme ingrédient dans les cosmétiques depuis décembre 2023 : seules les traces apportées par l’octocrylène sont tolérées.
 
 Pour vous, cela tient en une habitude : **ne gardez pas une crème solaire pendant des années.** Le petit pot ouvert sur l’emballage, avec par exemple « 12M », indique combien de mois elle se garde une fois ouverte.
 
 ## L’octocrylène est-il un perturbateur endocrinien ?
 
-Il y en a peu de signes. De tous les filtres que Hooli signale, c’est le seul dont la fiche n’indique aucune hormone.
+Pour l’être humain, il y en a peu de signes. De tous les filtres que Hooli signale, c’est le seul dont la fiche n’indique aucune hormone.
 
 En 2021, le comité scientifique européen pour la sécurité des consommateurs (CSSC) a relevé que certaines études sur l’animal suggéraient un effet, sans permettre de conclure. Les experts britanniques ont examiné la même question : dans deux tests sur le rat, l’un pour les œstrogènes, l’autre pour les hormones masculines, ils n’ont vu aucun effet, et ils jugent faibles les signes observés en laboratoire.
 
@@ -62,7 +62,7 @@ C’est possible, pour l’environnement.
 - **Aujourd’hui**, l’UE l’autorise jusqu’à 10 %, ou 9 % dans les aérosols.
 - **En juillet 2025**, la France a proposé de le limiter à moins de 0,001 % dans tous les cosmétiques : en pratique, une interdiction. L’Anses, qui a préparé le dossier, explique qu’il part avec l’eau de la douche et de la baignade, se retrouve dans les eaux usées et les boues des stations d’épuration, et présente des risques pour la vie aquatique.
 - **En novembre 2026**, les deux comités d’experts de l’Agence européenne des produits chimiques avaient approuvé l’idée, et l’avaient transmise à la Commission européenne.
-- **Ensuite**, la Commission décidera, une fois consultés les États membres, le Parlement et le Conseil. Rien n’est encore adopté. La proposition laisse deux ans aux fabricants pour s’adapter.
+- **Ensuite**, la Commission décidera, une fois consultés les États membres, le Parlement et le Conseil. Rien n’est encore adopté.
 
 Rien ne vous oblige donc à agir aujourd’hui, et beaucoup de crèmes solaires s’en passent déjà.
 
@@ -70,7 +70,7 @@ Rien ne vous oblige donc à agir aujourd’hui, et beaucoup de crèmes solaires 
 
 Le kétoprofène est un anti-inflammatoire en gel, pour les entorses et les articulations douloureuses. Il peut faire réagir la peau au soleil, et certaines personnes y deviennent allergiques. Parmi elles, entre un quart et quatre sur cinq réagissaient aussi à l’octocrylène.
 
-L’Agence du médicament (ANSM) rappelle de garder la zone traitée à l’abri du soleil pendant le traitement et les deux semaines qui suivent. Si vous utilisez ce gel, ou s’il vous a déjà fait réagir, demandez à votre pharmacien quelle crème solaire choisir.
+L’Agence du médicament (ANSM) rappelle qu’il faut garder la zone traitée à l’abri du soleil pendant le traitement et les deux semaines qui suivent. Si vous utilisez ce gel, demandez à votre pharmacien quelle crème solaire choisir. S’il vous a déjà fait réagir, parlez-en à votre médecin avant d’en remettre.
 
 ## Octocrylène et grossesse
 
@@ -93,10 +93,11 @@ Hooli lit les ingrédients, pas la date : l’âge de votre flacon, c’est à 
 
 - Commission Regulation (EU) 2022/1176 : règlement (UE) 2022/1176 de la Commission, sur la benzophénone-3 et l’octocrylène.
 - Avis du CSSC sur l’octocrylène (2021).
+- Règlement (UE) 2023/1490 de la Commission, interdisant notamment la benzophénone dans les cosmétiques.
 - Comité scientifique britannique SAG-CS, avis sur l’octocrylène dans les cosmétiques (2023), qui traite aussi du kétoprofène.
 - Downs et coll., *Benzophenone accumulates over time from the degradation of octocrylene in commercial sunscreen products* (2021).
 - Centre international de recherche sur le cancer, Monographies, volume 101, sur la benzophénone (2013).
 - Anses, proposition de restreindre l’octocrylène dans les cosmétiques (2025).
 - Agence norvégienne de l’environnement, sur la transmission de la proposition à la Commission européenne (novembre 2026).
 - Agence européenne des médicaments, réévaluation des gels de kétoprofène (2010), et De Groot et Roberts, *Contact and photocontact allergy to octocrylene: a review* (2014).
-- ANSM, rappel des règles de bon usage du kétoprofène en gel (2014).
+- ANSM, lettre aux professionnels de santé sur les gels de kétoprofène (2016).

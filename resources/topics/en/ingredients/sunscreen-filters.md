@@ -27,11 +27,11 @@ facts:
 related: [conditions/pregnancy, ingredients/retinol, ingredients/parabens]
 faq:
   - q: "Which sunscreen ingredients are endocrine disruptors?"
-    a: "Several were reviewed in the EU for hormonal effects. 4-MBC is now banned, because the EU's scientific committee found sufficient evidence that it may act on the thyroid and oestrogen. The others are still allowed, some only in lower amounts."
+    a: "Several were reviewed in the EU for hormonal effects. 4-MBC is now banned, because the EU's scientific committee found sufficient evidence that it may act on the thyroid and oestrogen. The others are still allowed, some only in lower amounts. Denmark concluded in 2025 that oxybenzone is one, and the EU hasn't decided yet. The committee calls octinoxate likely one, but safe up to 10%."
   - q: "Should I stop wearing sunscreen?"
     a: "No. Sun protection matters. If you'd rather avoid the filters studied for hormonal effects, choose a mineral sunscreen with zinc oxide or titanium dioxide, and keep using it."
   - q: "Is mineral sunscreen better?"
-    a: "Mineral filters, zinc oxide and titanium dioxide, weren't among the filters the EU listed for review of hormonal effects, and the US FDA has proposed them as the two filters it recognises as safe and effective. The best sunscreen is still the one you'll put on every day."
+    a: "Mineral filters, zinc oxide and titanium dioxide, weren't among the filters the EU listed for review of hormonal effects, and the US FDA has proposed to recognise both as safe and effective. The best sunscreen is still the one you'll put on every day."
   - q: "Do sunscreen filters get into the blood?"
     a: "Some do, in small amounts: an FDA study found six chemical filters in the blood after a single use. The FDA stresses that being absorbed doesn't mean an ingredient is unsafe, and it still urges people to use sunscreen."
 ---
@@ -52,10 +52,10 @@ Sunscreens protect your skin with UV filters: chemical ones, and the two mineral
 
 The EU's Scientific Committee on Consumer Safety (SCCS) reviewed each of these filters, and the Commission turned its advice into law.
 
-- **Benzophenone-3.** In 2021 the SCCS found it wasn't safe at the old limit of 6% in body sunscreens. Since 2022 it is allowed up to 6% in face, hand and lip products, 2.2% in body products and sprays, and 0.5% elsewhere. A product with more than 0.5% must say "Contains Benzophenone-3". The SCCS called the evidence on its hormonal effects inconclusive.
+- **Benzophenone-3.** In 2021 the SCCS found it wasn't safe at the old limit of 6% in body sunscreens. Since 2022 it is allowed up to 6% in face, hand and lip products, 2.2% in body products and sprays, and 0.5% elsewhere. A product with more than 0.5% must say "Contains Benzophenone-3". The SCCS called the evidence on its hormonal effects inconclusive. In 2025, Denmark's review concluded that it's an endocrine disruptor; the EU hasn't decided yet.
 - **Homosalate.** The SCCS found the old limit of 10% wasn't safe, but 7.34% in face products was. Since 1 July 2025, products sold in the EU must keep to that.
 - **Octocrylene.** Allowed up to 10%, or 9% in sprays with a propellant. It can contain benzophenone, an impurity also studied for hormonal effects, which must now be kept at trace level.
-- **Octinoxate.** In 2025 the SCCS found oestrogen-like effects, and weak effects against male hormones, in lab and animal studies. It still concluded that octinoxate is safe up to 10%, the current limit.
+- **Octinoxate.** In 2025 the SCCS found oestrogen-like effects, and weak effects against male hormones, in lab and animal studies, and called octinoxate likely an endocrine disruptor. It still concluded that it's safe up to 10%, the current limit.
 - **4-MBC.** In 2022 the SCCS found sufficient evidence that it may act as an endocrine disruptor, on the thyroid and on oestrogen, and couldn't set a safe amount. The EU banned it: since 1 May 2025 no new product may contain it, and since 1 May 2026 none may be sold.
 
 ## Do sunscreen filters get into the body?
@@ -94,6 +94,7 @@ And to the question "Should I stop wearing sunscreen?", Hooli's answer is "No, s
 ## Sources
 
 - SCCS opinion on benzophenone-3 (2021).
+- European Chemicals Agency, Denmark's evaluation of benzophenone-3 (oxybenzone) under REACH (August 2025).
 - Commission Regulation (EU) 2022/1176, on benzophenone-3 and octocrylene.
 - SCCS opinion on homosalate (2021), and its scientific advice on homosalate (2021).
 - Commission Regulation (EU) 2022/2195, on homosalate.

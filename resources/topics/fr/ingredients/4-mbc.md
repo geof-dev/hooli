@@ -30,7 +30,7 @@ faq:
   - q: "J’ai utilisé une crème solaire au 4-MBC : faut-il s’inquiéter ?"
     a: "L’UE l’a interdit parce que sa sûreté n’a pas pu être démontrée. Les effets ont été vus chez l’animal, et de courtes études chez l’humain n’ont pas montré de changement des hormones thyroïdiennes. Remplacez la crème, et parlez de vos questions à votre médecin."
   - q: "Quels autres filtres solaires sont interdits dans l’UE ?"
-    a: "Un cosmétique vendu dans l’UE ne peut utiliser que les filtres d’une liste officielle : tous les autres sont interdits. Le 4-MBC y figurait jusqu’en 2024. D’autres, comme l’oxybenzone et l’homosalate, y sont toujours, avec des limites plus basses."
+    a: "Un cosmétique vendu dans l’UE ne peut utiliser que les filtres d’une liste officielle : tous les autres sont interdits. Le 4-MBC y figurait jusqu’en 2025. D’autres, comme l’oxybenzone et l’homosalate, y sont toujours, avec des limites plus basses."
 ---
 
 ## Qu’est-ce que le 4-MBC ?
@@ -53,7 +53,7 @@ Faute de dose sûre à fixer, il ne restait que l’interdiction. L’Agence eur
 
 ## Ce que les études ont montré
 
-**Chez l’animal**, c’est sur la thyroïde que les effets sont les plus nets. Chez des rats qui avalaient du 4-MBC, la thyroïde était plus lourde et les hormones thyroïdiennes différentes. D’autres études ont vu des changements liés aux œstrogènes et à la reproduction.
+**Chez l’animal**, c’est sur la thyroïde que les effets sont les plus nets. Chez des rats qui avalaient du 4-MBC, la thyroïde était plus lourde et les hormones thyroïdiennes différentes. D’autres études ont vu des changements liés aux œstrogènes et à la reproduction. Les doses étaient bien plus fortes que celles d’une crème solaire : pour la thyroïde, le plus souvent 50 milligrammes par kilo de poids et par jour, ou plus.
 
 **Chez l’humain**, on a peu de données, plutôt rassurantes. Dans deux études, des volontaires ont appliqué une crème à 6 ou 10 % de 4-MBC pendant deux semaines au plus : leurs hormones thyroïdiennes n’ont pas changé de façon notable. Mais ces études, courtes, portaient sur quelques dizaines de personnes. Elles ne disent rien de plusieurs années d’utilisation.
 
@@ -73,7 +73,7 @@ Si vous en croisez aujourd’hui, ce sera donc sur un flacon rapporté de voyage
 
 ## Que faire si votre crème solaire en contient ?
 
-1. **Pas de panique.** Elle était légale quand elle a été vendue, et l’UE a laissé un an aux magasins pour écouler les stocks.
+1. **Rien d’urgent.** Elle était légale quand elle a été vendue, et l’UE a laissé un an aux magasins pour écouler les stocks.
 2. **Remplacez-la** plutôt que de la finir. Un flacon d’avant l’interdiction a sans doute fait son temps : le petit pot ouvert, avec par exemple « 12M », indique sa durée de vie en mois après ouverture.
 3. **Ne la videz pas dans l’évier.** Suivez les consignes de tri de votre commune.
 4. **D’ici là, misez sur l’ombre, un chapeau et des vêtements.** Continuez à protéger votre peau du soleil.
@@ -86,7 +86,7 @@ Toutes les crèmes solaires vendues légalement dans l’UE sont désormais sans
 
 Hooli classe le 4-MBC « Mieux vaut remplacer », quel que soit votre profil. L’onglet « Why » explique qu’il a des effets hormonaux dans les études, et que l’UE a décidé en 2024 de l’interdire. Sous « Hormones studied », dans l’onglet « Ingredients », il figure pour les œstrogènes et les hormones thyroïdiennes, d’après des études sur l’animal.
 
-L’onglet « Swaps » propose ensuite des produits solaires mieux notés pour vous, tirés de bases ouvertes comme Open Beauty Facts. L’application est en anglais, en estonien et en russe.
+L’onglet « Swaps » cherche ensuite des produits du même type mieux notés pour vous, dans des bases ouvertes comme Open Beauty Facts. L’application est en anglais, en estonien et en russe.
 
 ## Sources
 
@@ -95,4 +95,4 @@ L’onglet « Swaps » propose ensuite des produits solaires mieux notés pour
 - Agence européenne des produits chimiques, identification du 4-MBC comme substance extrêmement préoccupante (2021), sur la liste candidate depuis janvier 2022.
 - Grande-Bretagne, Cosmetic Products Regulation (EC) No 1223/2009 (Restriction of Chemical Substances) (Amendment and Transitional Provisions) Regulations 2026.
 - Comité scientifique britannique SAG-CS, avis sur le 4-MBC (2025), aussi pour les États-Unis et le Canada.
-- Therapeutic Goods Administration (Australie), évaluation de la sûreté du 4-MBC (2026).
+- Therapeutic Goods Administration (Australie), consultation sur le 4-MBC (septembre 2026).

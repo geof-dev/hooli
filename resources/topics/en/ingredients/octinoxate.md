@@ -24,7 +24,7 @@ faq:
   - q: "Is octinoxate banned?"
     a: "Not in the EU, where it's allowed up to 10%. Hawaii has banned the sale of sunscreens with octinoxate or oxybenzone since 2021, to protect its coral reefs."
   - q: "Is octinoxate an endocrine disruptor?"
-    a: "It acts on hormones: the EU's scientific committee calls it endocrine-active, because of studies on cells and animals. The same committee found that the amount in a cosmetic, up to 10%, is safe."
+    a: "Probably, according to the EU's scientific committee, from studies on cells and animals. The same committee found that the amount in a cosmetic, up to 10%, is safe."
   - q: "Is octinoxate safe in pregnancy?"
     a: "It's allowed in the EU, and found safe up to 10%. As a simple precaution, Hooli suggests a mineral sunscreen with zinc oxide or titanium dioxide while you're pregnant or planning to be."
 ---
@@ -52,11 +52,11 @@ So if you'd like to avoid it, your make-up bag is the place to look first.
 
 It can act on hormones. Whether it does so in you, at the amount in a cream, is another question.
 
-**On oestrogen.** In rats, it had a mild oestrogen-like effect, and the same showed up on cells. The EU's Scientific Committee on Consumer Safety (SCCS) also notes a weak effect against male hormones. It describes octinoxate as "endocrine-active".
+**On oestrogen.** In rats, it had an oestrogen-like effect, and the same showed up on cells. The EU's Scientific Committee on Consumer Safety (SCCS) also notes a weak effect against male hormones. It calls octinoxate "endocrine-active", and "likely an endocrine disruptor".
 
 **On the thyroid.** In several rat studies, octinoxate lowered T4, one of the two main thyroid hormones. Other measures, like TSH, changed in some studies and not in others.
 
-**In people.** In a two-week study, 32 volunteers used a cream with 10% octinoxate and two other filters, all over the body. It got into their blood, but their thyroid hormones didn't change in any way that mattered.
+**In people.** The two-week study on our [oxybenzone page](/ingredients/oxybenzone) tested octinoxate too. It got into the volunteers' blood, but their thyroid hormones didn't change in any way that mattered.
 
 ## Why the EU still finds it safe
 

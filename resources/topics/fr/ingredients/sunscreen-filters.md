@@ -40,11 +40,11 @@ facts:
 related: [conditions/pregnancy, ingredients/retinol, ingredients/parabens]
 faq:
   - q: "Quels filtres solaires sont des perturbateurs endocriniens ?"
-    a: "Plusieurs ont été examinés dans l’UE pour leurs effets hormonaux. Le 4-MBC est désormais interdit, car le comité scientifique européen a trouvé des preuves suffisantes qu’il peut agir sur la thyroïde et les œstrogènes. Les autres restent autorisés, certains seulement en plus petite quantité."
+    a: "Plusieurs ont été examinés dans l’UE pour leurs effets hormonaux. Le 4-MBC est désormais interdit, car le comité scientifique européen a trouvé des preuves suffisantes qu’il peut agir sur la thyroïde et les œstrogènes. Les autres restent autorisés, certains seulement en plus petite quantité. Le Danemark a conclu en 2025 que l’oxybenzone en est un, et l’UE n’a pas encore décidé. Pour le comité, l’octinoxate en est probablement un, mais il reste sûr jusqu’à 10 %."
   - q: "Faut-il arrêter la crème solaire ?"
     a: "Non. La protection solaire compte. Si vous préférez éviter les filtres étudiés pour leurs effets hormonaux, choisissez une crème solaire minérale, à l’oxyde de zinc ou au dioxyde de titane, et continuez à l’utiliser."
   - q: "La crème solaire minérale est-elle meilleure ?"
-    a: "Les filtres minéraux, l’oxyde de zinc et le dioxyde de titane, ne figuraient pas parmi les filtres que l’UE a inscrits pour évaluer leurs effets hormonaux, et l’agence américaine du médicament (FDA) a proposé de les reconnaître comme les deux filtres sûrs et efficaces. La meilleure crème solaire reste celle que vous mettrez vraiment."
+    a: "Les filtres minéraux, l’oxyde de zinc et le dioxyde de titane, ne figuraient pas parmi les filtres que l’UE a inscrits pour évaluer leurs effets hormonaux, et l’agence américaine du médicament (FDA) a proposé de reconnaître les deux comme sûrs et efficaces. La meilleure crème solaire reste celle que vous mettrez vraiment."
   - q: "Les filtres solaires passent-ils dans le sang ?"
     a: "Certains, en petites quantités : une étude de la FDA a retrouvé six filtres chimiques dans le sang dès la première application. La FDA souligne qu’être absorbé ne veut pas dire qu’un ingrédient pose un problème de sécurité, et elle continue d’inciter à utiliser une crème solaire."
 ---
@@ -65,10 +65,10 @@ Les crèmes solaires protègent la peau avec des filtres UV : des filtres chimi
 
 Le comité scientifique européen pour la sécurité des consommateurs (CSSC) a réexaminé chacun de ces filtres, et la Commission a traduit ses avis en règles.
 
-- **Benzophénone-3.** En 2021, le CSSC a jugé qu’elle n’était pas sûre à l’ancienne limite de 6 % dans les crèmes pour le corps. Depuis 2022, elle est autorisée jusqu’à 6 % dans les produits pour le visage, les mains et les lèvres, 2,2 % dans les produits pour le corps et les sprays, et 0,5 % ailleurs. Un produit qui en contient plus de 0,5 % doit l’indiquer sur l’étiquette. Le CSSC a jugé non concluantes les données sur ses effets hormonaux.
+- **Benzophénone-3.** En 2021, le CSSC a jugé qu’elle n’était pas sûre à l’ancienne limite de 6 % dans les crèmes pour le corps. Depuis 2022, elle est autorisée jusqu’à 6 % dans les produits pour le visage, les mains et les lèvres, 2,2 % dans les produits pour le corps et les sprays, et 0,5 % ailleurs. Un produit qui en contient plus de 0,5 % doit l’indiquer sur l’étiquette. Le CSSC a jugé non concluantes les données sur ses effets hormonaux. En 2025, l’évaluation du Danemark a conclu que c’est un perturbateur endocrinien ; l’UE n’a pas encore décidé.
 - **Homosalate.** Le CSSC a jugé que l’ancienne limite de 10 % n’était pas sûre, mais que 7,34 % dans les produits pour le visage l’était. Depuis le 1er juillet 2025, les produits vendus dans l’UE doivent s’y tenir.
 - **Octocrylène.** Autorisé jusqu’à 10 %, ou 9 % dans les sprays à gaz propulseur. Il peut contenir de la benzophénone, une impureté elle aussi étudiée pour ses effets hormonaux, qui doit désormais rester à l’état de traces.
-- **Octinoxate.** En 2025, le CSSC a relevé des effets semblables à ceux des œstrogènes, et de faibles effets contre les hormones masculines, dans des études en laboratoire et sur l’animal. Il a tout de même conclu que l’octinoxate est sûr jusqu’à 10 %, la limite actuelle.
+- **Octinoxate.** En 2025, le CSSC a relevé des effets semblables à ceux des œstrogènes, et de faibles effets contre les hormones masculines, dans des études en laboratoire et sur l’animal, et l’a jugé probablement perturbateur endocrinien. Il a tout de même conclu que l’octinoxate est sûr jusqu’à 10 %, la limite actuelle.
 - **4-MBC.** En 2022, le CSSC a trouvé des preuves suffisantes qu’il peut agir comme perturbateur endocrinien, sur la thyroïde et sur les œstrogènes, sans pouvoir fixer de dose sûre. L’UE l’a interdit : depuis le 1er mai 2025, aucun nouveau produit ne peut en contenir, et depuis le 1er mai 2026, plus aucun ne peut être vendu.
 
 ## Les filtres solaires passent-ils dans l’organisme ?
@@ -107,6 +107,7 @@ Et à la question « Faut-il arrêter la crème solaire ? », la réponse de 
 ## Sources
 
 - SCCS opinion on benzophenone-3 (2021) : avis du CSSC sur la benzophénone-3.
+- Agence européenne des produits chimiques, évaluation de la benzophénone-3 (oxybenzone) par le Danemark, dans le cadre de REACH (août 2025).
 - Commission Regulation (EU) 2022/1176 : règlement (UE) 2022/1176 de la Commission, sur la benzophénone-3 et l’octocrylène.
 - SCCS opinion on homosalate (2021) : avis du CSSC sur l’homosalate, et son avis scientifique complémentaire (2021).
 - Commission Regulation (EU) 2022/2195 : règlement (UE) 2022/2195 de la Commission, sur l’homosalate.

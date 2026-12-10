@@ -8,7 +8,7 @@ level: know
 published: '2026-12-10'
 updated: '2026-12-10'
 live: false
-aliases: [homosalate, homosalate crème solaire, crème solaire sans homosalate, homosalate interdit, homosalate perturbateur endocrinien, homosalate grossesse, homosalate 7.34 %, salicylates, filtre homosalate]
+aliases: [homosalate, homosalate crème solaire, crème solaire sans homosalate, homosalate interdit, homosalate perturbateur endocrinien, homosalate grossesse, "homosalate 7,34 %", salicylates, filtre homosalate]
 points:
   - "L’homosalate est un filtre solaire chimique. Sur toutes les étiquettes, il s’écrit Homosalate."
   - "Depuis 2025, l’UE ne l’autorise que dans les produits pour le visage, jusqu’à 7,34 %. Avant, c’était 10 % dans n’importe quel produit."
@@ -26,7 +26,7 @@ faq:
   - q: "L’homosalate est-il un perturbateur endocrinien ?"
     a: "Ce n’est pas prouvé. Il a agi sur les hormones dans des études sur des cellules, mais le comité scientifique européen a jugé les preuves insuffisantes pour le considérer comme un perturbateur endocrinien."
   - q: "Pourquoi une limite de 7,34 % ?"
-    a: "C’est la quantité qui laisse, dans une crème pour le visage, une marge de sécurité de 100 entre ce que le corps absorbe et ce qui n’avait pas d’effet chez l’animal. Sur tout le corps, la quantité sûre était bien plus faible."
+    a: "C’est la quantité qui laisse, dans une crème pour le visage, une marge de sécurité de 100 entre ce que le corps absorbe et la quantité estimée sans effet chez l’animal. Sur tout le corps, la quantité sûre était bien plus faible."
   - q: "Peut-on utiliser de l’homosalate enceinte ?"
     a: "L’UE l’autorise dans les produits pour le visage. Si vous préférez être prudente, une crème solaire minérale, à l’oxyde de zinc ou au dioxyde de titane, est un échange facile. Continuez à protéger votre peau."
 ---
@@ -50,7 +50,7 @@ Il n’est plus permis dans les crèmes solaires pour le corps, les crèmes pour
 Le chiffre est étrange, mais il a une explication.
 
 - **Jusqu’en 2025, la limite était de 10 %**, dans tout cosmétique. En 2007, le comité scientifique européen avait jugé cette dose sûre.
-- **En juin 2021, le comité (CSSC) dit 0,5 %.** Il a repris la question à partir d’une étude sur des rats exposés chaque jour. Sa règle : le corps doit absorber au moins 100 fois moins que la quantité sans effet chez l’animal. Avec 10 % d’homosalate sur tout le corps, la marge n’était que d’environ 6.
+- **En juin 2021, le comité (CSSC) dit 0,5 %.** Il a repris la question à partir d’une étude sur des rats exposés chaque jour. Sa règle : le corps doit absorber au moins 100 fois moins que la quantité estimée sans effet chez l’animal. Avec 10 % d’homosalate sur tout le corps, la marge n’était que d’environ 6.
 - **En décembre 2021, il dit 7,34 %, pour le visage.** Les fabricants avaient demandé son avis sur ces seuls produits. Le visage est une petite surface : le corps absorbe bien moins, et c’est à 7,34 % que la marge remonte à 100.
 
 La Commission européenne en a fait une règle en 2022, avec un délai. Elle s’applique depuis 2025 : plus de nouveau produit hors limite depuis le 1er janvier, plus aucun en rayon depuis le 1er juillet.
@@ -86,7 +86,7 @@ Inutile de tout jeter aujourd’hui : remplacez les produits au fur et à mesur
 
 L’homosalate est classé « Bon à savoir ». Dans l’onglet « Why », sa note dit qu’il a été examiné pour ses effets hormonaux, et que l’UE ne l’autorise que dans les produits pour le visage, en plus petite quantité.
 
-Dans l’onglet « Ingredients », la partie « Hormones studied » le range sous les œstrogènes et la testostérone, pour des études en laboratoire. Si votre profil indique une grossesse, la première chose que vous lirez est la suggestion d’une crème minérale. L’application est en anglais, en estonien et en russe.
+Dans l’onglet « Ingredients », la partie « Hormones studied » le range sous les œstrogènes et la testostérone, pour des études en laboratoire. Si votre profil indique une grossesse, sa note commence par suggérer une crème minérale. L’application est en anglais, en estonien et en russe.
 
 ## Sources
 

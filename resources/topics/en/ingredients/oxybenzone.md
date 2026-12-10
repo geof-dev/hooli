@@ -22,7 +22,7 @@ faq:
   - q: "Is oxybenzone banned in the EU?"
     a: "No, but it's limited. Since 2022 it's allowed up to 6% in face, hand and lip products, 2.2% in body products and sprays, and 0.5% in other cosmetics. A sunscreen or cream with more than 0.5% must say \"Contains Benzophenone-3\"."
   - q: "Is oxybenzone an endocrine disruptor?"
-    a: "It isn't settled. The EU's scientific committee called the evidence inconclusive in 2021. In 2025, Denmark's review confirmed the concern, and Denmark plans to ask the EU to classify it as one. The EU hasn't decided yet."
+    a: "It isn't settled. The EU's scientific committee called the evidence inconclusive in 2021. In 2025, Denmark's review concluded that it is one, and Denmark plans to ask the EU to classify it. The EU hasn't decided yet."
   - q: "Is benzophenone the same as oxybenzone?"
     a: "No. Oxybenzone is benzophenone-3, a sunscreen filter. Plain benzophenone is a different substance, which can form in sunscreens with octocrylene as they age."
   - q: "Can oxybenzone cause a rash?"
@@ -52,14 +52,14 @@ It isn't settled. Here is what each review found:
 
 - **In lab studies**, on cells, oxybenzone acted on oestrogen and testosterone.
 - **In 2021, the EU's Scientific Committee on Consumer Safety (SCCS)** called the evidence "inconclusive, and at best equivocal". Studies contradicted each other, or saw effects only at doses far above what people are exposed to.
-- **In 2025, Denmark**, which reviewed oxybenzone under the EU's rules on chemicals, confirmed the concern, for people and for the environment. It plans to ask the EU to classify it as an endocrine disruptor. The EU hasn't decided yet.
+- **In 2025, Denmark**, which reviewed oxybenzone under the EU's rules on chemicals, concluded from studies in rodents and fish that it's an endocrine disruptor, for people and for the environment. It plans to ask the EU to classify it as one. The EU hasn't decided yet.
 - **In people**, there's little evidence. In one two-week study, 32 volunteers covered themselves in a cream with 10% oxybenzone and two other filters. Their thyroid hormones didn't change in any way that mattered.
 
-The two reviews didn't ask the same question. The SCCS looked at whether the amount in a cosmetic is safe. Denmark looked at whether the substance can disrupt hormones at all.
+Denmark looked at whether the substance can disrupt hormones at all, not at the risk from using a sunscreen. The SCCS, with the studies it had in 2021, couldn't tell, and set the amounts it considers safe in a cosmetic.
 
 ## Does oxybenzone get into the blood?
 
-Yes, and more than other filters. In a 2020 study, the US Food and Drug Administration (FDA) measured six of them in volunteers' blood. Oxybenzone reached about 260 nanograms per millilitre with a lotion; none of the others passed 25.
+Yes, and more than other filters. In a 2020 study, the US Food and Drug Administration (FDA) measured six of them in volunteers' blood. Oxybenzone reached about 260 nanograms per millilitre with a lotion used heavily; none of the others passed 25.
 
 The FDA says that being absorbed doesn't make an ingredient unsafe, and asks people to keep using sunscreen. The EU's limits already count what passes through the skin.
 
@@ -102,7 +102,7 @@ With pregnancy in your profile, the tag becomes "Better to swap", and the Swaps 
 
 - SCCS opinion on benzophenone-3 (2021).
 - Commission Regulation (EU) 2022/1176, on benzophenone-3 and octocrylene.
-- Denmark, evaluation of benzophenone-3 under REACH, published by the European Chemicals Agency (August 2025), and its intention to propose a classification (October 2025).
+- European Chemicals Agency, Denmark's evaluation of benzophenone-3 (oxybenzone) under REACH (August 2025).
 - Janjua and others, *Sunscreens and thyroid function in humans after short-term whole-body topical application* (2007), as reported by the SCCS.
 - Matta and others, *Effect of sunscreen application on plasma concentration of sunscreen active ingredients*, JAMA (2020).
 - *Sunscreens: a review of UV filters and their allergic potential*, Dermatitis (2023).

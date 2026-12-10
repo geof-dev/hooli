@@ -25,7 +25,7 @@ faq:
   - q: "Is homosalate an endocrine disruptor?"
     a: "It isn't proven. Homosalate acted on hormones in lab studies on cells, but the EU's scientific committee judged that the evidence isn't sufficient to call it an endocrine disruptor."
   - q: "Why is homosalate limited to 7.34%?"
-    a: "It's the amount that keeps a hundredfold safety margin in a face cream, between what your body takes in and what had no effect in animals. Spread over the whole body, the safe amount was far lower."
+    a: "It's the amount that keeps a hundredfold safety margin in a face cream, between what your body takes in and the amount estimated to have no effect in animals. Spread over the whole body, the safe amount was far lower."
   - q: "Can I use homosalate while pregnant?"
     a: "It's allowed in face products in the EU. If you'd rather be careful, a mineral sunscreen with zinc oxide or titanium dioxide is an easy swap. Keep protecting your skin."
 ---
@@ -49,7 +49,7 @@ It's no longer allowed in body sunscreens, hand creams or aerosol sprays. If you
 It's an odd number, and there's a reason for it.
 
 - **Until 2025, the limit was 10%** in any cosmetic. In 2007, the EU's scientific committee had found that safe.
-- **In June 2021, the committee (SCCS) said 0.5%.** It looked again, using a study of rats given homosalate every day. It wants your body to take in at least 100 times less than the amount with no effect in animals. With 10% spread over the whole body, the margin was only about 6.
+- **In June 2021, the committee (SCCS) said 0.5%.** It looked again, using a study of rats given homosalate every day. It wants your body to take in at least 100 times less than the amount estimated to have no effect in animals. With 10% spread over the whole body, the margin was only about 6.
 - **In December 2021, it said 7.34%, for the face.** Manufacturers had asked about face products alone. The face is a small area, so much less gets into the body, and 7.34% is the amount that brings the margin back to 100.
 
 The European Commission made that the law in 2022, with time to adapt. It has applied since 2025: no new product from 1 January, and none on the shelf from 1 July.
@@ -85,7 +85,7 @@ You don't need to throw anything out today: replace products as they run out, an
 
 Homosalate gets the tag "Worth knowing". Its note, in the Why tab, says that it was reviewed for hormonal effects, and that the EU allows it only in face products, in a lower amount.
 
-In the Ingredients tab, "Hormones studied" lists it under oestrogen and testosterone, both as "Lab studies". With pregnancy in your profile, the first thing you'll read is: "While you're pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
+In the Ingredients tab, "Hormones studied" lists it under oestrogen and testosterone, both as "Lab studies". With pregnancy in your profile, its note starts with: "While you're pregnant or planning to be, a mineral sunscreen (zinc oxide, titanium dioxide) is an easy swap. Keep protecting your skin."
 
 ## Sources
 
