@@ -264,7 +264,7 @@ it('offers at most 40 swaps, and none for a category it doesn’t know', functio
     $this->get('/api/v1/products')->assertStatus(422);
 });
 
-it('tells the app about changes to EU rules, in its three languages', function () {
+it('tells the app about changes to EU rules, in each language it speaks', function () {
     $this->get('/api/v1/updates')->assertOk()
         ->assertJsonPath('updates.0.id', 'vitamin-a-limits')
         ->assertJsonPath('updates.0.date', '2024-04-03')
@@ -275,7 +275,7 @@ it('tells the app about changes to EU rules, in its three languages', function (
     foreach (config('hooli.updates') as $update) {
         expect($update)->toHaveKeys(['id', 'date', 'substances', 'title', 'body', 'source'])
             ->and($update['date'])->toMatch('/^\d{4}-\d{2}-\d{2}$/')
-            ->and($update['title'])->toHaveKeys(['en', 'et', 'ru'])
-            ->and($update['body'])->toHaveKeys(['en', 'et', 'ru']);
+            ->and($update['title'])->toHaveKeys(config('hooli.app_locales'))
+            ->and($update['body'])->toHaveKeys(config('hooli.app_locales'));
     }
 });

@@ -135,8 +135,15 @@ it('writes in English when the app names no language, and refuses one it doesnâ€
     sendLabel()->assertOk()->assertJsonPath('analysis.locale', 'en');
     expect(Http::recorded()->sole()[0]['messages'][0]['content'][1]['text'])->toBe('Read this product. Write in English.');
 
-    sendLabel(['locale' => 'fr'])->assertStatus(422)->assertExactJson(['message' => 'invalid_locale']);
+    sendLabel(['locale' => 'de'])->assertStatus(422)->assertExactJson(['message' => 'invalid_locale']);
     Http::assertSentCount(1);
+});
+
+it('writes in French for an app in French', function () {
+    claudeReads();
+
+    sendLabel(['locale' => 'fr'])->assertOk()->assertJsonPath('analysis.locale', 'fr');
+    expect(Http::recorded()->sole()[0]['messages'][0]['content'][1]['text'])->toBe('Read this product. Write in French.');
 });
 
 it('reads with the models the settings name', function () {

@@ -23,7 +23,7 @@ use Symfony\Component\Yaml\Yaml;
 
 /**
  * A short read in the app's Discover, in a folder of {articles_path}/{key}: article.yaml holds what is the same in
- * every language, and en.md, et.md and ru.md its words. The app draws it in its own type, so its text is given as
+ * every language, and en.md, fr.md, ru.md and et.md its words. The app draws it in its own type, so its text is given as
  * blocks, never as HTML. The order and the list live in config/hooli.php. It is a draft until its article.yaml says
  * `live: true`, shown only where drafts are (Topic::showDrafts).
  */

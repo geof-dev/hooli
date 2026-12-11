@@ -3,32 +3,32 @@
 - id: breakfast
   categories: [bread-cereals, dairy, drink, sauces-spreads, fruit-veg]
   count: 3
-  title: { en: "Check your breakfast", et: "Kontrolli oma hommikusööki", ru: "Проверьте свой завтрак" }
+  title: { en: "Check your breakfast", fr: "Vérifiez votre petit-déjeuner", et: "Kontrolli oma hommikusööki", ru: "Проверьте свой завтрак" }
 - id: face
   categories: [face-care, sun-care, makeup]
   count: 3
-  title: { en: "Check what’s on your face", et: "Kontrolli, mis on su näol", ru: "Проверьте, что у вас на лице" }
+  title: { en: "Check what’s on your face", fr: "Vérifiez ce que vous mettez sur le visage", et: "Kontrolli, mis on su näol", ru: "Проверьте, что у вас на лице" }
 - id: snacks
   categories: [snacks-sweets, drink]
   count: 3
-  title: { en: "Check your snacks", et: "Kontrolli oma vahepalasid", ru: "Проверьте свои перекусы" }
+  title: { en: "Check your snacks", fr: "Vérifiez vos grignotages", et: "Kontrolli oma vahepalasid", ru: "Проверьте свои перекусы" }
 - id: shower
   categories: [body-care, hair-care, intimate-care]
   count: 3
-  title: { en: "Check your shower", et: "Kontrolli oma duširiiulit", ru: "Проверьте свою полку в душе" }
+  title: { en: "Check your shower", fr: "Vérifiez votre douche", et: "Kontrolli oma duširiiulit", ru: "Проверьте свою полку в душе" }
 - id: sink
   categories: [cleaning, laundry]
   count: 2
-  title: { en: "Check under the sink", et: "Kontrolli valamualust kappi", ru: "Проверьте шкафчик под раковиной" }
+  title: { en: "Check under the sink", fr: "Vérifiez sous l’évier", et: "Kontrolli valamualust kappi", ru: "Проверьте шкафчик под раковиной" }
 - id: sauces
   categories: [sauces-spreads, ready-meals]
   count: 2
-  title: { en: "Check your sauces", et: "Kontrolli oma kastmeid", ru: "Проверьте свои соусы" }
+  title: { en: "Check your sauces", fr: "Vérifiez vos sauces", et: "Kontrolli oma kastmeid", ru: "Проверьте свои соусы" }
 - id: bag
   categories: [makeup, fragrance]
   count: 2
-  title: { en: "Check your make-up bag", et: "Kontrolli oma meigikotti", ru: "Проверьте свою косметичку" }
+  title: { en: "Check your make-up bag", fr: "Vérifiez votre trousse de maquillage", et: "Kontrolli oma meigikotti", ru: "Проверьте свою косметичку" }
 - id: morning
   categories: [oral-care, deodorant, face-care]
   count: 3
-  title: { en: "Check your morning shelf", et: "Kontrolli oma hommikust riiulit", ru: "Проверьте свою утреннюю полку" }
+  title: { en: "Check your morning shelf", fr: "Vérifiez votre étagère du matin", et: "Kontrolli oma hommikust riiulit", ru: "Проверьте свою утреннюю полку" }

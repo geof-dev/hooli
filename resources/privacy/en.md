@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: "What the Hooli app and gethooli.app know about you, where it goes, and how to have it deleted. Your health profile and your scans stay on your phone."
-updated: '2026-12-07'
+updated: '2026-12-11'
 ---
 
 Hooli is a mobile app and this website, gethooli.app. This page says what each of them knows about you, where it goes, and how to have it deleted. In short: your health profile and your scans stay on your phone, the app has no accounts and counts your answers only anonymously, and this site sets no cookies.
@@ -47,6 +47,7 @@ If you subscribe to Hooli Plus, Apple handles the payment, and we never see your
 To see where people stop in the app's first screens and what helps them decide, the app sends Mixpanel, an analytics service, a record of how it is used. Mixpanel keeps Hooli's data in the European Union. The app sends:
 
 - which screens of the introduction you see, when you go back and when you finish it, and whether you gave a first name (never the name itself);
+- where you heard about Hooli, when you tell us;
 - what happens on the Hooli Plus page: when it opens and closes, the plan you tap, how a purchase or a restore ended, and whether you saw, took or declined the one-time offer;
 - when the app opens, its version, your phone's system (iOS or Android) and the app's language.
 

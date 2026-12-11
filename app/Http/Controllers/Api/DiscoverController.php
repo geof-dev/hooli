@@ -22,8 +22,8 @@ class DiscoverController extends Controller
 
         return response()->json([
             'articles' => Article::all($locale)->map->toApp(),
-            // The site has no Estonian or Russian: everyone reads the guides in English.
-            'guides' => Guide::all('en')->map(fn (Guide $guide) => [
+            // In French where the site has them; it has no Estonian or Russian, whose readers get the English.
+            'guides' => Guide::all(config("hooli.locales.$locale") ? $locale : 'en')->map(fn (Guide $guide) => [
                 'id' => $guide->key,
                 'title' => $guide->short,
                 'minutes' => $guide->minutes,

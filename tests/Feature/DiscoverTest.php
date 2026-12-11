@@ -24,7 +24,7 @@ it('gives the words of the language asked for, and English for one the app does 
     $id = config('hooli.articles')[0];
     $title = fn (string $locale) => collect(discover($locale)['articles'])->firstWhere('id', $id)['title'];
 
-    expect($title('et'))->toBe(Article::get($id, 'et')->title)->not->toBe($title('en'))
+    expect($title('fr'))->toBe(Article::get($id, 'fr')->title)->not->toBe($title('en'))
         ->and($title('ru'))->toBe(Article::get($id, 'ru')->title)
         ->and($title('xx'))->toBe($title('en'))
         ->and(test()->getJson('/api/v1/discover?locale[]=et')->assertOk()->json('articles.0.title'))->toBe(discover()['articles'][0]['title']);
@@ -58,15 +58,15 @@ it('keeps a draft from the app, unless drafts are shown', function () {
     expect(array_column(discover()['articles'], 'id'))->toBe(['draft', 'out']);
 });
 
-it('lists the guides, in English, with their whole address', function () {
-    $guides = discover('et')['guides'];
+it('lists the guides, in English or French, with their whole address', function (string $locale, string $at) {
+    $guides = discover($locale)['guides'];
 
-    expect($guides)->not->toBeEmpty();
+    expect($guides)->not->toBeEmpty()->and($guides[0]['url'])->toStartWith(url($at));
     foreach ($guides as $guide) {
         expect(array_keys($guide))->toBe(['id', 'title', 'minutes', 'url'])->and($guide['url'])->toStartWith('http');
         $this->get($guide['url'])->assertOk();
     }
-});
+})->with([['en', '/guides/'], ['fr', '/fr/guides/'], ['ru', '/guides/'], ['et', '/guides/']]);
 
 it('has every article whole in each language: its words, its sources and both pictures', function () {
     $flags = ['thyroid', 'meningioma', 'endometriosis', 'pcos', 'pregnancy', 'menopause', 'general', 'levothyroxine', 'contraceptive', 'progestin', 'hrt'];
@@ -95,7 +95,7 @@ it('has every article whole in each language: its words, its sources and both pi
 it('says no word that frightens', function () {
     foreach (config('hooli.app_locales') as $locale) {
         $text = mb_strtolower(json_encode(discover($locale), JSON_UNESCAPED_UNICODE));
-        foreach (['toxic', 'poison', 'danger', 'mürgi', 'ohtlik', 'токсич', 'яд ', ' опасн'] as $word) {
+        foreach (['toxic', 'poison', 'danger', 'toxique', 'mürgi', 'ohtlik', 'токсич', 'яд ', ' опасн'] as $word) {
             expect(str_contains($text, $word))->toBeFalse("\"$word\" in $locale");
         }
     }

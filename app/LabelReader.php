@@ -21,7 +21,7 @@ final class LabelReader
     private const LONG_EDGE = 2576;
 
     // The languages the app speaks, which Claude writes its notes in.
-    public const LANGUAGES = ['en' => 'English', 'et' => 'Estonian', 'ru' => 'Russian'];
+    public const LANGUAGES = ['en' => 'English', 'fr' => 'French', 'ru' => 'Russian', 'et' => 'Estonian'];
 
     // What the app scores by: the hormones it shows, its three levels, the evidence it names, and the situations and
     // medicines of its profile that can make an ingredient matter more.

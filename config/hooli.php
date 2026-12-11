@@ -61,8 +61,8 @@ return [
     'show_drafts' => filter_var(env('HOOLI_SHOW_DRAFTS', false), FILTER_VALIDATE_BOOL),
 
     // What the app's Discover shows, from /api/v1/discover: short reads, in the order it lists them, each in a folder of
-    // articles_path with its words in every language the app speaks. The tips and the week's checks sit beside them.
-    'app_locales' => ['en', 'et', 'ru'],
+    // articles_path with its words in every language the app speaks, and in Estonian, which its older versions still ask for. The tips and the week's checks sit beside them.
+    'app_locales' => ['en', 'fr', 'ru', 'et'],
     'articles' => [
         'lotion', 'ketchup', 'plastic', 'thyroid-tablet', 'parfum', 'smoothie', 'receipts', 'sunscreen', 'pan', 'tap-water',
     ],
@@ -106,11 +106,13 @@ return [
             'substances' => ['vitamin-a'],
             'title' => [
                 'en' => 'Lower limits for vitamin A in cosmetics',
+                'fr' => 'Vitamine A : des limites plus basses dans les cosmétiques',
                 'et' => 'A-vitamiinile kosmeetikas madalamad piirnormid',
                 'ru' => 'Более низкие нормы витамина A в косметике',
             ],
             'body' => [
                 'en' => 'The EU has set lower limits for vitamin A (retinol and its esters) in cosmetics, especially in body lotions.',
+                'fr' => 'L’UE a fixé des limites plus basses pour la vitamine A (le rétinol et ses esters) dans les cosmétiques, surtout dans les laits pour le corps.',
                 'et' => 'EL on kehtestanud kosmeetikas A-vitamiinile (retinoolile ja selle estritele) madalamad piirnormid, eriti ihupiimades.',
                 'ru' => 'ЕС установил более низкие нормы содержания витамина A (ретинола и его эфиров) в косметике, особенно в лосьонах для тела.',
             ],
