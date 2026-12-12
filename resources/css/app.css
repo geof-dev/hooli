@@ -5,29 +5,53 @@
 @source '../guides';
 
 /*
- * Hooli: sage for calm, warm cream for the page, blush for what deserves a second look. Nothing on the page is
- * red, because nothing Hooli says is an alarm.
+ * Hooli, as the app looks: warm paper, white cards, pine for what matters most, sage and blush from the icon. A result
+ * is green, amber or terracotta, as the app shows it: never an alarm red, because nothing Hooli says is an alarm.
  */
 @theme {
-    --color-shell: #F6F0E8;
+    --color-shell: #F4F0E9; /* the app's paper */
+    --color-card: #FFFFFF;
     --color-cream: #FCF8F2;
     --color-mist: #E3EADD;
     --color-sage: #7E9A80;
     --color-sage-deep: #3D5A46;
-    --color-pine: #2A4033;
-    --color-ink: #24302A;
-    --color-ink-2: #56625A;
+    --color-pine: #23392C;
+    --color-ink: #17201A;
+    --color-ink-2: #59635C;
     --color-blush: #F2C4B3;
     --color-blush-pale: #F8E1D7;
     --color-clay: #8C4632; /* text on blush-pale: 5.5:1 */
     --color-clay-deep: #884431; /* the same, a shade darker for text on blush: 4.6:1 */
-    --color-on-pine: #F6F0E8;
-    --color-on-pine-2: #C9D4C4;
-    --color-line: rgb(36 48 42 / .13);
-    --color-line-pine: rgb(246 240 232 / .18);
+    --color-on-pine: #FCF8F2;
+    --color-on-pine-2: #DDE5D8;
+    --color-line: rgb(23 32 26 / .1);
+    --color-line-pine: rgb(252 248 242 / .18);
+
+    /* The three levels: the text, its pale ground, and the ring around a score. Text on its ground: 5:1 or more. */
+    --color-fine: #2C6B45;
+    --color-fine-pale: #E3F0E6;
+    --color-fine-ring: #3E8A5C;
+    --color-know: #8A5A12;
+    --color-know-pale: #F8EAD2;
+    --color-know-ring: #E0A03F;
+    --color-swap: #A3402B;
+    --color-swap-pale: #F9E1D9;
+    --color-swap-ring: #CF5A41;
 
     --font-display: var(--font-newsreader), 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
-    --font-sans: var(--font-figtree), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    /* The phone's own sans, as the app sets its words: San Francisco on Apple's, Roboto on Android, Segoe on Windows. */
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    /* The hormones' tiles: Newsreader Bold, as on the app's icon, cut down to the tiles' letters (scripts/pictures.py). */
+    --font-tile: 'Newsreader Tiles', var(--font-display);
+
+    --shadow-card: 0 1px 2px rgb(23 32 26 / .04), 0 8px 20px rgb(23 32 26 / .05);
+}
+
+@font-face {
+    font-family: 'Newsreader Tiles';
+    font-weight: 700;
+    font-display: block;
+    src: url('../fonts/Newsreader-Bold-Tiles.woff2') format('woff2');
 }
 
 @layer base {
@@ -112,8 +136,8 @@
         color: var(--color-on-pine);
     }
 
-    /* Verdict tags, as the app shows them: sage when it's fine, blush when it's worth knowing or better to swap.
-     * Never red. */
+    /* Level tags, as the app shows them: green when it's fine, amber when it's worth knowing, terracotta when it's
+     * better to swap. Never an alarm red. */
     .tag {
         display: inline-flex;
         align-items: center;
@@ -127,18 +151,44 @@
     }
 
     .tag-fine {
-        background: var(--color-mist);
-        color: var(--color-sage-deep);
+        background: var(--color-fine-pale);
+        color: var(--color-fine);
     }
 
     .tag-know {
-        background: var(--color-blush-pale);
-        color: var(--color-clay);
+        background: var(--color-know-pale);
+        color: var(--color-know);
     }
 
     .tag-swap {
-        background: var(--color-blush);
-        color: var(--color-clay-deep);
+        background: var(--color-swap-pale);
+        color: var(--color-swap);
+    }
+
+    /* A hormone's tile, as the app draws it and as its icon draws "Ho": two bold letters on sage, the second in blush.
+     * Its size is --tile. */
+    .tile {
+        --tile: 56px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: var(--tile);
+        height: var(--tile);
+        border-radius: calc(var(--tile) * .26);
+        background: var(--color-sage-deep);
+        box-shadow: inset 0 0 0 1px rgb(246 240 232 / .14);
+        color: var(--color-cream);
+        font-family: var(--font-tile);
+        font-size: calc(var(--tile) * .53);
+        font-weight: 700;
+        line-height: 1;
+        letter-spacing: -.01em;
+        padding-top: calc(var(--tile) * .04);
+    }
+
+    .tile > span {
+        color: var(--color-blush);
     }
 
     /* The search box of the hubs: large, white, outlined in ink, with its magnifier inside it, so that the box is
@@ -264,25 +314,25 @@
     }
 
     /* ---------------------------------------------------------------------------------------------------------
-     * The home's hero: the app's own pine, lit from behind the phones, with the outline of a house.
+     * The home's hero: the app's pine card, as large as the page, lit from behind the phones.
      * ------------------------------------------------------------------------------------------------------ */
     .hero-pine {
-        background: radial-gradient(1200px 600px at 75% 30%, #35513F 0%, var(--color-pine) 55%, #22352A 100%);
+        background: radial-gradient(900px 520px at 78% 60%, #2E4A39 0%, var(--color-pine) 60%);
     }
 
     /* A phone: a dark frame around a real screen of the app. The corners are shares of the phone's size, so a phone
      * of any width keeps the same shape. */
     .device {
-        border-radius: 15.5% / 8.4%;
+        border-radius: 15% / 6.9%;
         background: #111;
-        padding: 7px;
-        box-shadow: 0 40px 60px -30px rgb(20 30 25 / .55), 0 0 0 1px rgb(0 0 0 / .2);
+        padding: 6px;
+        box-shadow: 0 40px 60px -30px rgb(10 16 12 / .6), 0 0 0 1px rgb(0 0 0 / .25);
     }
 
     .device img {
         display: block;
         width: 100%;
         height: auto;
-        border-radius: 13% / 7%;
+        border-radius: 13% / 6%;
     }
 }

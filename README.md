@@ -15,8 +15,15 @@ All in the frame of `layouts/site.blade.php`: what search engines read, the head
 - The guides, long reads on the bigger questions: `resources/views/guides/`.
 - The privacy policy, whose English address the app links to.
 
-The store links are in `config/hooli.php` (`stores`). The app's screens on the home page come from its marketing folder,
-`~/MobileApps/hooli/marketing`; after new ones, run `python3 scripts/app-screens.py` (needs Pillow).
+The store links are in `config/hooli.php` (`stores`), and Hooli's accounts on Facebook, Instagram, YouTube and TikTok,
+which the footer links to, in `socials` (`HOOLI_FACEBOOK_URL` and the like change them; one left empty is left out). The
+app's screens on the home page are its App Store screens, in English on the English page and in French on the French
+one, from `~/MobileApps/hooli/marketing/appstore-1.0.2/raw`; after new ones, run `python3 scripts/app-screens.py` (needs
+Pillow).
+
+The site looks like the app: its paper, white cards and pine, Newsreader for headings, product names and scores, and
+the phone's own sans for everything else, as the app sets its words. A result is green, amber or terracotta, in the
+app's colours (`resources/css/app.css`).
 
 ## Languages
 
@@ -126,10 +133,12 @@ Herd serves it at http://hooli.test.
 
 ## The icon and logo
 
-A big serif H, cut from Newsreader like the wordmark, cream on a sage tile. `scripts/pictures.py` draws everything
-from the font file: the favicons and app icons, the share picture in each language, the inline icon the page uses and the logo files
-in `public/images/logo/` (icon, H alone, icon with the wordmark on light and dark, 1024 px PNGs). After changing the
-icon or the headline, run it again (needs Pillow and fontTools):
+The app's icon: "Ho" in Newsreader Bold inside four scan corners, cream with the o in blush, on a sage tile. The
+hormones' tiles on the home page are drawn the same way. `scripts/pictures.py` takes the icon from the app (its outlines
+from `src/theme/mark.ts`, its picture from `assets/icon.png`) and writes the favicons and app icons, the share picture in
+each language, the inline icon and wordmark the page uses, the tiles' font (Newsreader Bold cut down to their letters)
+and the logo files in `public/images/logo/` (icon, Ho alone, icon with the wordmark on light and dark, 1024 px PNGs).
+After the app's icon or the home's headline changes, run it again (needs Pillow, and fontTools with brotli):
 
 ```sh
 python3 scripts/pictures.py

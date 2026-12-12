@@ -1,20 +1,31 @@
 @php
     $locale = app()->getLocale();
     $title = __('Hooli: the hormone scanner for products and medicines');
-    $description = __('Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows where its notes come from.');
+    $description = __('Hooli scans the labels of your food, cosmetics, household products and medicines, shows which hormones they may affect, and where its notes come from.');
     $contact = config('hooli.contact');
     $stores = config('hooli.stores');
-    // The header lies on the hero's pine.
-    $onPine = true;
+    // The header lies on the page's paper, above the hero's card.
+    $headerSurface = 'bg-shell';
 
-    // [the screen, the product, its score, its level, what the result shows, the screen described]. A medicine has no
-    // score: the app checks medicines and never scores them. The home's 85 is in the app's top band (80 and up), so its
-    // level is the same as a product's: fine.
+    // [the screen, the product, its score, its level, what the result shows, the screen described, how far down the
+    // screen the card looks, in %]. The screens are the app's own, in the page's language (scripts/app-screens.py): the
+    // swaps are the cereal's, and the French app shows other products there, hence their name in lang/fr.json. A
+    // medicine has neither score nor level: the app checks medicines and never scores them.
     $scans = [
-        ['sun', __('Sun cream SPF 50'), 40, 'swap', __('3 ingredients worth a look'), __('Hooli’s result for a sun cream: 40, better to swap. Homosalate and octocrylene, two UV filters, are worth knowing.')],
-        ['chocolate', __('Milk chocolate'), 68, 'know', __('Advice that adapts to PCOS'), __('Hooli’s result for a milk chocolate: 68, worth knowing, with advice on sugar for someone with PCOS.')],
-        ['ibuprofen', __('Ibuprofen 400 mg'), null, 'fine', __('Plus questions for your doctor'), __('Hooli’s result for ibuprofen 400 mg: no concern, with questions for your next appointment.')],
-        ['home', __('Your whole home'), 85, 'fine', __('Every product, one score'), __('The home screen of the Hooli app: 85 out of 100, your home is calm for your hormones.')],
+        ['perfume', __('Floral eau de parfum'), 40, 'swap', __('3 ingredients worth a look'), __('Hooli’s result for a floral eau de parfum: 40, better to swap. Three of its 11 ingredients are worth a look.'), 72],
+        ['cereal', __('Honey breakfast cereal'), 68, 'know', __('Advice that adapts to PCOS'), __('Hooli’s result for a honey breakfast cereal: 68, worth knowing, with advice on sugar for someone with PCOS.'), 88],
+        ['swaps', __('Bite size wheat shreds'), 100, 'fine', __('A better swap, ranked by its score alone'), __('Hooli’s better swaps for the cereal: two products at 100, sold near you.'), 86],
+        ['medicine', __('Levothyroxine'), null, null, __('How to take it, and questions for your doctor'), __('Hooli’s check of levothyroxine: how to take it, and questions for your next appointment.'), 72],
+    ];
+
+    // The six hormones of the app's home, in its order, with its words: the tile's letters, the name, what it does.
+    $hormones = [
+        ['In', __('Insulin'), __('Moves sugar from your blood into your cells.')],
+        ['Te', __('Testosterone'), __('Energy, libido and muscle.')],
+        ['Th', __('Thyroid hormones'), __('Your energy and metabolism.')],
+        ['Oe', __('Oestrogen'), __('Guides your cycle, bones and skin.')],
+        ['Pr', __('Progesterone'), __('Steadies the second half of your cycle, and supports pregnancy.')],
+        ['Co', __('Cortisol'), __('Your stress hormone.')],
     ];
 
     // The hub: the open hubs, then the two pages that lead the way once each is out: the meningioma pill list and the
@@ -41,11 +52,12 @@
         ['q' => __('What are endocrine disruptors?'), 'a' => __('Substances that can interfere with how hormones work. Some are found in everyday products: certain preservatives and UV filters in cosmetics, bisphenols in some plastics, PFAS in non-stick and waterproof coatings. EU rules ban or limit many of them, and you can lower your exposure further with a few simple habits.'), 'guide' => $guides->firstWhere('key', 'endocrine-disruptors')],
         ['q' => __('Is my data private?'), 'a' => __('Yes. Your health profile is used for one thing: adapting Hooli’s advice to you. It is never sold or used for advertising, and you can delete it whenever you like. Hooli follows the GDPR, the European data protection law that gives health data its strongest protection. This website sets no cookies and uses no trackers.')],
         ['q' => __('Where does Hooli’s information come from?'), 'a' => __('From health agencies and scientific assessments, such as those of the European Commission’s Scientific Committee on Consumer Safety, the European Food Safety Authority and the European Medicines Agency. Hooli’s notes name their sources, so you can check them or take them to your doctor.')],
-        ['q' => __('Where can I use Hooli, and in which languages?'), 'a' => __('Hooli starts in Europe. The app speaks English, Estonian and Russian, and this site English and French. Safer swaps show products sold in your country.')],
+        ['q' => __('Where can I use Hooli, and in which languages?'), 'a' => __('Hooli starts in Europe. The app speaks English, French and Russian, and this site English and French. Safer swaps show products sold in your country.')],
     ];
 
     $jsonLd = [
-        ['@context' => 'https://schema.org', '@type' => 'Organization', '@id' => url('/').'#organization', 'name' => 'Hooli', 'url' => url('/'), 'logo' => asset('images/icon-512.png'), 'email' => $contact],
+        ['@context' => 'https://schema.org', '@type' => 'Organization', '@id' => url('/').'#organization', 'name' => 'Hooli', 'url' => url('/'), 'logo' => asset('images/icon-512.png'), 'email' => $contact,
+            'sameAs' => array_values(array_filter(config('hooli.socials')))],
         ['@context' => 'https://schema.org', '@type' => 'WebSite', 'name' => 'Hooli', 'url' => url('/'), 'inLanguage' => $locale, 'description' => $description, 'publisher' => ['@id' => url('/').'#organization']],
         // The app, free to download, on both stores. No rating: the site shows none.
         ['@context' => 'https://schema.org', '@type' => 'MobileApplication', 'name' => 'Hooli', 'description' => $description,
@@ -62,6 +74,7 @@
 @section('content')
     @include('home.hero')
     @include('home.scans')
+    @include('home.hormones')
     @include('home.hub')
 
     {{-- Why Hooli exists, and the promises it keeps: the calm part. --}}

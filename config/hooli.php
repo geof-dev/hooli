@@ -10,6 +10,15 @@ return [
         'ios' => env('HOOLI_APP_STORE_URL', 'https://apps.apple.com/us/app/hooli-hormone-scanner/id6828442716'),
     ],
 
+    // Hooli's accounts, in the order the footer shows them. One without an address is left out of the footer and of
+    // what search engines are told (sameAs).
+    'socials' => [
+        'facebook' => env('HOOLI_FACEBOOK_URL', 'https://www.facebook.com/hooli.scanner/'),
+        'instagram' => env('HOOLI_INSTAGRAM_URL', 'https://www.instagram.com/hooli_app/'),
+        'youtube' => env('HOOLI_YOUTUBE_URL', 'https://www.youtube.com/@hooli_app'),
+        'tiktok' => env('HOOLI_TIKTOK_URL', 'https://www.tiktok.com/@hooli.app'),
+    ],
+
     // The site's languages, by the prefix of their URLs: English has none (/), French is /fr. Each language names
     // itself, and gives its own words for the addresses of the guides, the privacy policy and each kind of topic.
     'locales' => [

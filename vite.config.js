@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite';
 import laravel from 'laravel-vite-plugin';
-import { google, local } from 'laravel-vite-plugin/fonts';
+import { local } from 'laravel-vite-plugin/fonts';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
@@ -15,11 +15,7 @@ export default defineConfig({
                     variants: [{ src: 'resources/fonts/Newsreader-Display-Regular.woff2', weight: 400 }],
                     fallbacks: ['Iowan Old Style', 'Palatino Linotype', 'Georgia'],
                 }),
-                // Text: an open, friendly sans that stays clear at phone sizes.
-                google('Figtree', {
-                    weights: [400, 600],
-                    preload: [{ weight: 400 }],
-                }),
+                // Text is in the phone's or the computer's own sans, as in the app: nothing to download (app.css).
             ],
         }),
         tailwindcss(),

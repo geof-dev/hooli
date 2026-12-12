@@ -4,7 +4,7 @@
     a page whose route takes no parameters (home, guides) gets them from its route name. A page that is only in some
     languages (a topic live in French alone) lists those, and the first is the default when English isn't one of them.
     $robots, when set, tells search engines what to do with the page (noindex, for a draft shown locally).
-    $onPine puts the header on the page's own pine hero (the home page's), in cream.
+    $headerSurface is the header's ground: the mist of the pages' title bands, or the home's paper.
 --}}
 @php
     $locale = app()->getLocale();
@@ -15,14 +15,14 @@
     $contact = config('hooli.contact');
     $stores = config('hooli.stores');
     $hubs = \App\Hub::all($locale);
-    $onPine ??= false;
+    $headerSurface ??= 'bg-mist';
 @endphp
 <!DOCTYPE html>
 <html lang="{{ $locale }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="{{ $onPine ? '#2A4033' : '#E3EADD' }}">
+    <meta name="theme-color" content="{{ $headerSurface === 'bg-shell' ? '#F4F0E9' : '#E3EADD' }}">
     <title>{{ $title }}</title>
     <meta name="description" content="{{ $description }}">
     @isset($robots)
@@ -46,7 +46,7 @@
     <meta property="og:image" content="{{ $ogImage }}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="{{ __('Hooli. Your home, scored for your hormones.') }}">
+    <meta property="og:image:alt" content="{{ __('Hooli. See which hormones your products touch.') }}">
     <meta name="twitter:card" content="summary_large_image">
     @foreach ($jsonLd ?? [] as $data)
         <script type="application/ld+json">{!! json_encode($data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
@@ -76,29 +76,23 @@
     </div>
 @endforeach
 
-{{-- On the home page, the header lies over the hero's pine, which starts at the top of this box. --}}
-<div class="relative">
-<header @class(['gutter', 'bg-mist' => ! $onPine, 'on-pine absolute inset-x-0 top-0 z-20' => $onPine])>
+<header class="gutter {{ $headerSurface }}">
     <div class="wrap flex items-center justify-between gap-3 py-4 sm:py-5">
-        <a href="{{ localized_route('home') }}" class="flex shrink-0 items-center gap-2.5" aria-label="{{ __('Hooli, home') }}">
-            @include('partials.icon-tile', ['class' => 'size-7 sm:size-8'])
-            <span @class(['font-display text-[28px] leading-none sm:text-[32px]', 'text-ink' => ! $onPine, 'text-on-pine' => $onPine])>Hooli</span>
+        <a href="{{ localized_route('home') }}" class="flex shrink-0 items-center gap-2.5 text-ink" aria-label="{{ __('Hooli, home') }}">
+            @include('partials.icon-tile', ['class' => 'size-8 sm:size-9'])
+            @include('partials.wordmark', ['class' => 'h-[22px] w-auto max-[359px]:hidden sm:h-[25px]'])
         </a>
         <nav class="flex items-center gap-1 lg:gap-2" aria-label="{{ __('Main') }}">
             {{-- The hubs and the guides on a wide screen; on a phone, the home page and the footer list them. --}}
-            <ul @class(['hidden items-center text-[16px] font-semibold sm:flex', 'text-ink-2' => ! $onPine, 'text-on-pine-2' => $onPine])>
+            <ul class="hidden items-center text-[16px] font-semibold text-ink-2 sm:flex">
                 @foreach ($hubs as $menuHub)
-                    <li class="hidden lg:block"><a href="{{ $menuHub->url() }}" @class(['rounded-full px-3 py-2', 'hover:text-ink' => ! $onPine, 'hover:text-on-pine' => $onPine]) @if (request()->routeIs("*.$menuHub->kind", "*.$menuHub->kind.show")) aria-current="page" @endif>{{ $menuHub->name }}</a></li>
+                    <li class="hidden lg:block"><a href="{{ $menuHub->url() }}" class="rounded-full px-3 py-2 hover:text-ink" @if (request()->routeIs("*.$menuHub->kind", "*.$menuHub->kind.show")) aria-current="page" @endif>{{ $menuHub->name }}</a></li>
                 @endforeach
-                <li><a href="{{ localized_route('guides') }}" @class(['rounded-full px-3 py-2', 'hover:text-ink' => ! $onPine, 'hover:text-on-pine' => $onPine]) @if (request()->routeIs('*.guide*')) aria-current="page" @endif>{{ __('Guides') }}</a></li>
+                <li><a href="{{ localized_route('guides') }}" class="rounded-full px-3 py-2 hover:text-ink" @if (request()->routeIs('*.guide*')) aria-current="page" @endif>{{ __('Guides') }}</a></li>
             </ul>
             @include('partials.language-menu')
             {{-- The badges in the footer, or on a phone its own store: app.js knows which phone it is. --}}
-            <a href="#get-the-app" data-get-app data-ios="{{ $stores['ios'] }}" data-android="{{ $stores['android'] }}" @class([
-                'ml-1 shrink-0 rounded-full px-4 py-2.5 text-[15px] max-[359px]:ml-0 max-[359px]:px-3 max-[359px]:text-[14px] leading-tight font-semibold transition-colors sm:px-5',
-                'bg-pine text-cream hover:bg-sage-deep' => ! $onPine,
-                'bg-blush text-pine hover:bg-blush-pale' => $onPine,
-            ])>{{ __('Get the app') }}</a>
+            <a href="#get-the-app" data-get-app data-ios="{{ $stores['ios'] }}" data-android="{{ $stores['android'] }}" class="ml-1 shrink-0 rounded-full bg-pine px-4 py-2.5 text-[15px] leading-tight font-semibold text-cream transition-colors hover:bg-sage-deep max-[359px]:ml-0 max-[359px]:px-3 max-[359px]:text-[14px] sm:px-5">{{ __('Get the app') }}</a>
         </nav>
     </div>
 </header>
@@ -106,20 +100,23 @@
 <main id="main">
     @yield('content')
 </main>
-</div>
 
 <footer class="on-pine gutter bg-pine pt-16 pb-10 text-on-pine">
     <div class="wrap grid gap-12 md:grid-cols-2 lg:grid-cols-[1.25fr_1fr_1.2fr] lg:gap-14">
         <div class="grid content-start gap-4">
             <a href="{{ localized_route('home') }}" class="flex w-fit items-center gap-2.5 text-on-pine" aria-label="{{ __('Hooli, home') }}">
-                @include('partials.icon-tile', ['class' => 'size-7'])
-                <span class="font-display text-[28px] leading-none">Hooli</span>
+                @include('partials.icon-tile', ['class' => 'size-9'])
+                @include('partials.wordmark', ['class' => 'h-[25px] w-auto', 'o' => '#F2C4B3'])
             </a>
             <p class="max-w-[24em] text-on-pine-2">{{ __('Care for your hormones, one scan at a time.') }}</p>
             {{-- Where every "Get the app" leads, with JavaScript or without. --}}
             <div id="get-the-app" class="mt-3 grid gap-3">
                 <p class="font-semibold">{{ __('Get the app') }}</p>
                 @include('partials.store-badges')
+            </div>
+            <div class="mt-3 grid gap-3">
+                <p class="font-semibold">{{ __('Follow Hooli') }}</p>
+                @include('partials.social-links')
             </div>
         </div>
         <nav class="grid content-start gap-7 sm:grid-cols-2 md:grid-cols-1" aria-label="{{ __('Footer') }}">

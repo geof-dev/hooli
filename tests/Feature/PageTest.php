@@ -6,14 +6,28 @@ it('shows the new home page, section by section', function () {
     config(['hooli.topics_path' => base_path('tests/fixtures/topics'), 'hooli.show_drafts' => false,
         'hooli.topics' => ['ingredients' => ['parabens'], 'medicines' => [], 'conditions' => []]]);
     $this->get('/')->assertOk()
-        ->assertSee('The hormone scanner')
-        // The headline's last words are set apart, so its text is read without the tags.
-        ->assertSeeText('Your home, scored for your hormones.')
+        ->assertSee('See which hormones your products touch.')
         ->assertSee('Scan anything. Get a calm, clear answer.')
+        ->assertSee('Your hormones, one by one')
         ->assertSee('Look anything up, in plain words')
         ->assertSee('Why I built Hooli')
         ->assertSee('Questions and answers')
-        ->assertSee(asset('images/app/home-794.webp'));
+        ->assertSee(asset('images/app/en/home-794.webp'));
+});
+
+it('links to Hooli\'s accounts in the footer, and tells search engines they are its own', function () {
+    config(['hooli.socials' => ['facebook' => null, 'instagram' => 'https://www.instagram.com/hooli_app/', 'youtube' => 'https://www.youtube.com/@hooli_app', 'tiktok' => 'https://www.tiktok.com/@hooli.app']]);
+    $html = $this->get('/')->assertOk()->getContent();
+
+    expect($html)->toContain('href="https://www.instagram.com/hooli_app/"')
+        ->toContain('aria-label="Hooli on YouTube"')
+        ->toContain('href="https://www.tiktok.com/@hooli.app"')
+        ->toContain('aria-label="Hooli on TikTok"')
+        ->not->toContain('aria-label="Hooli on Facebook"')
+        ->toContain('"sameAs":["https://www.instagram.com/hooli_app/","https://www.youtube.com/@hooli_app","https://www.tiktok.com/@hooli.app"]');
+
+    config(['hooli.socials.facebook' => 'https://www.facebook.com/hooli']);
+    $this->get('/fr/guides')->assertSee('href="https://www.facebook.com/hooli"', false)->assertSee('aria-label="Hooli sur Facebook"', false);
 });
 
 it('describes the app to search engines, without a rating', function () {
@@ -133,16 +147,17 @@ it('tags each scan with one of the app\'s three levels', function () {
     preg_match_all('/<span class="tag tag-(\w+)">([^<]+)<\/span>/', $scans, $tags, PREG_SET_ORDER);
 
     expect(array_map(fn (array $tag) => [$tag[1], $tag[2]], $tags))->toBe([
-        ['swap', 'Better to swap'], ['know', 'Worth knowing'], ['fine', 'No concern'], ['fine', 'No concern'],
+        ['swap', 'Better to swap'], ['know', 'Worth knowing'], ['fine', 'No concern'],
     ]);
+    expect($scans)->toContain('Medicine check');
 });
 
 it('scores no medicine, on the home or in what it says of the picture, since the app doesn\'t', function () {
-    foreach (['/' => 'Hooli’s result for ibuprofen 400 mg: no concern, with', '/fr' => "Le résultat de Hooli pour l’ibuprofène 400 mg\u{a0}: rien à signaler, avec"] as $page => $alt) {
+    foreach (['/' => 'Hooli’s check of levothyroxine: how to take it', '/fr' => "La fiche de Hooli sur la lévothyroxine\u{a0}: comment la prendre"] as $page => $alt) {
         $scans = Str::betweenFirst($this->get($page)->getContent(), 'aria-labelledby="scans-title"', '</section>');
         preg_match_all('/<span class="font-display[^"]*">([^<]*)<\/span>/', $scans, $scores);
 
-        expect($scores[1])->toBe(['40', '68', '85'])->and($scans)->toContain($alt);
+        expect($scores[1])->toBe(['40', '68', '100'])->and($scans)->toContain($alt);
     }
 });
 
@@ -158,7 +173,7 @@ it('describes itself to search engines and link previews', function () {
     $html = $this->get('/')->getContent();
 
     expect($html)->toContain('<title>Hooli: the hormone scanner for products and medicines</title>')
-        ->toContain('<meta name="description" content="Hooli scans the labels of your cosmetics, food, household products and medicines, scores your home for your hormones, and shows where its notes come from.">')
+        ->toContain('<meta name="description" content="Hooli scans the labels of your food, cosmetics, household products and medicines, shows which hormones they may affect, and where its notes come from.">')
         ->toContain('<link rel="canonical" href="'.url('/').'">')
         ->toContain('<meta property="og:image" content="'.asset('images/og.jpg').'">')
         ->toContain('"@type":"FAQPage"')
