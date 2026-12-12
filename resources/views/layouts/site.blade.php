@@ -52,9 +52,11 @@
         <script type="application/ld+json">{!! json_encode($data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) !!}</script>
     @endforeach
 
-    <link rel="icon" href="/favicon.ico" sizes="48x48">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    {{-- The icons' addresses carry their content's hash: browsers keep icons for days, and a new icon gets a new address. --}}
+    @php($iconUrl = fn (string $file) => '/'.$file.'?v='.substr(md5_file(public_path($file)), 0, 8))
+    <link rel="icon" href="{{ $iconUrl('favicon.ico') }}" sizes="48x48">
+    <link rel="icon" href="{{ $iconUrl('favicon.svg') }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ $iconUrl('apple-touch-icon.png') }}">
     <link rel="manifest" href="/site.webmanifest">
 
     @fonts

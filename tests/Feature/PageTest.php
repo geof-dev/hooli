@@ -183,6 +183,14 @@ it('describes itself to search engines and link previews', function () {
         ->and(public_path('apple-touch-icon.png'))->toBeFile();
 });
 
+it('gives each icon a new address when the icon changes, so browsers drop the old one', function () {
+    $html = $this->get('/')->getContent();
+
+    foreach (['favicon.ico', 'favicon.svg', 'apple-touch-icon.png'] as $file) {
+        expect($html)->toContain('href="/'.$file.'?v='.substr(md5_file(public_path($file)), 0, 8).'"');
+    }
+});
+
 it('has no waitlist anymore', function () {
     $this->get('/')->assertOk()->assertDontSee('<form', false)->assertDontSee('waitlist');
     $this->post('/waitlist', ['email' => 'kadri@example.ee'])->assertNotFound();
